@@ -1,0 +1,6 @@
+{
+ "_note": "From the front, the navy pixel at the left end of the headband in step frame 3 is the band's, not the hair's: the hair under it takes the dark outline the other walk frames draw there, so without that band no blue-grey dot blinks on the bun's edge; the sheet's own look keeps the navy (overrides.json own_px).",
+ "pixels": [
+  [0, 3, 21, 19, "#847100", "#3d576b"]
+ ]
+}

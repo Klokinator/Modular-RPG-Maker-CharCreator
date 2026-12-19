@@ -1,0 +1,14 @@
+{
+ "_note": "a near-black pixel the right view's first step frame draws (with a few greys at the fringe's tip) beside the forehead, the only one of its kind in the four frames: with the band's pink edge gone to the head it is a speck of the hat floating in front of the face. Cleared. Seen from behind, the hair's top outline beside the two ends of the frilled band was cut into the hat and stayed two hair-coloured dots on the band's corners under every other hair or none. They are the hair's.",
+ "pixels": [
+  [2, 1, 30, 31, null, "#1e1e1e"],
+  [3, 0, 21, 21, null, "#b89250"],
+  [3, 0, 21, 27, null, "#b89250"],
+  [3, 1, 21, 21, null, "#b89250"],
+  [3, 1, 21, 27, null, "#b89250"],
+  [3, 2, 21, 21, null, "#b89250"],
+  [3, 2, 21, 27, null, "#b89250"],
+  [3, 3, 21, 21, null, "#b89250"],
+  [3, 3, 21, 27, null, "#b89250"]
+ ]
+}

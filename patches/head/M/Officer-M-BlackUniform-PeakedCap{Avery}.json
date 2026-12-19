@@ -1,0 +1,21 @@
+{
+ "_note": "the dark brown shade at each cheek's edge under the fringe lock in the front view, which the cut gave the face: drawn here with the lock and the cheek, in all four walk frames",
+ "pixels": [
+  [0, 0, 32, 18, "#532e29", null],
+  [0, 0, 33, 18, "#532e29", null],
+  [0, 0, 32, 30, "#532e29", null],
+  [0, 0, 33, 30, "#532e29", null],
+  [0, 1, 32, 18, "#532e29", null],
+  [0, 1, 33, 18, "#532e29", null],
+  [0, 1, 32, 30, "#532e29", null],
+  [0, 1, 33, 30, "#532e29", null],
+  [0, 2, 32, 18, "#532e29", null],
+  [0, 2, 33, 18, "#532e29", null],
+  [0, 2, 32, 30, "#532e29", null],
+  [0, 2, 33, 30, "#532e29", null],
+  [0, 3, 32, 18, "#532e29", null],
+  [0, 3, 33, 18, "#532e29", null],
+  [0, 3, 32, 30, "#532e29", null],
+  [0, 3, 33, 30, "#532e29", null]
+ ]
+}

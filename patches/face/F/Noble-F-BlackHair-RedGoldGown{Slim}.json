@@ -1,0 +1,13 @@
+{
+ "_note": "The lock edge at the eye's lower outer corner beside the eye in the front view is the hair's: the face held it in the hair's colour, so under another sheet's hair or none it stood as a speck at the eye; moved to the hair, and the eye there drawn as the face's other eye draws it.",
+ "pixels": [
+  [0, 0, 34, 20, "#ccd4db", "#1e1e1e"],
+  [0, 1, 34, 20, "#ccd4db", "#1e1e1e"],
+  [0, 2, 34, 20, "#ccd4db", "#1e1e1e"],
+  [0, 3, 34, 20, "#ccd4db", "#1e1e1e"],
+  [0, 0, 34, 28, "#ccd4db", "#1e1e1e"],
+  [0, 1, 34, 28, "#ccd4db", "#1e1e1e"],
+  [0, 2, 34, 28, "#ccd4db", "#1e1e1e"],
+  [0, 3, 34, 28, "#ccd4db", "#1e1e1e"]
+ ]
+}

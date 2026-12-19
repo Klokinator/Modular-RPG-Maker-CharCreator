@@ -1,0 +1,25 @@
+{
+ "_note": "In the back view the step frames rebuilt the clothes under the hair otherwise than the two standing frames, lined up one row lower as the sheet draws its steps, so under a shorter hairstyle they blinked at every step: both steps take the standing frames' rebuilt pixels there. The top row of the bare back of the neck, drawn as the clothes' greys where the sheet's own hair outline ended, is neck skin like the row under it",
+ "pixels": [
+  [3, 1, 23, 14, "#ffebce", "#c6d0d8"],
+  [3, 1, 23, 15, "#ffc89b", "#c6d0d8"],
+  [3, 1, 23, 16, "#ffc89b", "#c6d0d8"],
+  [3, 1, 23, 17, "#ffc89b", "#c6d0d8"],
+  [3, 1, 23, 18, "#ffebce", "#c6d0d8"],
+  [3, 3, 23, 14, "#ffebce", "#c6d0d8"],
+  [3, 3, 23, 15, "#ffc89b", "#c6d0d8"],
+  [3, 3, 23, 16, "#ffc89b", "#c6d0d8"],
+  [3, 3, 23, 17, "#ffc89b", "#c6d0d8"],
+  [3, 3, 23, 18, "#ffebce", "#c6d0d8"],
+  [3, 0, 22, 14, "#ffebce", "#7b7b82"],
+  [3, 0, 22, 15, "#ffc89b", "#7b7b82"],
+  [3, 0, 22, 16, "#ffc89b", "#7b7b82"],
+  [3, 0, 22, 17, "#ffc89b", "#7b7b82"],
+  [3, 0, 22, 18, "#ffebce", "#7b7b82"],
+  [3, 2, 22, 14, "#ffebce", "#7b7b82"],
+  [3, 2, 22, 15, "#ffc89b", "#7b7b82"],
+  [3, 2, 22, 16, "#ffc89b", "#7b7b82"],
+  [3, 2, 22, 17, "#ffc89b", "#7b7b82"],
+  [3, 2, 22, 18, "#ffebce", "#7b7b82"]
+ ]
+}

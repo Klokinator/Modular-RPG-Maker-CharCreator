@@ -1,0 +1,13 @@
+{
+ "_note": "the eight pixels along the crown's outline and the right side in the rear view's second step, which its own sheet draws there alone in a red brown: given the dark blonde every other frame draws them in",
+ "pixels": [
+  [3, 3, 21, 20, "#635523", "#703d14"],
+  [3, 3, 21, 23, "#635523", "#703d14"],
+  [3, 3, 21, 25, "#635523", "#703d14"],
+  [3, 3, 21, 28, "#635523", "#703d14"],
+  [3, 3, 22, 24, "#635523", "#703d14"],
+  [3, 3, 24, 34, "#635523", "#703d14"],
+  [3, 3, 25, 33, "#635523", "#703d14"],
+  [3, 3, 26, 32, "#635523", "#703d14"]
+ ]
+}

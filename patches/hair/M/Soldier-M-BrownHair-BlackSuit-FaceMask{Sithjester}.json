@@ -1,0 +1,7 @@
+{
+ "_note": "2 pixels (#2e2e2e) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the left view's second step and the right view's second step: drawn on the hair as in the others. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [1, 3, 35, 24, "#2e2e2e", null],
+  [2, 3, 35, 23, "#2e2e2e", null]
+ ]
+}

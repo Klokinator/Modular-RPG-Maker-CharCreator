@@ -1,0 +1,15 @@
+{
+ "_note": "In left- and right-facing step frame 3 the sheet draws one pixel of the dark iris in bright blue, so the eye flickered blue on that step: the face's frame 3 gets the dark iris of frame 0 there. A lone hair pixel the sheet draws above the side-view eye (y29) is cleared in all four walk frames of both side views, and the blue iris pixel the sheet flicks into side step frame 3 is the iris brown of the other frames.",
+ "pixels": [
+  [1, 3, 34, 20, "#573738", "#4e67c1"],
+  [2, 3, 34, 27, "#573738", "#4e67c1"],
+  [1, 0, 29, 19, null, "#4f4f4f"],
+  [1, 1, 29, 19, null, "#4f4f4f"],
+  [1, 2, 29, 19, null, "#4f4f4f"],
+  [1, 3, 29, 19, null, "#4f4f4f"],
+  [2, 0, 29, 28, null, "#4f4f4f"],
+  [2, 1, 29, 28, null, "#4f4f4f"],
+  [2, 2, 29, 28, null, "#4f4f4f"],
+  [2, 3, 29, 28, null, "#4f4f4f"]
+ ]
+}

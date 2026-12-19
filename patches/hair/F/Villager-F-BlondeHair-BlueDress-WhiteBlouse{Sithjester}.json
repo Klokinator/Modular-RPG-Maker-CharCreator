@@ -1,0 +1,23 @@
+{
+ "_note": "In the back view the dark grey line the sheet draws just under the hair's bottom edge, at the top of the blouse's collar (#4b4b4b, the collar's own shade), was cut with the hair, so on any other body the hair drew a grey dash across that body's collar and dyed it with the hair colour: it goes to the body (body patch).",
+ "pixels": [
+  [3, 0, 38, 22, null, "#4b4b4b"],
+  [3, 0, 38, 23, null, "#4b4b4b"],
+  [3, 0, 38, 24, null, "#4b4b4b"],
+  [3, 0, 38, 25, null, "#4b4b4b"],
+  [3, 0, 38, 26, null, "#4b4b4b"],
+  [3, 1, 38, 22, null, "#4b4b4b"],
+  [3, 1, 38, 23, null, "#4b4b4b"],
+  [3, 1, 38, 24, null, "#4b4b4b"],
+  [3, 1, 38, 25, null, "#4b4b4b"],
+  [3, 2, 38, 22, null, "#4b4b4b"],
+  [3, 2, 38, 23, null, "#4b4b4b"],
+  [3, 2, 38, 24, null, "#4b4b4b"],
+  [3, 2, 38, 25, null, "#4b4b4b"],
+  [3, 2, 38, 26, null, "#4b4b4b"],
+  [3, 3, 38, 23, null, "#4b4b4b"],
+  [3, 3, 38, 24, null, "#4b4b4b"],
+  [3, 3, 38, 25, null, "#4b4b4b"],
+  [3, 3, 38, 26, null, "#4b4b4b"]
+ ]
+}

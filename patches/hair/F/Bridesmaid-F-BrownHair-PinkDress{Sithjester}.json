@@ -1,0 +1,13 @@
+{
+ "_note": "Two pixels below the hair's tip beside the neck in a side view's standing frame (left frame 0, right frame 2), the neck's outline and its shadow, are the head's and the body's, as the view's other standing frame has them: cleared from the hair. The same two pixels in the side views' step frame 3 are cleared too.",
+ "pixels": [
+  [1, 0, 36, 26, null, "#5c4766"],
+  [1, 0, 37, 26, null, "#8c5a5d"],
+  [2, 2, 36, 21, null, "#5c4766"],
+  [2, 2, 37, 21, null, "#8c5a5d"],
+  [1, 3, 36, 26, null, "#5c4766"],
+  [1, 3, 37, 26, null, "#8c5a5d"],
+  [2, 3, 36, 21, null, "#5c4766"],
+  [2, 3, 37, 21, null, "#8c5a5d"]
+ ]
+}

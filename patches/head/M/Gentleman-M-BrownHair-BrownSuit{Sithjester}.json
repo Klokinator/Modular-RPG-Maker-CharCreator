@@ -1,0 +1,25 @@
+{
+ "_note": "20 pixels of the collar at the jaw and neck in every frame of the front view, which the cut gave the head: moved to the body that draws the rest of the collar, the head keeping the skin and outline its other frames draw there",
+ "pixels": [
+  [0, 0, 36, 17, null, "#51201e"],
+  [0, 0, 36, 18, null, "#693a32"],
+  [0, 0, 36, 30, null, "#131313"],
+  [0, 0, 36, 31, null, "#131313"],
+  [0, 1, 35, 18, "#5c4766", "#333333"],
+  [0, 1, 35, 30, "#5c4766", "#333333"],
+  [0, 1, 36, 17, null, "#51201e"],
+  [0, 1, 36, 18, null, "#693a32"],
+  [0, 1, 36, 30, null, "#131313"],
+  [0, 1, 36, 31, null, "#131313"],
+  [0, 2, 36, 17, null, "#51201e"],
+  [0, 2, 36, 18, null, "#693a32"],
+  [0, 2, 36, 30, null, "#131313"],
+  [0, 2, 36, 31, null, "#131313"],
+  [0, 3, 35, 18, "#5c4766", "#333333"],
+  [0, 3, 35, 30, "#5c4766", "#333333"],
+  [0, 3, 36, 17, null, "#51201e"],
+  [0, 3, 36, 18, null, "#693a32"],
+  [0, 3, 36, 30, null, "#131313"],
+  [0, 3, 36, 31, null, "#131313"]
+ ]
+}

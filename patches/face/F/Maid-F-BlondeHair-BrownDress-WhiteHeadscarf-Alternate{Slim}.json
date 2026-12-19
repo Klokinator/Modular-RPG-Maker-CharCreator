@@ -1,0 +1,9 @@
+{
+ "_note": "The fringe-coloured pixel the sheet drew on the one lid, where the other eye has its dark outline, is the tip of the hair's fringe, not the face's: the face draws the lid's outline there, so no mark of the sheet's hair stays over the eye under another hair or a dyed one.",
+ "pixels": [
+  [0, 0, 31, 26, "#493357", "#bc8d29"],
+  [0, 1, 31, 26, "#493357", "#bc8d29"],
+  [0, 2, 31, 26, "#493357", "#bc8d29"],
+  [0, 3, 31, 22, "#493357", "#bc8d29"]
+ ]
+}

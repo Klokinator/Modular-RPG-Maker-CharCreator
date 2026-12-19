@@ -1,0 +1,7 @@
+{
+ "_note": "An eye-outline pixel at the left view's eye top in the first standing frame and first step, cut into the head: skin, the face draws it 2 pixels of the eye's top outline in the left view's first standing frame and first step, which the cut gave the head: moved to the face that draws them in the left view's other two frames, the head keeping the skin its other frames draw there",
+ "pixels": [
+  [1, 0, 31, 21, "#ffc89b", "#4a444e"],
+  [1, 1, 31, 21, "#ffc89b", "#4a444e"]
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "_note": "In the back view's steps the sheet's own hair covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any shorter hairstyle the gap fill painted hair colour there and the hair seemed to grow down the shoulders at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps. In the back walk step on the left foot the body drew a raised 2-pixel shoulder tip on each side of the neck that no lined-up standing frame draws, so under a short hairstyle or none they closed pockets of background against the head at each step: they are cleared, as the standing frames leave them. In the own look the sheet's own hair draws those pixels, so the own look stays as drawn.",
+ "pixels": [
+  [3, 1, 21, 12, "#888888", null],
+  [3, 3, 21, 20, "#888888", null],
+  [3, 1, 20, 9, null, "#474747"],
+  [3, 1, 20, 10, null, "#646464"],
+  [3, 1, 20, 22, null, "#646464"],
+  [3, 1, 20, 23, null, "#474747"]
+ ]
+}

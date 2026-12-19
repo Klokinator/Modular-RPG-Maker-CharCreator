@@ -1,0 +1,25 @@
+{
+ "_note": "4 pixels of the collar at the jaw and neck in the left view's first standing frame, first step and second standing frame and the right view's first step, which the cut gave the head: moved to the body that draws the rest of the collar, the head keeping the skin and outline its other frames draw there. . The skin shine under and between the eyes in the front view's steps, which the cut gave the face: the head draws it as its standing frames do ; and the nose's shine the sheet draws in the front view's steps (y34 x23..25, #fffff3), which the cut gave the face while the standing frames' shine is the head's: drawn on the head here, the pale cheek line under it (y35) being the head's light skin already",
+ "pixels": [
+  [1, 0, 37, 19, null, "#532e29"],
+  [1, 1, 37, 19, null, "#532e29"],
+  [1, 2, 37, 19, null, "#532e29"],
+  [2, 1, 37, 28, null, "#532e29"],
+  [0, 1, 34, 23, "#fffff3", "#ffebce"],
+  [0, 1, 34, 24, "#fffff3", "#ffc89b"],
+  [0, 1, 34, 25, "#fffff3", "#ffebce"],
+  [0, 1, 35, 22, "#fffff3", "#ffebce"],
+  [0, 1, 35, 23, "#fffff3", "#ffebce"],
+  [0, 1, 35, 24, "#fffff3", "#ffebce"],
+  [0, 1, 35, 25, "#fffff3", "#ffebce"],
+  [0, 1, 35, 26, "#fffff3", "#ffebce"],
+  [0, 3, 34, 23, "#fffff3", "#ffebce"],
+  [0, 3, 34, 24, "#fffff3", "#ffc89b"],
+  [0, 3, 34, 25, "#fffff3", "#ffebce"],
+  [0, 3, 35, 22, "#fffff3", "#ffebce"],
+  [0, 3, 35, 23, "#fffff3", "#ffebce"],
+  [0, 3, 35, 24, "#fffff3", "#ffebce"],
+  [0, 3, 35, 25, "#fffff3", "#ffebce"],
+  [0, 3, 35, 26, "#fffff3", "#ffebce"]
+ ]
+}

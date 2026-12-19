@@ -1,0 +1,13 @@
+{
+ "_note": "6 pixels of the collar at the jaw and neck in the left view's first standing frame, first step and second standing frame and the right view's first standing frame, first step and second standing frame, which the cut gave the head: moved to the body that draws the rest of the collar, the head keeping the skin and outline its other frames draw there. 2 pixels (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the left view's second step and the right view's second step: drawn on the head as in the others. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [1, 0, 37, 19, null, "#532e29"],
+  [1, 1, 37, 19, null, "#532e29"],
+  [1, 2, 37, 19, null, "#532e29"],
+  [2, 0, 37, 28, null, "#532e29"],
+  [2, 1, 37, 28, null, "#532e29"],
+  [2, 2, 37, 28, null, "#532e29"],
+  [1, 3, 37, 20, "#5c4766", null],
+  [2, 3, 37, 27, "#5c4766", null]
+ ]
+}

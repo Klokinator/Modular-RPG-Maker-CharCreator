@@ -1,0 +1,29 @@
+{
+ "_note": "The hair's top outline seen through the crown's rear bow loop in the side views, in every walk frame, which the sheet draws in the skin's darkest shade and the cut left off: drawn back as the hair's, so the hair the loop shows is no longer shed as a nub poking through the hat and the loop shows the hair as the source does, not a dark fill. The outline is drawn in #8f7131, the shade the hair draws its top outline in everywhere else (the back and front views' crown, the side views' upper edge), not the skin's #7c513f the sheet uses there, so a hair dye recolours it with the rest of the hair and it no longer stays a skin-brown line inside the loop over a dyed hair. The lock tip at the eye's outer corner beside the eye in the left and right views is the hair's own, drawn as its sheet draws it; the face held it.",
+ "pixels": [
+  [1, 0, 20, 25, "#8f7131", null],
+  [1, 0, 20, 26, "#8f7131", null],
+  [1, 1, 20, 25, "#8f7131", null],
+  [1, 1, 20, 26, "#8f7131", null],
+  [1, 2, 20, 25, "#8f7131", null],
+  [1, 2, 20, 26, "#8f7131", null],
+  [1, 3, 20, 25, "#8f7131", null],
+  [1, 3, 20, 26, "#8f7131", null],
+  [2, 0, 20, 21, "#8f7131", null],
+  [2, 0, 20, 22, "#8f7131", null],
+  [2, 1, 20, 21, "#8f7131", null],
+  [2, 1, 20, 22, "#8f7131", null],
+  [2, 2, 20, 21, "#8f7131", null],
+  [2, 2, 20, 22, "#8f7131", null],
+  [2, 3, 20, 21, "#8f7131", null],
+  [2, 3, 20, 22, "#8f7131", null],
+  [1, 0, 31, 20, "#8f7131", null],
+  [1, 1, 31, 20, "#8f7131", null],
+  [1, 2, 31, 20, "#8f7131", null],
+  [1, 3, 31, 20, "#8f7131", null],
+  [2, 0, 31, 27, "#8f7131", null],
+  [2, 1, 31, 27, "#8f7131", null],
+  [2, 2, 31, 27, "#8f7131", null],
+  [2, 3, 31, 27, "#8f7131", null]
+ ]
+}

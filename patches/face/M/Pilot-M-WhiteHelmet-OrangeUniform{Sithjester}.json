@@ -1,0 +1,21 @@
+{
+ "_note": "The helmet's edge the sheet draws at the top corners of the goggles (y31: front x20 #b2b2b2 and x28 #a1a1a1, left x22 and right x25 #808080, every walk frame) is the hat's: the cut gave it to the face, so with any other hair or bald the goggles had grey corners. Cleared here and drawn by the hat, so the sheet's own look is unchanged",
+ "pixels": [
+  [0, 0, 31, 20, null, "#b2b2b2"],
+  [0, 0, 31, 28, null, "#a1a1a1"],
+  [0, 1, 31, 20, null, "#b2b2b2"],
+  [0, 1, 31, 28, null, "#a1a1a1"],
+  [0, 2, 31, 20, null, "#b2b2b2"],
+  [0, 2, 31, 28, null, "#a1a1a1"],
+  [0, 3, 31, 20, null, "#b2b2b2"],
+  [0, 3, 31, 28, null, "#a1a1a1"],
+  [1, 0, 31, 22, null, "#808080"],
+  [1, 1, 31, 22, null, "#808080"],
+  [1, 2, 31, 22, null, "#808080"],
+  [1, 3, 31, 22, null, "#808080"],
+  [2, 0, 31, 25, null, "#808080"],
+  [2, 1, 31, 25, null, "#808080"],
+  [2, 2, 31, 25, null, "#808080"],
+  [2, 3, 31, 25, null, "#808080"]
+ ]
+}

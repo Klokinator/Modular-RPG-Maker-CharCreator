@@ -1,0 +1,12 @@
+{
+ "_note": "In every frame of the right view, the pixels of the hair under the bow that the rebuild left open, a speck of skin: the hair's own shade around them",
+ "pixels": [
+  [2, 0, 31, 17, "#8e724a", null],
+  [2, 0, 31, 18, "#8e724a", null],
+  [2, 1, 31, 17, "#8e724a", null],
+  [2, 1, 31, 18, "#8e724a", null],
+  [2, 2, 31, 17, "#8e724a", null],
+  [2, 2, 31, 18, "#8e724a", null],
+  [2, 3, 31, 17, "#8e724a", null]
+ ]
+}

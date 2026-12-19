@@ -1,0 +1,26 @@
+{
+ "_note": "5 pixels of the hair beside the jaw in every frame of the front view, which the cut gave the head: drawn here. Also hair the sheet draws in the front step frame 3 with a dark strand over the right tip of the forehead V (rows 28-30) and one crown pixel in a lighter shade is the hair's own frame 1 above row 31, so the V no longer loses its right tip every other step; the side locks below keep their own sway. Also lock ends the sheet draws short in the front standing frame 0, showing the collar where its standing frame 2 draws them over it, are frame 2's lock ends (3 pixels a side, down to the chin line), and the lock each front step does not swing (the left one in frame 1, the right one in frame 3) ends the same way, so the two standing frames match and no fill blinks under the lock's end on another body; the sheet's own look draws its collar back over them",
+ "pixels": [
+  [0, 0, 34, 30, "#1e1e1e", null],
+  [0, 0, 35, 30, "#1e1e1e", null],
+  [0, 1, 34, 30, "#1e1e1e", null],
+  [0, 2, 34, 30, "#1e1e1e", null],
+  [0, 3, 28, 16, "#204a30", "#1a3825"],
+  [0, 3, 28, 27, null, "#1a3825"],
+  [0, 3, 29, 27, null, "#142a1c"],
+  [0, 3, 30, 28, null, "#142a1c"],
+  [0, 3, 34, 18, "#1e1e1e", null],
+  [0, 0, 36, 18, "#1a3825", null],
+  [0, 0, 36, 30, "#1a3825", null],
+  [0, 0, 37, 18, "#102016", null],
+  [0, 0, 37, 19, "#1a3825", null],
+  [0, 0, 37, 29, "#1a3825", null],
+  [0, 0, 37, 30, "#102016", null],
+  [0, 1, 36, 18, "#1a3825", null],
+  [0, 1, 37, 18, "#102016", null],
+  [0, 1, 37, 19, "#1a3825", null],
+  [0, 3, 36, 30, "#1a3825", null],
+  [0, 3, 37, 29, "#1a3825", null],
+  [0, 3, 37, 30, "#102016", null]
+ ]
+}

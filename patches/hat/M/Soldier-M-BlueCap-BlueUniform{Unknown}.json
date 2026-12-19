@@ -1,0 +1,17 @@
+{
+ "_note": "Hair the sheet draws parted under the front of the cap's brim, in every front walk frame: the dark grey and navy pixels of the parting were cut with the cap, apart from the grey hair they belong to, and on any other hair or a bare forehead they showed as three dark dots below the brim; cleared.",
+ "pixels": [
+  [0, 0, 27, 24, null, "#474747"],
+  [0, 0, 28, 23, null, "#090f45"],
+  [0, 0, 28, 25, null, "#090f45"],
+  [0, 1, 27, 24, null, "#474747"],
+  [0, 1, 28, 23, null, "#090f45"],
+  [0, 1, 28, 25, null, "#090f45"],
+  [0, 2, 27, 24, null, "#474747"],
+  [0, 2, 28, 23, null, "#090f45"],
+  [0, 2, 28, 25, null, "#090f45"],
+  [0, 3, 27, 24, null, "#474747"],
+  [0, 3, 28, 23, null, "#090f45"],
+  [0, 3, 28, 25, null, "#090f45"]
+ ]
+}

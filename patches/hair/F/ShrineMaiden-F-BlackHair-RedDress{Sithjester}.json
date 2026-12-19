@@ -1,0 +1,33 @@
+{
+ "_note": "each side view's step: the hair its own sheet hid behind the body (the near shoulder and arm, the rear leg or the skirt in front of the long hair or the tail, swung in toward the back as the source draws the step), redrawn from the other step's hair swung the same way and the standing frames' hair, in the hair's own colours, on a layer behind the body; without it a narrower body showed the hair cut off along its own sheet's outline. In the side views' first step the top pixel of the strand beside the collar, which the cut gave the body, is drawn here with the rest of the strand.",
+ "pixels": [
+  [1, 1, 37, 28, "#283942", null],
+  [2, 1, 37, 19, "#283942", null]
+ ],
+ "behind": [
+  [1, 3, 38, 28, "#001425"],
+  [1, 3, 38, 29, "#283942"],
+  [1, 3, 39, 29, "#283942"],
+  [1, 3, 40, 29, "#283942"],
+  [1, 3, 40, 30, "#00213d"],
+  [1, 3, 41, 29, "#283942"],
+  [1, 3, 41, 30, "#0b3b63"],
+  [1, 3, 42, 29, "#283942"],
+  [1, 3, 46, 31, "#000407"],
+  [1, 3, 47, 31, "#001425"],
+  [1, 3, 48, 31, "#001425"],
+  [1, 3, 49, 31, "#001425"],
+  [2, 3, 38, 18, "#283942"],
+  [2, 3, 38, 19, "#001425"],
+  [2, 3, 39, 18, "#283942"],
+  [2, 3, 40, 17, "#00213d"],
+  [2, 3, 40, 18, "#283942"],
+  [2, 3, 41, 17, "#0b3b63"],
+  [2, 3, 41, 18, "#283942"],
+  [2, 3, 42, 18, "#283942"],
+  [2, 3, 46, 16, "#000407"],
+  [2, 3, 47, 16, "#001425"],
+  [2, 3, 48, 16, "#001425"],
+  [2, 3, 49, 16, "#001425"]
+ ]
+}

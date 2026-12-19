@@ -1,0 +1,21 @@
+{
+ "_note": "Dark spikes the sheet draws above the outer lid corners in front (helmet edge, with the hair role) are cleared in all four walk frames.",
+ "pixels": [
+  [0, 0, 29, 20, null, "#161b32"],
+  [0, 0, 29, 28, null, "#161b32"],
+  [0, 0, 30, 20, null, "#161b32"],
+  [0, 0, 30, 28, null, "#161b32"],
+  [0, 1, 29, 20, null, "#161b32"],
+  [0, 1, 29, 28, null, "#161b32"],
+  [0, 1, 30, 20, null, "#161b32"],
+  [0, 1, 30, 28, null, "#161b32"],
+  [0, 2, 29, 20, null, "#161b32"],
+  [0, 2, 29, 28, null, "#161b32"],
+  [0, 2, 30, 20, null, "#161b32"],
+  [0, 2, 30, 28, null, "#161b32"],
+  [0, 3, 29, 20, null, "#161b32"],
+  [0, 3, 29, 28, null, "#161b32"],
+  [0, 3, 30, 20, null, "#161b32"],
+  [0, 3, 30, 28, null, "#161b32"]
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "gender": "M",
+ "body": "Sailor-M-BlackHair-WhiteUniform{Sithjester}",
+ "head": "Villager-M-BlondeHair-WhiteShirt-BlueTrousers{Sithjester}",
+ "face": "Gentleman-M-BlondeHair-PurpleSuit{Sithjester}",
+ "hat": null,
+ "hair": "Gambler-M-SilverHair-PurpleLongcoat{Sithjester}",
+ "skin": "light",
+ "hair_color": "silver",
+ "cloth": [
+  "magenta",
+  "plum"
+ ],
+ "palette": "Berry"
+}

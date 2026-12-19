@@ -1,0 +1,27 @@
+{
+ "_note": "2 pixels of the hair beside the jaw in the front view's steps, which the cut gave the head: moved to the hair, the head keeping the skin and outline its other frames draw there. A skin shade the walk frames of a facing rebuilt differently under the sheet's own hair or headwear (20 pixels no sheet that shares this head shows) takes the shade the sheet draws at that spot in its like frames, the standing frames from a standing frame and the steps from a step, or the first standing frame's where it shows none: on a bald head or under a shorter hair the face no longer flickers a shade once per walk cycle. No pixel a sheet shows is changed.",
+ "pixels": [
+  [0, 1, 36, 30, null, "#7f3535"],
+  [0, 3, 36, 30, null, "#7f3535"],
+  [0, 0, 34, 19, "#aa7162", "#ffc89b"],
+  [0, 2, 34, 19, "#aa7162", "#ffc89b"],
+  [0, 0, 34, 29, "#aa7162", "#ffc89b"],
+  [0, 2, 34, 29, "#aa7162", "#ffc89b"],
+  [1, 0, 31, 23, "#aa7162", "#e8a08d"],
+  [1, 2, 31, 23, "#aa7162", "#e8a08d"],
+  [1, 0, 33, 24, "#aa7162", "#ffebce"],
+  [1, 2, 33, 24, "#aa7162", "#ffebce"],
+  [1, 0, 34, 24, "#e8a08d", "#ffebce"],
+  [1, 2, 34, 24, "#e8a08d", "#ffebce"],
+  [1, 0, 35, 25, "#aa7162", "#e8a08d"],
+  [1, 2, 35, 25, "#aa7162", "#e8a08d"],
+  [2, 0, 31, 24, "#aa7162", "#e8a08d"],
+  [2, 2, 31, 24, "#aa7162", "#e8a08d"],
+  [2, 0, 33, 23, "#aa7162", "#ffebce"],
+  [2, 2, 33, 23, "#aa7162", "#ffebce"],
+  [2, 0, 34, 23, "#e8a08d", "#ffebce"],
+  [2, 2, 34, 23, "#e8a08d", "#ffebce"],
+  [2, 0, 35, 22, "#aa7162", "#e8a08d"],
+  [2, 2, 35, 22, "#aa7162", "#e8a08d"]
+ ]
+}

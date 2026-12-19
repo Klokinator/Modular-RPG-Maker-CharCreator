@@ -1,0 +1,9 @@
+{
+ "_note": "four pixels along the right side's outline in the front view's second step, which its own sheet draws there alone in an orange brown: given the dark brown the other frames draw the outline in",
+ "pixels": [
+  [0, 3, 20, 30, "#342e28", "#5e3211"],
+  [0, 3, 21, 29, "#342e28", "#5e3211"],
+  [0, 3, 22, 30, "#342e28", "#5e3211"],
+  [0, 3, 26, 33, "#342e28", "#5e3211"]
+ ]
+}

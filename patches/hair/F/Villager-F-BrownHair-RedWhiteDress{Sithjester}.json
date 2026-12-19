@@ -1,0 +1,29 @@
+{
+ "_note": "The brown strand at the tip of the fringe, over the one lid, is the hair's: it is drawn here, where the face drew it, so it dyes with the hair and goes with it. The 3 near-white pixels on the forehead between the fringe's locks in the front view are the skin's shine, not the hair's: the hair held them as a colour of its own that neither a dye nor the skin tone moved, so on a darker skin they stood as a white wedge over the eye. They are cleared in all four walk frames, and the head under them shows in the skin worn.",
+ "pixels": [
+  [0, 0, 31, 20, "#705942", null],
+  [0, 0, 31, 21, "#705942", null],
+  [0, 1, 31, 20, "#705942", null],
+  [0, 1, 31, 21, "#705942", null],
+  [0, 2, 31, 20, "#705942", null],
+  [0, 2, 31, 21, "#705942", null],
+  [0, 3, 31, 20, "#705942", null],
+  [0, 3, 31, 21, "#705942", null],
+  [2, 0, 31, 25, "#705942", null],
+  [2, 1, 31, 25, "#705942", null],
+  [2, 2, 31, 25, "#705942", null],
+  [2, 3, 31, 25, "#705942", null],
+  [0, 0, 29, 27, null, "#fffdfe"],
+  [0, 0, 30, 26, null, "#fffdfe"],
+  [0, 0, 30, 27, null, "#fffdfe"],
+  [0, 1, 29, 27, null, "#fffdfe"],
+  [0, 1, 30, 26, null, "#fffdfe"],
+  [0, 1, 30, 27, null, "#fffdfe"],
+  [0, 2, 29, 27, null, "#fffdfe"],
+  [0, 2, 30, 26, null, "#fffdfe"],
+  [0, 2, 30, 27, null, "#fffdfe"],
+  [0, 3, 29, 27, null, "#fffdfe"],
+  [0, 3, 30, 26, null, "#fffdfe"],
+  [0, 3, 30, 27, null, "#fffdfe"]
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "_note": "The sideburn's tip below the brim from the side is the hair's in every walk frame, as the source draws it (the cut gave it to the hair only in the step frame 1 and to the head's skin in the others, so it blinked), and it is joined to the hair behind the ear by two pixels the brim hides, so it is no longer a loose speck. 4 pixels (#1e1e1e) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the left view's first step and the right view's first step: drawn on the hair as in the others; 2 pixels (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the head in the left view's first step and the right view's first step: drawn on the hair as in the others; the hair's under image there as in those frames. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [1, 0, 31, 26, "#646464", null],
+  [1, 2, 31, 26, "#646464", null],
+  [1, 3, 31, 26, "#646464", null],
+  [2, 0, 31, 21, "#646464", null],
+  [2, 2, 31, 21, "#646464", null],
+  [2, 3, 31, 21, "#646464", null],
+  [1, 0, 31, 27, "#474747", null],
+  [1, 0, 31, 28, "#474747", null],
+  [1, 1, 31, 27, "#474747", null],
+  [1, 1, 31, 28, "#474747", null],
+  [1, 2, 31, 27, "#474747", null],
+  [1, 2, 31, 28, "#474747", null],
+  [1, 3, 31, 27, "#474747", null],
+  [1, 3, 31, 28, "#474747", null],
+  [2, 0, 31, 20, "#474747", null],
+  [2, 0, 31, 19, "#474747", null],
+  [2, 1, 31, 20, "#474747", null],
+  [2, 1, 31, 19, "#474747", null],
+  [2, 2, 31, 20, "#474747", null],
+  [2, 2, 31, 19, "#474747", null],
+  [2, 3, 31, 20, "#474747", null],
+  [2, 3, 31, 19, "#474747", null],
+  [1, 1, 35, 27, "#5c4766", null],
+  [1, 1, 36, 27, "#1e1e1e", null],
+  [1, 1, 36, 28, "#1e1e1e", null],
+  [2, 1, 35, 20, "#5c4766", null],
+  [2, 1, 36, 19, "#1e1e1e", null],
+  [2, 1, 36, 20, "#1e1e1e", null]
+ ],
+ "under": [
+  [1, 1, 35, 27, null, "#5c4766"],
+  [2, 1, 35, 20, null, "#5c4766"]
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "_note": "A pixel of the hair at the back of the neck in left standing frame 0 (black in this sheet, dark brown in its recolour) is the hair's, as in frame 2: cleared from the head. 2 pixels (#323232) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the right view's two steps: drawn on the head as in the others. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [1, 0, 35, 26, null, "#323232"],
+  [2, 1, 35, 21, "#323232", null],
+  [2, 3, 35, 21, "#323232", null]
+ ]
+}

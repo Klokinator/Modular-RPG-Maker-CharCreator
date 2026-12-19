@@ -1,0 +1,17 @@
+{
+ "_note": "The skin's pale shine the sheet draws through a gap in the hair (on the forehead above the tiara's jewel in the front view, 3 pixels a walk frame) was cut into the hair: drawn here in the head's own shine colour, so its own look stays as the source draws it and the shine follows the skin tone.",
+ "pixels": [
+  [0, 0, 27, 23, "#fffff3", "#ffc89b"],
+  [0, 0, 27, 24, "#fffff3", "#ffc89b"],
+  [0, 0, 27, 25, "#fffff3", "#ffc89b"],
+  [0, 1, 27, 23, "#fffff3", "#ffc89b"],
+  [0, 1, 27, 24, "#fffff3", "#ffc89b"],
+  [0, 1, 27, 25, "#fffff3", "#ffc89b"],
+  [0, 2, 27, 23, "#fffff3", "#ffc89b"],
+  [0, 2, 27, 24, "#fffff3", "#ffc89b"],
+  [0, 2, 27, 25, "#fffff3", "#ffc89b"],
+  [0, 3, 27, 23, "#fffff3", "#ffc89b"],
+  [0, 3, 27, 24, "#fffff3", "#ffc89b"],
+  [0, 3, 27, 25, "#fffff3", "#ffc89b"]
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "_note": "each side view's step: the hair its own sheet hid behind the body (the near shoulder and arm, the rear leg or the skirt in front of the long hair or the tail, swung in toward the back as the source draws the step), redrawn from the other step's hair swung the same way and the standing frames' hair, in the hair's own colours, on a layer behind the body; without it a narrower body showed the hair cut off along its own sheet's outline. Also rear standing frame 0 of the hair: the sheet adds an outline pixel at each side of the head at y25 (x13 and x35) that the other three rear frames lack, so the crown edge flickers every step cycle; both are cleared as in the hair's own rear frame 2.",
+ "pixels": [
+  [3, 0, 25, 13, null, "#bc4e12"],
+  [3, 0, 25, 35, null, "#bc4e12"]
+ ],
+ "behind": [
+  [1, 1, 38, 26, "#73300b"],
+  [1, 1, 39, 26, "#ad4913"],
+  [1, 1, 40, 26, "#73300b"],
+  [1, 1, 40, 27, "#ad4913"],
+  [1, 1, 41, 26, "#5e3211"],
+  [1, 1, 41, 27, "#953e0f"],
+  [1, 1, 41, 28, "#5e3211"],
+  [1, 1, 42, 27, "#73300b"],
+  [2, 1, 38, 21, "#73300b"],
+  [2, 1, 39, 21, "#ad4913"],
+  [2, 1, 40, 20, "#ad4913"],
+  [2, 1, 40, 21, "#73300b"],
+  [2, 1, 41, 19, "#5e3211"],
+  [2, 1, 41, 20, "#953e0f"],
+  [2, 1, 41, 21, "#5e3211"],
+  [2, 1, 42, 20, "#73300b"]
+ ]
+}

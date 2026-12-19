@@ -1,0 +1,9 @@
+{
+ "_note": "The skin the sheet shows between the pigtail strands beside the cheeks in the front frames 0 and 3 (y32 x17 and x31), where its frames 1 and 2 draw the strand: under another hairstyle, or none, it was a dot of skin outside the face's outline that blinked at every step. It is the hair's, and moves there.",
+ "pixels": [
+  [0, 0, 32, 17, null, "#ffc89b"],
+  [0, 0, 32, 31, null, "#ffc89b"],
+  [0, 3, 32, 17, null, "#ffc89b"],
+  [0, 3, 32, 31, null, "#ffc89b"]
+ ]
+}

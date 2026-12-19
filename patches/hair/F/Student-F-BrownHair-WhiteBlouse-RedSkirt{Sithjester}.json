@@ -1,0 +1,15 @@
+{
+ "_note": "The strand tip beside the eye's inner corner in the front view (#5c3c2d) is the hair's own, drawn as its sheet draws it; the face held it. 2 pixels (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the head in the front view's two steps: drawn on the hair as in the others; the hair's under image there as in those frames. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [0, 0, 31, 22, "#5c3c2d", null],
+  [0, 1, 31, 22, "#5c3c2d", null],
+  [0, 2, 31, 22, "#5c3c2d", null],
+  [0, 3, 31, 22, "#5c3c2d", null],
+  [0, 1, 35, 18, "#5c4766", null],
+  [0, 3, 35, 30, "#5c4766", null]
+ ],
+ "under": [
+  [0, 1, 35, 18, null, "#5c4766"],
+  [0, 3, 35, 30, null, "#5c4766"]
+ ]
+}

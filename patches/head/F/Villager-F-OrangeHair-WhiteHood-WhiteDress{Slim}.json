@@ -1,0 +1,7 @@
+{
+ "_note": "2 stray pixels outside the jaw in the left view's standing frames, which no other frame and no part draws: cleared",
+ "pixels": [
+  [1, 0, 34, 16, null, "#7d7d7d"],
+  [1, 2, 34, 16, null, "#7d7d7d"]
+ ]
+}

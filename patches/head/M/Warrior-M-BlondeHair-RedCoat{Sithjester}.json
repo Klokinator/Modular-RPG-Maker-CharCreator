@@ -1,0 +1,23 @@
+{
+ "_note": "18 pixels of the dark side line beside the eyes (x18 and x30 y33..35, #5c4766), which the cut gave the body's collar layer in most front frames: drawn on the head in every frame",
+ "pixels": [
+  [0, 0, 33, 18, "#5c4766", null],
+  [0, 0, 33, 30, "#5c4766", null],
+  [0, 0, 34, 18, "#5c4766", null],
+  [0, 0, 34, 30, "#5c4766", null],
+  [0, 0, 35, 18, "#5c4766", null],
+  [0, 0, 35, 30, "#5c4766", null],
+  [0, 1, 33, 30, "#5c4766", null],
+  [0, 1, 34, 30, "#5c4766", null],
+  [0, 1, 35, 30, "#5c4766", null],
+  [0, 2, 33, 18, "#5c4766", null],
+  [0, 2, 33, 30, "#5c4766", null],
+  [0, 2, 34, 18, "#5c4766", null],
+  [0, 2, 34, 30, "#5c4766", null],
+  [0, 2, 35, 18, "#5c4766", null],
+  [0, 2, 35, 30, "#5c4766", null],
+  [0, 3, 33, 18, "#5c4766", null],
+  [0, 3, 34, 18, "#5c4766", null],
+  [0, 3, 35, 18, "#5c4766", null]
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "_note": "Hair the sheet draws with an extra outline column down its right side in the front step frame 3 (rows 21-35, one pixel outside the hair's edge, where frame 1 shows nothing) is the hair's own frame 1, so the right edge no longer bulges out one pixel every other step.",
+ "pixels": [
+  [0, 3, 21, 31, null, "#4f370d"],
+  [0, 3, 22, 32, null, "#4f370d"],
+  [0, 3, 23, 33, null, "#4f370d"],
+  [0, 3, 24, 33, null, "#4f370d"],
+  [0, 3, 25, 34, null, "#4f370d"],
+  [0, 3, 26, 34, null, "#4f370d"],
+  [0, 3, 27, 34, null, "#412c0b"],
+  [0, 3, 28, 34, null, "#412c0b"],
+  [0, 3, 30, 33, null, "#412c0b"],
+  [0, 3, 31, 33, null, "#412c0b"],
+  [0, 3, 32, 33, null, "#412c0b"],
+  [0, 3, 33, 33, null, "#412c0b"],
+  [0, 3, 34, 33, null, "#412c0b"],
+  [0, 3, 35, 33, null, "#412c0b"]
+ ]
+}

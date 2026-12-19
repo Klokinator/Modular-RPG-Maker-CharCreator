@@ -1,0 +1,9 @@
+{
+ "_note": "2 pixels of the collar at the jaw and neck in the front view's steps, which the cut gave the head: moved to the body that draws the rest of the collar, the head keeping the skin and outline its other frames draw there; the dark purple at the ear's foot in the front view's steps (the left ear in step 1, the right in step 3), which the sheet draws in every frame and the cut left out there: the head draws it in all four frames",
+ "pixels": [
+  [0, 1, 36, 18, null, "#393939"],
+  [0, 3, 36, 30, null, "#393939"],
+  [0, 1, 35, 18, "#5c4766", null],
+  [0, 3, 35, 30, "#5c4766", null]
+ ]
+}

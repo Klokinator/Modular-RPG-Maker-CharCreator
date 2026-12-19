@@ -1,0 +1,27 @@
+{
+ "_note": "In the left and right views the dark olive-brown pixel at the end of the hair below the ear, above the collar, is the hair's. The cut gave it to the body in three of the four frames of each side view, so with its own outfit it looked right, but under any other outfit the end of the hair lacked its last pixel and the outfit drew a dark dot on the collar. The hair draws it in every frame of both side views. The robe's navy shoulder-top and collar pixels the sheet draws just under the ends of the hair (#262f52 and #161b2e: at the top of each shoulder in the front view's standing frames, at the collar in the second step of the left and right views) were cut with the hair, so on any other body the hair drew navy dots beside that body's shoulders and collar, and the hair had a slot of the robe's colours: they go to the body (body patch). 1 pixel (#4a3d20) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the front view's first step and the head in the others: moved to the head, the hair drawing there what its other frames draw; the hair's under image there as in those frames. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [1, 0, 37, 26, "#4a3d20", null],
+  [1, 1, 37, 26, "#4a3d20", null],
+  [1, 2, 37, 26, "#4a3d20", null],
+  [2, 0, 37, 21, "#4a3d20", null],
+  [2, 1, 37, 21, "#4a3d20", null],
+  [2, 2, 37, 21, "#4a3d20", null],
+  [0, 0, 38, 16, null, "#161b2e"],
+  [0, 0, 38, 17, null, "#262f52"],
+  [0, 0, 38, 31, null, "#262f52"],
+  [0, 0, 38, 32, null, "#161b2e"],
+  [0, 2, 38, 16, null, "#161b2e"],
+  [0, 2, 38, 17, null, "#262f52"],
+  [0, 2, 38, 31, null, "#262f52"],
+  [0, 2, 38, 32, null, "#161b2e"],
+  [1, 3, 38, 25, null, "#161b2e"],
+  [1, 3, 38, 26, null, "#262f52"],
+  [2, 3, 38, 21, null, "#262f52"],
+  [2, 3, 38, 22, null, "#161b2e"],
+  [0, 1, 32, 30, null, "#4a3d20"]
+ ],
+ "under": [
+  [0, 1, 32, 30, "#4a3d20", null]
+ ]
+}

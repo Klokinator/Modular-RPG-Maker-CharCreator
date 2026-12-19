@@ -1,0 +1,21 @@
+{
+ "_note": "the left-facing side view's step: the hair its own sheet hid behind the body (the near shoulder and arm, the rear leg or the skirt in front of the long hair or the tail, swung in toward the back as the source draws the step), redrawn from the other step's hair swung the same way and the standing frames' hair, in the hair's own colours, on a layer behind the body; without it a narrower body showed the hair cut off along its own sheet's outline. In the right view the hair's outline pixel at the nape, which the sheet draws with the hair on three or four sides of it, was cut into the body: the hair had a hole there that showed the clothes through it under any other body, and in its own look the pixel kept its colour under a dye. It is the hair's now. 2 pixels (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the head in the front view's second step: drawn on the hair as in the others; the hair's under image there as in those frames. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [2, 0, 37, 19, "#5c4766", null],
+  [2, 2, 37, 19, "#5c4766", null],
+  [0, 3, 35, 18, "#5c4766", null],
+  [0, 3, 35, 30, "#5c4766", null]
+ ],
+ "behind": [
+  [1, 3, 37, 26, "#631d11"],
+  [1, 3, 37, 27, "#631d11"],
+  [1, 3, 38, 28, "#631d11"],
+  [1, 3, 39, 29, "#631d11"],
+  [1, 3, 40, 29, "#631d11"],
+  [1, 3, 41, 29, "#631d11"]
+ ],
+ "under": [
+  [0, 3, 35, 18, null, "#5c4766"],
+  [0, 3, 35, 30, null, "#5c4766"]
+ ]
+}

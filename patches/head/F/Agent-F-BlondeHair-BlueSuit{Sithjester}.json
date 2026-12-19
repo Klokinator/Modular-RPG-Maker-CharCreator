@@ -1,0 +1,13 @@
+{
+ "_note": "In walk frame 3 (front, left and right) the lower row of each eye was cut into the head in dark brown, leaving a brown bar under any other face's eyes on the step: those pixels are repainted in the head's skin as in frame 0.",
+ "pixels": [
+  [0, 3, 34, 21, "#ffc89b", "#7c513f"],
+  [0, 3, 34, 22, "#ffc89b", "#7c513f"],
+  [0, 3, 34, 26, "#ffc89b", "#7c513f"],
+  [0, 3, 34, 27, "#ffc89b", "#7c513f"],
+  [1, 3, 34, 20, "#ffc89b", "#7c513f"],
+  [1, 3, 34, 21, "#ffc89b", "#7c513f"],
+  [2, 3, 34, 26, "#ffc89b", "#7c513f"],
+  [2, 3, 34, 27, "#ffc89b", "#7c513f"]
+ ]
+}

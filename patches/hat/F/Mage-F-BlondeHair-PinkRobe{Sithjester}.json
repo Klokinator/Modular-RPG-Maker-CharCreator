@@ -1,0 +1,13 @@
+{
+ "_note": "The antenna on the right seen from the front and from behind (rows 0 and 3, frames 0-3) is a pixel short at its foot: the sheet draws the hair outline over the wire there, where on the left the wire is drawn over the hair. The pixel is the wire's own dark grey, mirroring the left antenna, so the two are the same size and stand at the same height over any hairstyle.",
+ "pixels": [
+  [0, 0, 22, 30, "#373737", null],
+  [0, 1, 22, 30, "#373737", null],
+  [0, 2, 22, 30, "#373737", null],
+  [0, 3, 22, 30, "#373737", null],
+  [3, 0, 21, 30, "#373737", null],
+  [3, 1, 21, 30, "#373737", null],
+  [3, 2, 21, 30, "#373737", null],
+  [3, 3, 21, 30, "#373737", null]
+ ]
+}

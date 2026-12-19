@@ -1,0 +1,9 @@
+{
+ "_note": "A hair pixel the sheet draws on the left eye's outer top corner in the front view's standing frames, and a hair pixel above the eye in the side views' second step, were cut into the face: the corner is eye outline as in the steps, the stray above the eye is removed",
+ "pixels": [
+  [0, 0, 31, 20, "#493357", "#663014"],
+  [0, 2, 31, 20, "#493357", "#663014"],
+  [1, 3, 30, 20, null, "#a97357"],
+  [2, 3, 30, 27, null, "#a97357"]
+ ]
+}

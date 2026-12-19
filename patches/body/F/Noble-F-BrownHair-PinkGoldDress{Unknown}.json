@@ -1,0 +1,19 @@
+{
+ "_note": "In the back view the step frames rebuilt the clothes under the hair otherwise than the two standing frames, lined up one row lower as the sheet draws its steps, so under a shorter hairstyle they blinked at every step: both steps take the standing frames' rebuilt pixels there. In the left and right view's steps the sheet's own hair covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any shorter hairstyle the gap fill painted hair colour there and the hair seemed to grow down the shoulders at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps.",
+ "pixels": [
+  [1, 1, 23, 21, "#836d26", null],
+  [2, 1, 23, 10, "#836d26", null],
+  [3, 1, 23, 12, "#ffd859", "#e7c353"],
+  [3, 1, 23, 18, "#836d26", "#ffd859"],
+  [3, 1, 23, 19, "#d3a720", "#ffd859"],
+  [3, 1, 23, 20, "#d3a720", "#b18d22"],
+  [3, 3, 23, 12, "#ffd859", "#b18d22"],
+  [3, 3, 23, 13, "#836d26", "#ffd859"],
+  [3, 3, 23, 14, "#836d26", "#ffd859"],
+  [3, 3, 23, 15, "#836d26", "#ffd859"],
+  [3, 3, 23, 16, "#836d26", "#ffd859"],
+  [3, 3, 23, 17, "#836d26", "#ffd859"],
+  [3, 3, 23, 19, "#d3a720", "#836d26"],
+  [3, 3, 23, 20, "#d3a720", "#e7c353"]
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "_note": "A hair strand the sheet draws over the outer column of the left eye in the front view's second step (frame 3) and over the eye's top corner in the right view's second step was cut into the face in hair colours: the face now draws the eye there as its other frames do, so the eye stays whole and still on other heads. A hair lock the sheet swings over the eye in step frame 3 (the outer column of the left front eye, the lid tip of the right-view eye) is replaced by the eye of frame 0.",
+ "pixels": [
+  [0, 3, 31, 20, "#493357", "#393939"],
+  [0, 3, 32, 20, "#7b7b82", "#474747"],
+  [0, 3, 33, 20, "#ccd4db", "#474747"],
+  [0, 3, 34, 20, "#ccd4db", "#393939"],
+  [2, 3, 31, 25, "#493357", "#474747"]
+ ]
+}

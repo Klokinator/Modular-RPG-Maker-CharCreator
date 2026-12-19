@@ -1,0 +1,17 @@
+{
+ "_note": "12 pixels of the gold earrings beside the jaw (x18 and x30 y34..35, x19 and x29 y36) that the head holds in the front view's standing frames: drawn in its steps too, where the sheet's collar covers them",
+ "pixels": [
+  [0, 1, 34, 18, "#5c4766", null],
+  [0, 1, 34, 30, "#5c4766", null],
+  [0, 1, 35, 18, "#f6cd41", null],
+  [0, 1, 35, 30, "#f6cd41", null],
+  [0, 1, 36, 19, "#f6cd41", "#7c513f"],
+  [0, 1, 36, 29, "#f6cd41", "#7c513f"],
+  [0, 3, 34, 18, "#5c4766", null],
+  [0, 3, 34, 30, "#5c4766", null],
+  [0, 3, 35, 18, "#f6cd41", null],
+  [0, 3, 35, 30, "#f6cd41", null],
+  [0, 3, 36, 19, "#f6cd41", "#7c513f"],
+  [0, 3, 36, 29, "#f6cd41", "#7c513f"]
+ ]
+}

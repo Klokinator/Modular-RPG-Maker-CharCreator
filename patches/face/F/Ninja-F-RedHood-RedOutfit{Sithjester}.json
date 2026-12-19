@@ -1,0 +1,13 @@
+{
+ "_note": "the eyes' lower row in the front view's second step, which its own sheet draws there alone in magenta: given the blue every other frame draws. The fringe-coloured pixel the sheet drew on the one lid, where the other eye has its dark outline, is the tip of the hair's fringe, not the face's: the face draws the lid's outline there, so no mark of the sheet's hair stays over the eye under another hair or a dyed one.",
+ "pixels": [
+  [0, 3, 34, 21, "#4e64e6", "#af1579"],
+  [0, 3, 34, 22, "#4e64e6", "#af1579"],
+  [0, 3, 34, 26, "#4e64e6", "#af1579"],
+  [0, 3, 34, 27, "#4e64e6", "#af1579"],
+  [0, 0, 31, 26, "#493357", "#9a821f"],
+  [0, 1, 31, 26, "#493357", "#9a821f"],
+  [0, 2, 31, 26, "#493357", "#9a821f"],
+  [0, 3, 31, 26, "#493357", "#9a821f"]
+ ]
+}

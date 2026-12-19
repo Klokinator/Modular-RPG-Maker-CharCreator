@@ -1,0 +1,8 @@
+{
+ "_note": "2 pixels of the right view's front outline (x30 y30..31, #5c4766) in its second step, which the cut gave the hair: drawn on the head as in its other frames. The right view's standing frame 2 draws one pixel of the fringe's blonde (#9c8a12, x30 y32) at the front of the cheek, apart from the rest of the hair, which the cut left in the head: under any other hair or a dye it showed an olive dot beside the eye once per walk cycle. It is the cheek's outline (#aa7162) as in the other frames; the sheet's own look draws the blonde tip (own_px in overrides.json)",
+ "pixels": [
+  [2, 3, 30, 30, "#5c4766", null],
+  [2, 3, 31, 30, "#5c4766", null],
+  [2, 2, 32, 30, "#aa7162", "#9c8a12"]
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "_note": "In the front view the ends of two dark red strands the sheet draws over the right eye were cut into the face, so on any other hair the eye had red corners: the eye is drawn as the mirror of the left one in all four front frames. The lock tip beside the eye in the left view is the hair's: the face held it in the hair's colour, so under another sheet's hair or none it stood as a speck at the eye; moved to the hair, and the eye there drawn as the face's other eye draws it.",
+ "pixels": [
+  [0, 0, 31, 26, null, "#411f1f"],
+  [0, 1, 31, 26, null, "#411f1f"],
+  [0, 2, 31, 26, null, "#411f1f"],
+  [0, 3, 31, 26, null, "#411f1f"],
+  [0, 0, 31, 28, "#493357", "#411f1f"],
+  [0, 1, 31, 28, "#493357", "#411f1f"],
+  [0, 2, 31, 28, "#493357", "#411f1f"],
+  [0, 3, 31, 28, "#493357", "#411f1f"],
+  [0, 0, 32, 28, "#7b7b82", "#301818"],
+  [0, 1, 32, 28, "#7b7b82", "#301818"],
+  [0, 2, 32, 28, "#7b7b82", "#301818"],
+  [0, 3, 32, 28, "#7b7b82", "#301818"],
+  [1, 0, 31, 22, "#493357", "#1d0f0f"],
+  [1, 1, 31, 22, "#493357", "#1d0f0f"],
+  [1, 2, 31, 22, "#493357", "#1d0f0f"],
+  [1, 3, 31, 22, "#493357", "#1d0f0f"]
+ ]
+}

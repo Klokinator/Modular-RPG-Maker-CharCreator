@@ -1,0 +1,12 @@
+{
+ "_note": "The hair's dark brown outline at the fringe's edge in the left view's second step (x20 y28) and at the lock's front edge beside the ear in the right view's first step (x23 y32), which the cut left in the head (see the head's patch), drawn on the hair as in its other frames; the under image there is unknown, as under the rest of the hair. 1 pixel (#503d32) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the left view's second step: drawn on the hair as in the others. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [1, 3, 28, 20, "#503d32", null],
+  [2, 1, 32, 23, "#503d32", null],
+  [1, 3, 38, 18, "#503d32", null]
+ ],
+ "under": [
+  [1, 3, 28, 20, null, "#503d32"],
+  [2, 1, 32, 23, null, "#503d32"]
+ ]
+}

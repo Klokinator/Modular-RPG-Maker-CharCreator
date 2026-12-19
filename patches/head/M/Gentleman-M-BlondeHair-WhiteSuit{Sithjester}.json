@@ -1,0 +1,8 @@
+{
+ "_note": "the dark purple at the ear's foot in the front view's steps (the right ear in step 1, the left in step 3), which the sheet draws in every frame and the cut left out there: the head draws it in all four frames. A skin shade the walk frames of a facing rebuilt differently under the sheet's own hair or headwear (1 pixel no sheet that shares this head shows) takes the shade the sheet draws at that spot in its like frames, the standing frames from a standing frame and the steps from a step, or the first standing frame's where it shows none: on a bald head or under a shorter hair the face no longer flickers a shade once per walk cycle. No pixel a sheet shows is changed.",
+ "pixels": [
+  [0, 1, 35, 30, "#5c4766", null],
+  [0, 3, 35, 18, "#5c4766", null],
+  [2, 3, 29, 29, "#7c513f", "#ffc89b"]
+ ]
+}

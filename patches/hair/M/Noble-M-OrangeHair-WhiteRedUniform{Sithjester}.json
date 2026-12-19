@@ -1,0 +1,23 @@
+{
+ "_note": "2 pixels of the hair beside the jaw in the front view's steps, which the cut gave the head: drawn here. The orange strands the sheet draws over the outer end of each brow and the outer top corner of each eye in front stand frames 0 and 2 are moved here from the face, in the same shades. In the side views' first step, the hair's outline pixel at the front of the nape, where it meets the collar (#5d2f03, the sheet draws it), was cut into the body: the hair had a notch there that showed the collar's red through it under any other body, blinking at every step, and in its own look the dark pixel stayed brown under a dye. It is the hair's now. In the side views' step 3 the forward curl reaches below the chin, two pixels further than the cut gave it (the body held them). 2 pixels (#5d2f03) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the left view's first step and the right view's first step and the body in the others: moved to the body, the hair drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [0, 0, 31, 20, "#ba5d02", null],
+  [0, 0, 31, 28, "#ba5d02", null],
+  [0, 0, 32, 20, "#7b3e03", null],
+  [0, 0, 32, 28, "#7b3e03", null],
+  [0, 1, 36, 19, "#5d2f03", null],
+  [0, 2, 31, 20, "#ba5d02", null],
+  [0, 2, 31, 28, "#ba5d02", null],
+  [0, 2, 32, 20, "#7b3e03", null],
+  [0, 2, 32, 28, "#7b3e03", null],
+  [0, 3, 36, 29, "#5d2f03", null],
+  [1, 1, 37, 25, "#5d2f03", null],
+  [2, 1, 37, 22, "#5d2f03", null],
+  [1, 3, 37, 19, "#a45304", null],
+  [1, 3, 37, 20, "#a45304", null],
+  [2, 3, 37, 27, "#a45304", null],
+  [2, 3, 37, 28, "#a45304", null],
+  [1, 1, 41, 28, null, "#5d2f03"],
+  [2, 1, 41, 19, null, "#5d2f03"]
+ ]
+}

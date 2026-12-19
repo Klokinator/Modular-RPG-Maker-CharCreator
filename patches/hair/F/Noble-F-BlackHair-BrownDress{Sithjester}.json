@@ -1,0 +1,10 @@
+{
+ "_note": "Rear standing frame 0 of the hair: the sheet draws its left crown curl two shades darker at y23-24 and adds an outline pixel at each side of the head at y25 (x13 and x35) that the other three rear frames lack, so the crown flickers every step cycle; those five pixels are the hair's own rear frame 2.",
+ "pixels": [
+  [3, 0, 23, 15, "#2e2e2e", "#0e0e0e"],
+  [3, 0, 23, 16, "#2e2e2e", "#0e0e0e"],
+  [3, 0, 24, 14, "#242424", "#0e0e0e"],
+  [3, 0, 25, 13, null, "#2e2e2e"],
+  [3, 0, 25, 35, null, "#2e2e2e"]
+ ]
+}

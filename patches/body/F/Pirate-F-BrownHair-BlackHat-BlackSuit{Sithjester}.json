@@ -1,0 +1,33 @@
+{
+ "_note": "In the back view, where the hair covers the clothes in all four frames, the steps rebuilt the nape in another colour than the standing frames though the body below moves as one, so under a shorter hairstyle it blinked at every step: the steps take the standing frames' pixels there. The back view's steps now take the standing frames' rebuilt pixels lined up one row lower, as the sheet draws its steps, over every rebuilt pixel of the rows they patch, and on both steps: some had taken the row above, or only part of a row, or one step. In the front and left view's steps the sheet's own hair covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any shorter hairstyle the gap fill painted hair colour there and the hair seemed to grow down the shoulders at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps. In the left view's steps the sheet's hat covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any other hat or hairstyle the gap fill painted there and the shoulders changed at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps.",
+ "pixels": [
+  [0, 3, 22, 23, "#7c513f", null],
+  [1, 1, 23, 16, "#aa7162", null],
+  [1, 1, 23, 17, "#aa7162", null],
+  [1, 1, 23, 18, "#aa7162", null],
+  [1, 1, 23, 19, "#aa7162", null],
+  [3, 1, 23, 8, "#7c513f", "#000000"],
+  [3, 1, 23, 9, "#545454", "#7c513f"],
+  [3, 1, 23, 10, "#ffebce", "#ffc89b"],
+  [3, 1, 23, 12, "#545454", "#811527"],
+  [3, 1, 23, 13, "#545454", "#811527"],
+  [3, 1, 23, 14, "#545454", "#811527"],
+  [3, 1, 23, 15, "#545454", "#811527"],
+  [3, 1, 23, 16, "#545454", "#811527"],
+  [3, 1, 23, 17, "#545454", "#811527"],
+  [3, 1, 23, 18, "#545454", "#811527"],
+  [3, 1, 23, 19, "#545454", "#811527"],
+  [3, 3, 23, 12, "#545454", "#811527"],
+  [3, 3, 23, 13, "#545454", "#811527"],
+  [3, 3, 23, 14, "#545454", "#811527"],
+  [3, 3, 23, 15, "#545454", "#811527"],
+  [3, 3, 23, 16, "#545454", "#811527"],
+  [3, 3, 23, 17, "#545454", "#811527"],
+  [3, 3, 23, 18, "#545454", "#811527"],
+  [3, 3, 23, 19, "#545454", "#811527"],
+  [3, 3, 23, 21, "#e8a08d", "#ffc89b"],
+  [3, 3, 23, 22, "#ffebce", "#ffc89b"],
+  [3, 3, 23, 23, "#545454", "#7c513f"],
+  [3, 3, 23, 24, "#7c513f", "#000000"]
+ ]
+}

@@ -1,0 +1,21 @@
+# Generated caches and editor/QA scratch output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+qa/
+Output/
+*.log
+*.tmp
+
+# Local editor state and regenerated extraction cache
+editor_prefs.json
+anchors_cache.json
+
+# Unrelated concept-art experiments, not used by the tool
+ImageGen/
+
+# OS/editor clutter
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

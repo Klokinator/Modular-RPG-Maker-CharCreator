@@ -1,0 +1,10 @@
+{
+ "_note": "In the last step the sheet drew grey strands of the hair over the outer corner of one eye in the front view and over the lid in the side view, where the other steps draw the eye: the face draws the eye there as in the other steps, so the eye no longer blinks grey on another hair.",
+ "pixels": [
+  [0, 3, 31, 20, "#493357", "#393939"],
+  [0, 3, 32, 20, "#7b7b82", "#252525"],
+  [0, 3, 33, 20, "#ccd4db", "#252525"],
+  [0, 3, 34, 20, "#ccd4db", "#393939"],
+  [2, 3, 31, 25, "#493357", "#252525"]
+ ]
+}

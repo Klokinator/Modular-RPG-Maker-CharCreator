@@ -1,0 +1,19 @@
+{
+ "gender": "M",
+ "body": "Noble-M-BlondeHair-PurpleCape-GoldCrown{Sithjester}",
+ "head": "Noble-M-SilverHair-BlackSuit{Unknown}",
+ "face": "Officer-M-GreyUniform-PeakedCap{Sithjester}",
+ "hat": "Soldier-M-BlondeHair-DarkBlueUniform-Cap{Sithjester}",
+ "hair": "Villager-F-BrownHair-PinkBlueDress{Unknown}",
+ "skin": "pale",
+ "hair_color": "silver",
+ "eye_color": "hazel",
+ "cloth": [
+  "white",
+  "sky",
+  "gold",
+  null
+ ],
+ "palette": "Snow",
+ "hat_color": "white"
+}

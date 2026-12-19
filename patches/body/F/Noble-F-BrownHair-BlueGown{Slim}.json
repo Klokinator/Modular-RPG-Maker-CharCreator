@@ -1,0 +1,25 @@
+{
+ "_note": "In the back view, where the hair covers the clothes in all four frames, the steps rebuilt the nape in another colour than the standing frames though the body below moves as one, so under a shorter hairstyle it blinked at every step: the steps take the standing frames' pixels there. The back view's steps now take the standing frames' rebuilt pixels lined up one row lower, as the sheet draws its steps, over every rebuilt pixel of the rows they patch, and on both steps: some had taken the row above, or only part of a row, or one step. In the front and back view's steps the sheet's own hair covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any shorter hairstyle the gap fill painted hair colour there and the hair seemed to grow down the shoulders at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps. Seen from behind, the back of the neck under the hair, which the cut took from walk frames that drew it a pixel or more aside in the steps, is the body's own steady neck: it is drawn here in the body's skin ramp and outline the same in every walk frame, so under a short hairstyle or none it no longer wobbles at each step.",
+ "pixels": [
+  [0, 1, 21, 24, "#090f45", null],
+  [0, 1, 22, 25, "#090f45", null],
+  [0, 3, 21, 8, "#090f45", null],
+  [0, 3, 22, 7, "#090f45", null],
+  [3, 1, 22, 12, "#040721", null],
+  [3, 1, 23, 13, "#202e77", "#224f93"],
+  [3, 1, 23, 14, "#202e77", "#224f93"],
+  [3, 1, 23, 15, "#202e77", "#224f93"],
+  [3, 1, 23, 16, "#202e77", "#224f93"],
+  [3, 1, 23, 17, "#202e77", "#224f93"],
+  [3, 1, 23, 18, "#202e77", "#224f93"],
+  [3, 3, 22, 20, "#040721", null],
+  [3, 3, 23, 14, "#202e77", "#224f93"],
+  [3, 3, 23, 15, "#202e77", "#224f93"],
+  [3, 3, 23, 16, "#202e77", "#224f93"],
+  [3, 3, 23, 17, "#202e77", "#224f93"],
+  [3, 3, 23, 18, "#202e77", "#224f93"],
+  [3, 3, 23, 19, "#202e77", "#224f93"],
+  [3, 1, 23, 12, "#090f45", "#202e77"],
+  [3, 3, 23, 20, "#090f45", "#202e77"]
+ ]
+}

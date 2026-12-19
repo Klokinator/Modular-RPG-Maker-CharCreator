@@ -1,0 +1,43 @@
+{
+ "_note": "each side view's step: the hair its own sheet hid behind the body (the near shoulder and arm, the rear leg or the skirt in front of the long hair or the tail, swung in toward the back as the source draws the step), redrawn from the other step's hair swung the same way and the standing frames' hair, in the hair's own colours, on a layer behind the body; without it a narrower body showed the hair cut off along its own sheet's outline; and the back view's first step: the gown's shoulder edge on the left (two dark red pixels and two red ones under them, the mirror of what the other step's body draws) was cut as a 4-pixel diagonal piece of hair hanging past the locks' end, and goes back to the body (see the body patch). The strand tip beside the eye's inner corner in the front view (#83220f) is the hair's own, drawn as its sheet draws it; the face held it. The lock tip beside the eye in the right view is the hair's own, drawn as its sheet draws it; the face held it.",
+ "pixels": [
+  [3, 1, 42, 17, null, "#83220f"],
+  [3, 1, 42, 18, null, "#83220f"],
+  [3, 1, 43, 18, null, "#9f191c"],
+  [3, 1, 43, 19, null, "#9f191c"],
+  [0, 0, 31, 22, "#83220f", null],
+  [0, 1, 31, 22, "#83220f", null],
+  [0, 2, 31, 22, "#83220f", null],
+  [0, 3, 31, 22, "#83220f", null],
+  [2, 0, 31, 25, "#83220f", null],
+  [2, 1, 31, 25, "#83220f", null],
+  [2, 2, 31, 25, "#83220f", null],
+  [2, 3, 31, 25, "#83220f", null],
+  [2, 0, 31, 26, "#5c190c", null],
+  [2, 1, 31, 26, "#5c190c", null],
+  [2, 2, 31, 26, "#5c190c", null],
+  [2, 3, 31, 26, "#5c190c", null]
+ ],
+ "behind": [
+  [1, 3, 38, 21, "#9f191c"],
+  [1, 3, 38, 22, "#b63a33"],
+  [1, 3, 38, 26, "#5c190c"],
+  [1, 3, 38, 27, "#5c190c"],
+  [1, 3, 38, 28, "#9f191c"],
+  [1, 3, 39, 27, "#5c190c"],
+  [1, 3, 39, 28, "#5c190c"],
+  [1, 3, 40, 28, "#5c190c"],
+  [1, 3, 40, 29, "#83220f"],
+  [2, 3, 38, 18, "#83220f"],
+  [2, 3, 38, 19, "#5c190c"],
+  [2, 3, 38, 20, "#5c190c"],
+  [2, 3, 38, 21, "#5c190c"],
+  [2, 3, 38, 25, "#9f191c"],
+  [2, 3, 39, 18, "#5c190c"],
+  [2, 3, 39, 19, "#5c190c"],
+  [2, 3, 39, 23, "#83220f"],
+  [2, 3, 39, 25, "#83220f"],
+  [2, 3, 40, 18, "#5c190c"],
+  [2, 3, 41, 17, "#5c190c"]
+ ]
+}

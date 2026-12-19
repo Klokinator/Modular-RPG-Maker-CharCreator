@@ -1,0 +1,17 @@
+{
+ "_note": "The skin's pale shine on the forehead in the front view, 3 pixels a walk frame, drawn here as on the head it shares with the orange-haired princess, so the shine follows the skin tone under any hair. On its own sheet the tiara covers it, so its own look is unchanged.",
+ "pixels": [
+  [0, 0, 27, 23, "#fffff3", "#ffc89b"],
+  [0, 0, 27, 24, "#fffff3", "#ffc89b"],
+  [0, 0, 27, 25, "#fffff3", "#ffc89b"],
+  [0, 1, 27, 23, "#fffff3", "#ffc89b"],
+  [0, 1, 27, 24, "#fffff3", "#ffc89b"],
+  [0, 1, 27, 25, "#fffff3", "#ffc89b"],
+  [0, 2, 27, 23, "#fffff3", "#ffc89b"],
+  [0, 2, 27, 24, "#fffff3", "#ffc89b"],
+  [0, 2, 27, 25, "#fffff3", "#ffc89b"],
+  [0, 3, 27, 23, "#fffff3", "#ffc89b"],
+  [0, 3, 27, 24, "#fffff3", "#ffc89b"],
+  [0, 3, 27, 25, "#fffff3", "#ffc89b"]
+ ]
+}

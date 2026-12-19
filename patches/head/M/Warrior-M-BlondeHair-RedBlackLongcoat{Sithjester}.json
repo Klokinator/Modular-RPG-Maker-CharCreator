@@ -1,0 +1,17 @@
+{
+ "_note": "The skin's pale shine the sheet draws through a gap in the hair (between the locks of the fringe in the front and left views) was cut into the hair: drawn here in the head's own shine colour, so its own look stays as the source draws it and the shine follows the skin tone.",
+ "pixels": [
+  [0, 0, 29, 27, "#fffff3", "#ffc89b"],
+  [0, 1, 29, 27, "#fffff3", "#ffc89b"],
+  [0, 2, 29, 27, "#fffff3", "#ffc89b"],
+  [0, 3, 29, 27, "#fffff3", "#ffc89b"],
+  [0, 0, 30, 25, "#fffff3", "#ffc89b"],
+  [0, 1, 30, 25, "#fffff3", "#ffc89b"],
+  [0, 2, 30, 25, "#fffff3", "#ffc89b"],
+  [0, 3, 30, 25, "#fffff3", "#ffc89b"],
+  [1, 0, 29, 22, "#fffff3", "#ffc89b"],
+  [1, 1, 29, 22, "#fffff3", "#ffc89b"],
+  [1, 2, 29, 22, "#fffff3", "#ffc89b"],
+  [1, 3, 29, 22, "#fffff3", "#ffc89b"]
+ ]
+}

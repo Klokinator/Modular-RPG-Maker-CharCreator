@@ -1,0 +1,15 @@
+{
+ "_note": "The ears in the front view (both in standing frame 0, the right one in step 1, the left in step 3) are the head's, as in frame 2: cleared from the hair.",
+ "pixels": [
+  [0, 0, 31, 17, null, "#aa7162"],
+  [0, 0, 32, 17, null, "#ffc89b"],
+  [0, 0, 33, 17, null, "#aa7162"],
+  [0, 0, 31, 31, null, "#aa7162"],
+  [0, 0, 32, 31, null, "#ffc89b"],
+  [0, 0, 33, 31, null, "#aa7162"],
+  [0, 1, 31, 31, null, "#aa7162"],
+  [0, 1, 32, 31, null, "#ffc89b"],
+  [0, 3, 31, 17, null, "#aa7162"],
+  [0, 3, 32, 17, null, "#ffc89b"]
+ ]
+}

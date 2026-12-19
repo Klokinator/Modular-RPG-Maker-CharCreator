@@ -1,0 +1,8 @@
+{
+ "_note": "The hood's lower corner seen from behind, which the sheet draws in a slate grey (#456060) in all four back frames, is cut into the hood only in the step frames 1 and 3 (in the standing frames 0 and 2 the cut gives it to the body). The grey lies outside the hood's ramp, so on any hood colour it showed as a slate dot at the corner in the step frames only, blinking as the character walked. It is cleared here, so the hood's corner ends on its dark outline in all four back frames alike, as it already did in the standing frames, and what is under it shows there. 1 pixel (#000000) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hat in the right view's first step and the body in the others: moved to the body, the hat drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [3, 1, 40, 13, null, "#456060"],
+  [3, 3, 40, 35, null, "#456060"],
+  [2, 1, 38, 20, null, "#000000"]
+ ]
+}

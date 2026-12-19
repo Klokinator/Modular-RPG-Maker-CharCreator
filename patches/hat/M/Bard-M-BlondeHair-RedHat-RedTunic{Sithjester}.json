@@ -1,0 +1,7 @@
+{
+ "_note": "In the back view's standing frames the sheet draws the top of the hat's feather above the frame's top edge (it shows in the bottom row of the frame above), so the cut lost it, and on a body that stands lower than this one the tip blinked off when standing and on again at each step, which draws it. The standing frames take those pixels as the steps draw them, one row higher.",
+ "pixels": [
+  [3, 0, 16, 34, "#646464", null],
+  [3, 2, 16, 34, "#646464", null]
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "_note": "the right-facing side view's step: the hair its own sheet hid behind the body (the near shoulder and arm, the rear leg or the skirt in front of the long hair or the tail, swung in toward the back as the source draws the step), redrawn from the other step's hair swung the same way and the standing frames' hair, in the hair's own colours, on a layer behind the body; without it a narrower body showed the hair cut off along its own sheet's outline",
+ "behind": [
+  [2, 3, 37, 19, "#0e0b0a"],
+  [2, 3, 38, 19, "#0e0b0a"],
+  [2, 3, 39, 18, "#0e0b0a"],
+  [2, 3, 40, 18, "#0e0b0a"],
+  [2, 3, 41, 18, "#0e0b0a"],
+  [2, 3, 42, 17, "#0e0b0a"]
+ ]
+}

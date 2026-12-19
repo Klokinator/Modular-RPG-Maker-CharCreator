@@ -1,0 +1,9 @@
+{
+ "_note": "The cheek's edge beside the eye in the front view's steps (right side y32..33 x30 in the first step, left side x18 in the second), which the sheet hides under the swinging hair: the head had a notch there, so without this hair the face's edge jumped in and out by a pixel at the eye in every step. Drawn here as the standing frames draw it (the outline purple where the lash meets it, the outline skin below).",
+ "pixels": [
+  [0, 1, 32, 30, "#493357", null],
+  [0, 1, 33, 30, "#aa7162", null],
+  [0, 3, 32, 18, "#493357", null],
+  [0, 3, 33, 18, "#aa7162", null]
+ ]
+}

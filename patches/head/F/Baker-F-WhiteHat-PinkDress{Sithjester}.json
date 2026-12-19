@@ -1,0 +1,15 @@
+{
+ "_note": "in the right view: the ear's dot behind the eye given back the shade the sheet draws in every frame (the cut had lightened it in frames 1 and 2), and the jaw's two outline pixels the sheet draws in the hair's red-brown in frame 0 alone given the outline brown of the other three frames; and in the back view's steps, the three-pixel neck shade under the skull, which the sheet draws only while stepping (the body bobs a pixel lower and shows the top of its neck), goes to the body: on the head, apart from the skull, it floated between the head and the collar of another body",
+ "pixels": [
+  [2, 1, 31, 24, "#aa7162", "#e8a08d"],
+  [2, 2, 31, 24, "#aa7162", "#e8a08d"],
+  [2, 0, 35, 30, "#7c513f", "#7d3a19"],
+  [2, 0, 36, 29, "#7c513f", "#7d3a19"],
+  [3, 1, 37, 23, null, "#aa7162"],
+  [3, 1, 37, 24, null, "#aa7162"],
+  [3, 1, 37, 25, null, "#aa7162"],
+  [3, 3, 37, 23, null, "#aa7162"],
+  [3, 3, 37, 24, null, "#aa7162"],
+  [3, 3, 37, 25, null, "#aa7162"]
+ ]
+}

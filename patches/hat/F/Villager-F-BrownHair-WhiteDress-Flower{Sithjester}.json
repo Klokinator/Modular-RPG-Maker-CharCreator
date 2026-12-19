@@ -1,0 +1,9 @@
+{
+ "_note": "The black outer lash beside the right eye in the front view (#1e1e1e) is the face's lash, not the flower: it goes to the hair, which holds the left one; worn over another sheet's face the hat drew it as a lone black dot in the hair.",
+ "pixels": [
+  [0, 0, 32, 30, null, "#1e1e1e"],
+  [0, 1, 32, 30, null, "#1e1e1e"],
+  [0, 2, 32, 30, null, "#1e1e1e"],
+  [0, 3, 32, 30, null, "#1e1e1e"]
+ ]
+}

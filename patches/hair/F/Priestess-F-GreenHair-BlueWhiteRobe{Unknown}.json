@@ -1,0 +1,13 @@
+{
+ "_note": "Outline the sheet hides under the white headband in the side views (frames 0-3 of rows 1 and 2): with the headband cut away the hair's top edge steps one pixel inside every head's skull at the brow, so a pixel of the head's outline shows on the hair's edge. One pixel of the hair's own dark outline closes the step.",
+ "pixels": [
+  [1, 0, 24, 18, "#296e3a", null],
+  [1, 1, 24, 18, "#296e3a", null],
+  [1, 2, 24, 18, "#296e3a", null],
+  [1, 3, 24, 18, "#296e3a", null],
+  [2, 0, 24, 29, "#296e3a", null],
+  [2, 1, 24, 29, "#296e3a", null],
+  [2, 2, 24, 29, "#296e3a", null],
+  [2, 3, 24, 29, "#296e3a", null]
+ ]
+}

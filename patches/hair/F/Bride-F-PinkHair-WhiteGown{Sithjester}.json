@@ -1,0 +1,27 @@
+{
+ "_note": "In the left and right view the hair's outline pixel at the nape, which the sheet draws with the hair on three or four sides of it, was cut into the body: the hair had a hole there that showed the clothes through it under any other body, and in its own look the pixel kept its colour under a dye. It is the hair's now. It is drawn in the hair's own #5d4c47, not the outline's #5c4766: in that colour, against the grey below it, it took that grey out of the hair into an accent a dye leaves alone. In the back view the veil's end at the nape (one row below the hair's edge, one row lower in the steps) and the grey of its hem past the shoulder in the back steps were cut into the body: they are the hair's now, drawn here at the body's anchor where the sheet shows them.",
+ "pixels": [
+  [1, 0, 37, 20, "#5d4c47", null],
+  [1, 2, 37, 20, "#5d4c47", null],
+  [2, 0, 37, 27, "#5d4c47", null],
+  [2, 2, 37, 27, "#5d4c47", null],
+  [3, 0, 41, 22, "#888888", null],
+  [3, 0, 41, 23, "#86756f", null],
+  [3, 0, 41, 24, "#86756f", null],
+  [3, 0, 41, 25, "#86756f", null],
+  [3, 0, 41, 26, "#888888", null],
+  [3, 1, 39, 14, "#888888", null],
+  [3, 1, 39, 15, "#888888", null],
+  [3, 1, 39, 16, "#888888", null],
+  [3, 1, 41, 23, "#888888", null],
+  [3, 2, 41, 22, "#888888", null],
+  [3, 2, 41, 23, "#86756f", null],
+  [3, 2, 41, 24, "#86756f", null],
+  [3, 2, 41, 25, "#86756f", null],
+  [3, 2, 41, 26, "#888888", null],
+  [3, 3, 39, 32, "#888888", null],
+  [3, 3, 39, 33, "#888888", null],
+  [3, 3, 39, 34, "#888888", null],
+  [3, 3, 41, 25, "#888888", null]
+ ]
+}

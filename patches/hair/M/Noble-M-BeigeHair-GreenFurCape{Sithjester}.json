@@ -1,0 +1,21 @@
+{
+ "_note": "The two green tufts beside the neck in the left and right views are the top of the fur collar, the body's: the hair held them, so they stayed green on a dyed collar and were missing under another hairstyle or none. Cleared here and drawn in the body.",
+ "pixels": [
+  [1, 0, 36, 26, null, "#6cb47a"],
+  [1, 0, 36, 29, null, "#6cb47a"],
+  [1, 1, 36, 26, null, "#6cb47a"],
+  [1, 1, 36, 29, null, "#6cb47a"],
+  [1, 2, 36, 26, null, "#6cb47a"],
+  [1, 2, 36, 29, null, "#6cb47a"],
+  [1, 3, 36, 26, null, "#6cb47a"],
+  [1, 3, 36, 29, null, "#6cb47a"],
+  [2, 0, 36, 18, null, "#6cb47a"],
+  [2, 0, 36, 21, null, "#6cb47a"],
+  [2, 1, 36, 18, null, "#6cb47a"],
+  [2, 1, 36, 21, null, "#6cb47a"],
+  [2, 2, 36, 18, null, "#6cb47a"],
+  [2, 2, 36, 21, null, "#6cb47a"],
+  [2, 3, 36, 18, null, "#6cb47a"],
+  [2, 3, 36, 21, null, "#6cb47a"]
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "_note": "the dark purple at the ear's foot in the front view's steps (the right ear in step 1, the left in step 3), which the sheet draws in every frame and the cut left out there: the head draws it in all four frames. The skin's pale shine the sheet draws through a gap in the hair (on the cheek in the right view, 2 pixels a walk frame) was cut into the hair: drawn here in the head's own shine colour, so its own look stays as the source draws it and the shine follows the skin tone.",
+ "pixels": [
+  [0, 1, 35, 30, "#5c4766", null],
+  [0, 3, 35, 18, "#5c4766", null],
+  [2, 0, 30, 25, "#fffff3", "#ffc89b"],
+  [2, 0, 30, 26, "#fffff3", "#ffc89b"],
+  [2, 1, 30, 25, "#fffff3", "#ffc89b"],
+  [2, 1, 30, 26, "#fffff3", "#ffc89b"],
+  [2, 2, 30, 25, "#fffff3", "#ffc89b"],
+  [2, 2, 30, 26, "#fffff3", "#ffc89b"],
+  [2, 3, 30, 25, "#fffff3", "#ffc89b"],
+  [2, 3, 30, 26, "#fffff3", "#ffc89b"]
+ ]
+}

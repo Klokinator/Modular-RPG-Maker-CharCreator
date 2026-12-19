@@ -1,0 +1,30 @@
+{
+ "_note": "In the back view, where the hair covers the clothes in all four frames, the steps rebuilt the nape in another colour than the standing frames though the body below moves as one, so under a shorter hairstyle it blinked at every step: the steps take the standing frames' pixels there. The back view's steps now take the standing frames' rebuilt pixels lined up one row lower, as the sheet draws its steps, over every rebuilt pixel of the rows they patch, and on both steps: some had taken the row above, or only part of a row, or one step. In the steps, the ends of the hair that hang out from under the hood over the shawl, at the shoulder in the front view's steps, were cut into the body in the hair's golds, so a hair dye left them gold and they showed as specks at the shoulder under any other head: they are the hair's, and under them the sheet shows only the ground, so the body is empty there.",
+ "pixels": [
+  [3, 1, 24, 7, "#526e7c", "#455d69"],
+  [3, 1, 24, 8, "#526e7c", "#455d69"],
+  [3, 1, 24, 10, "#526e7c", "#455d69"],
+  [3, 1, 24, 11, "#526e7c", "#455d69"],
+  [3, 1, 24, 13, "#455d69", "#526e7c"],
+  [3, 1, 24, 14, "#455d69", "#526e7c"],
+  [3, 1, 24, 15, "#455d69", "#526e7c"],
+  [3, 1, 24, 16, "#455d69", "#526e7c"],
+  [3, 1, 24, 17, "#455d69", "#526e7c"],
+  [3, 1, 24, 18, "#455d69", "#526e7c"],
+  [3, 1, 24, 19, "#455d69", "#526e7c"],
+  [3, 3, 24, 11, "#526e7c", "#455d69"],
+  [3, 3, 24, 13, "#455d69", "#526e7c"],
+  [3, 3, 24, 14, "#455d69", "#526e7c"],
+  [3, 3, 24, 15, "#455d69", "#526e7c"],
+  [3, 3, 24, 16, "#455d69", "#526e7c"],
+  [3, 3, 24, 17, "#455d69", "#526e7c"],
+  [3, 3, 24, 18, "#455d69", "#526e7c"],
+  [3, 3, 24, 19, "#455d69", "#526e7c"],
+  [0, 1, 23, 26, null, "#7e6a3e"],
+  [0, 1, 23, 27, null, "#a58a51"],
+  [0, 1, 24, 27, null, "#7e6a3e"],
+  [0, 3, 23, 5, null, "#a58a51"],
+  [0, 3, 23, 6, null, "#7e6a3e"],
+  [0, 3, 24, 5, null, "#7e6a3e"]
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "gender": "F",
+ "body": "Mage-F-BlondeHair-LavenderDress{Sithjester}",
+ "head": "Soldier-F-BlondeHair-BrownUniform{Sithjester}",
+ "face": "Knight-F-BrownHair-GreyTunic{Sithjester}",
+ "hat": "Dancer-F-BlondeHair-BlueHeadband-OrangeDress{Sithjester}",
+ "hair": "OfficeWorker-F-BlondeHair-BlueSuit{Sithjester}",
+ "skin": "brown",
+ "hair_color": "ginger",
+ "eye_color": "hazel",
+ "cloth": [
+  "olive",
+  "brown",
+  "black",
+  null
+ ],
+ "palette": "Olive drab",
+ "hat_color": "olive"
+}

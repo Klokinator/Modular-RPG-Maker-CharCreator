@@ -1,0 +1,8 @@
+{
+ "_note": "1 pixel (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the left view's first step: drawn on the head as in the others; 2 pixels (#e8a08d, #ffc89b) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the head in the front view's first step and the hair in the others: moved to the hair, the head drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [0, 1, 31, 17, null, "#e8a08d"],
+  [0, 1, 32, 17, null, "#ffc89b"],
+  [1, 1, 36, 27, "#5c4766", null]
+ ]
+}

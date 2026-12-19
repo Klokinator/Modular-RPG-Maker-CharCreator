@@ -1,0 +1,20 @@
+{
+ "_note": "Front: the fringe parting tip #2b1c0f/#392413 at head-space (29,23), (29,24), (30,24) the hat patch took off the hat is drawn on the hair, where the source has it. 1 pixel (#895429) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the back view's second step and the hat in the others: moved to the hat, the hair drawing there what its other frames draw; 2 pixels (#5c391c, #724724) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hat in the back view's first step: drawn on the hair as in the others. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [0, 0, 29, 23, "#2b1c0f", null],
+  [0, 0, 29, 24, "#392413", null],
+  [0, 0, 30, 24, "#2b1c0f", null],
+  [0, 1, 29, 23, "#2b1c0f", null],
+  [0, 1, 29, 24, "#392413", null],
+  [0, 1, 30, 24, "#2b1c0f", null],
+  [0, 2, 29, 23, "#2b1c0f", null],
+  [0, 2, 29, 24, "#392413", null],
+  [0, 2, 30, 24, "#2b1c0f", null],
+  [0, 3, 29, 23, "#2b1c0f", null],
+  [0, 3, 29, 24, "#392413", null],
+  [0, 3, 30, 24, "#2b1c0f", null],
+  [3, 3, 26, 31, null, "#895429"],
+  [3, 1, 27, 17, "#724724", null],
+  [3, 1, 27, 18, "#5c391c", null]
+ ]
+}

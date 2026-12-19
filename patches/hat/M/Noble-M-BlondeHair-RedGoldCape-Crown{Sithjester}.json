@@ -1,0 +1,33 @@
+{
+ "_note": "The two forehead pixels the sheet paints in #ffdcad between the strands of its own fringe just under the crown in the down view (head-space row 26, x 22 and x 26, every walk frame) are the head's skin, not the crown's: the cut gave them to the hat, so on any other hair the crown carried two pale dots floating one row below its rim. Cleared from the hat. In the side views' standing frames the sheet draws the top of the crown above the frame's top edge (it shows in the bottom row of the frame above), so the cut lost it, and on a body that stands lower than this one the tip blinked off when standing and on again at each step, which draws it. The standing frames take those pixels as the steps draw them, one row higher.",
+ "pixels": [
+  [0, 0, 26, 22, null, "#ffdcad"],
+  [0, 0, 26, 26, null, "#ffdcad"],
+  [0, 1, 26, 22, null, "#ffdcad"],
+  [0, 1, 26, 26, null, "#ffdcad"],
+  [0, 2, 26, 22, null, "#ffdcad"],
+  [0, 2, 26, 26, null, "#ffdcad"],
+  [0, 3, 26, 22, null, "#ffdcad"],
+  [0, 3, 26, 26, null, "#ffdcad"],
+  [1, 0, 17, 22, "#44181f", null],
+  [1, 0, 17, 23, "#44181f", null],
+  [1, 0, 17, 24, "#44181f", null],
+  [1, 0, 17, 25, "#44181f", null],
+  [1, 0, 17, 26, "#44181f", null],
+  [1, 2, 17, 22, "#44181f", null],
+  [1, 2, 17, 23, "#44181f", null],
+  [1, 2, 17, 24, "#44181f", null],
+  [1, 2, 17, 25, "#44181f", null],
+  [1, 2, 17, 26, "#44181f", null],
+  [2, 0, 17, 21, "#44181f", null],
+  [2, 0, 17, 22, "#44181f", null],
+  [2, 0, 17, 23, "#44181f", null],
+  [2, 0, 17, 24, "#44181f", null],
+  [2, 0, 17, 25, "#44181f", null],
+  [2, 2, 17, 21, "#44181f", null],
+  [2, 2, 17, 22, "#44181f", null],
+  [2, 2, 17, 23, "#44181f", null],
+  [2, 2, 17, 24, "#44181f", null],
+  [2, 2, 17, 25, "#44181f", null]
+ ]
+}

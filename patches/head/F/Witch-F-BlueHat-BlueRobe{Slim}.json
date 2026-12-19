@@ -1,0 +1,7 @@
+{
+ "_note": "2 pixels of a strand on the cheek in the left view's first step and the right view's first step, which its own sheet draws there alone and no part of a hat sheet keeps: given the skin every other frame draws there",
+ "pixels": [
+  [1, 1, 34, 24, "#ffebce", "#ffd859"],
+  [2, 1, 34, 23, "#ffebce", "#ffd859"]
+ ]
+}

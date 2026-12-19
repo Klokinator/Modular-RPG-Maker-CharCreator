@@ -1,0 +1,9 @@
+{
+ "_note": "In the first front standing frame the tip of the left lock (#4b1810, #1d0b0b, #3f1817 at x 10-11, y 20-22 of the walk frame) was cut into the body, not the hair (the second standing frame keeps its tip in the hair): it is drawn in the hair there, in its own sheet's colours, so its own look keeps it and the body under it is cleared (see the body patch).",
+ "pixels": [
+  [0, 0, 36, 18, "#4b1810", null],
+  [0, 0, 36, 19, "#1d0b0b", null],
+  [0, 0, 37, 19, "#3f1817", null],
+  [0, 0, 38, 19, "#3f1817", null]
+ ]
+}

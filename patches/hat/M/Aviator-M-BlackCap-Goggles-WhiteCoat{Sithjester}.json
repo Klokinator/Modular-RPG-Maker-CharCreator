@@ -1,0 +1,27 @@
+{
+ "_note": "The light grey hair highlight the sheet draws below the outer edge of the left goggle lens in front step frame 1 and of the right one in frame 3 is moved here from the face, in this hat's own light grey. The skin its sheet shows through the two small slits in the cap's side, above the ear in the left and right views, was left out of the hat, so on another head or hair what lay under them showed through as dots (a black or white fringe, a bald head's shine) inside the cap. The hat draws that skin in the sheet's own shade (it moves with the skin worn, and the hat has no \"shade\" key, so it hides what lies under it).",
+ "pixels": [
+  [0, 1, 35, 17, "#a4a4a4", null],
+  [0, 1, 35, 18, "#a4a4a4", null],
+  [0, 1, 36, 16, "#a4a4a4", null],
+  [0, 3, 35, 30, "#a4a4a4", null],
+  [0, 3, 35, 31, "#a4a4a4", null],
+  [0, 3, 36, 32, "#a4a4a4", null],
+  [1, 0, 26, 19, "#aa7162", null],
+  [1, 0, 27, 18, "#aa7162", null],
+  [1, 1, 26, 19, "#aa7162", null],
+  [1, 1, 27, 18, "#aa7162", null],
+  [1, 2, 26, 19, "#aa7162", null],
+  [1, 2, 27, 18, "#aa7162", null],
+  [1, 3, 26, 19, "#aa7162", null],
+  [1, 3, 27, 18, "#aa7162", null],
+  [2, 0, 26, 28, "#aa7162", null],
+  [2, 0, 27, 27, "#aa7162", null],
+  [2, 1, 26, 28, "#aa7162", null],
+  [2, 1, 27, 27, "#aa7162", null],
+  [2, 2, 26, 28, "#aa7162", null],
+  [2, 2, 27, 27, "#aa7162", null],
+  [2, 3, 26, 28, "#aa7162", null],
+  [2, 3, 27, 27, "#aa7162", null]
+ ]
+}

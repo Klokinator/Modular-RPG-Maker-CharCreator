@@ -1,0 +1,33 @@
+{
+ "_note": "In the back view the step frames rebuilt the clothes under the hair otherwise than the two standing frames, lined up one row lower as the sheet draws its steps, so under a shorter hairstyle they blinked at every step: both steps take the standing frames' rebuilt pixels there. In the left and right view's steps the sheet's own hair covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any shorter hairstyle the gap fill painted hair colour there and the hair seemed to grow down the shoulders at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps. The small exposed far toe under the hem takes the outline and interior material of the forward shoe. 1 pixel (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the left view's second step and the hair in the others: moved to the hair, the body drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [1, 1, 23, 19, "#aa7162", null],
+  [1, 1, 39, 9, "#1f1f1f", "#5c4766"],
+  [1, 1, 40, 8, "#373737", "#5c4766"],
+  [1, 1, 40, 9, "#373737", "#5c4766"],
+  [1, 1, 40, 10, "#373737", "#5c4766"],
+  [1, 1, 41, 8, "#000000", "#5c4766"],
+  [1, 1, 41, 9, "#000000", "#5c4766"],
+  [1, 1, 41, 10, "#000000", "#5c4766"],
+  [1, 1, 41, 11, "#000000", "#5c4766"],
+  [2, 1, 23, 11, "#5c4766", null],
+  [2, 1, 23, 12, "#e8a08d", null],
+  [2, 1, 39, 22, "#1f1f1f", "#5c4766"],
+  [2, 1, 40, 21, "#373737", "#5c4766"],
+  [2, 1, 40, 22, "#373737", "#5c4766"],
+  [2, 1, 40, 23, "#373737", "#5c4766"],
+  [2, 1, 41, 20, "#000000", "#5c4766"],
+  [2, 1, 41, 21, "#000000", "#5c4766"],
+  [2, 1, 41, 22, "#000000", "#5c4766"],
+  [2, 1, 41, 23, "#000000", "#5c4766"],
+  [3, 1, 23, 12, "#8b0505", "#860606"],
+  [3, 1, 23, 14, "#c80606", "#db0707"],
+  [3, 1, 23, 18, "#c80606", "#db0707"],
+  [3, 1, 23, 22, "#ffebce", "#ffc89b"],
+  [3, 3, 23, 10, "#ffebce", "#ffc89b"],
+  [3, 3, 23, 14, "#c80606", "#db0707"],
+  [3, 3, 23, 18, "#c80606", "#db0707"],
+  [3, 3, 23, 20, "#8b0505", "#860606"],
+  [1, 3, 22, 19, null, "#5c4766"]
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "_note": "In front step frame 3 the sheet draws the pale lower outer corner on the left eye instead of the right one, so on every step one eye grew a pixel and the other lost one: the face's frame 3 gets the corners of frame 0. The lock tip beside the eye in the front view is the hair's: the face held it in the hair's colour, so under another sheet's hair or none it stood as a speck at the eye; moved to the hair, and the eye there drawn as the face's other eye draws it.",
+ "pixels": [
+  [0, 3, 34, 20, null, "#ced7dd"],
+  [0, 3, 34, 28, "#ced7dd", null],
+  [0, 0, 31, 28, "#493357", "#000000"],
+  [0, 1, 31, 28, "#493357", "#000000"],
+  [0, 2, 31, 28, "#493357", "#000000"],
+  [0, 3, 31, 28, "#493357", "#000000"]
+ ]
+}

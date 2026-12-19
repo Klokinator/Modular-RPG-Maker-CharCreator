@@ -1,0 +1,9 @@
+{
+ "_note": "The fringe-coloured pixel at the tip of the fringe, over the one lid, is the hair's: it is drawn here, where the face drew it, so it dyes with the hair and goes with it.",
+ "pixels": [
+  [0, 0, 31, 26, "#c2a90c", null],
+  [0, 1, 31, 26, "#c2a90c", null],
+  [0, 2, 31, 26, "#c2a90c", null],
+  [0, 3, 31, 22, "#c2a90c", null]
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "_note": "Two pixels of the right lock beside the cheek in the front standing frames, which the cut gave the head, are the hair's.",
+ "pixels": [
+  [0, 0, 34, 30, null, "#44300e"],
+  [0, 0, 35, 30, null, "#836d26"],
+  [0, 2, 34, 30, null, "#44300e"],
+  [0, 2, 35, 30, null, "#836d26"]
+ ]
+}

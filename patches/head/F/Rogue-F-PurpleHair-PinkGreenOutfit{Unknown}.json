@@ -1,0 +1,26 @@
+{
+ "_note": "8 pixels of the hair beside the jaw in every frame of the front view, which the cut gave the head: moved to the hair, the head keeping the skin and outline its other frames draw there; and 4 pixels of the temple's skin and outline by the right eye in the front view's first step (y31 x31 #aa7162, x32 #493357), which the cut gave the hair, and the side line beside the eyes (y34, #493357) at x18 in the second step and x30 in the first, where the hair swings over it: drawn on the head as in its other frames; the lone outline pixel in the middle of the forehead (y28 x25, #493357) in the front view is the outline where two of the sheet's fringe locks meet, not a mark on the skin: the forehead's skin is drawn there, as the shared skull heads draw it; a skin shade on the face that one walk frame of a facing drew differently from the other three, because the sheet's own hair or headwear hides the spot in some frames and not in others (rebuilt in the ones, cut as drawn in the others), is drawn as the other three frames draw it, so the face no longer flickers a shade once per walk cycle under another hair or bald. The skin pixel the sheet shows between two locks at the right temple in the front view, with the hair's outline pixel outside it, lies past the skull's edge: on a bald head or under another hair the two stood out of the temple as a spur with a dark tip. They are the hair's and are cleared here in all four walk frames (the first step's pair, which an earlier pass drew on the head, with them).",
+ "pixels": [
+  [0, 0, 33, 18, null, "#1e1e1e"],
+  [0, 0, 33, 30, null, "#1e1e1e"],
+  [0, 1, 33, 18, null, "#1e1e1e"],
+  [0, 1, 36, 19, "#7c513f", "#1e1e1e"],
+  [0, 2, 33, 18, null, "#1e1e1e"],
+  [0, 2, 33, 30, null, "#1e1e1e"],
+  [0, 3, 33, 30, null, "#1e1e1e"],
+  [0, 3, 36, 29, "#493357", "#1e1e1e"],
+  [0, 1, 34, 30, "#493357", null],
+  [0, 3, 34, 18, "#493357", null],
+  [0, 0, 28, 25, "#ffc89b", "#493357"],
+  [0, 1, 28, 25, "#ffc89b", "#493357"],
+  [0, 2, 28, 25, "#ffc89b", "#493357"],
+  [0, 3, 28, 25, "#ffc89b", "#493357"],
+  [2, 3, 35, 24, "#e8a08d", "#ffebce"],
+  [0, 0, 31, 31, null, "#aa7162"],
+  [0, 0, 31, 32, null, "#493357"],
+  [0, 2, 31, 31, null, "#aa7162"],
+  [0, 2, 31, 32, null, "#493357"],
+  [0, 3, 31, 31, null, "#aa7162"],
+  [0, 3, 31, 32, null, "#493357"]
+ ]
+}

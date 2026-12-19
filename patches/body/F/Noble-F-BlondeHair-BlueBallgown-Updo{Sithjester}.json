@@ -1,0 +1,33 @@
+{
+ "_note": "4 pixels of the collar where it meets the jaw in the left view's standing frames and the right view's standing frames, which the cut gave the head: drawn here, with the clothes. In the front and left and right view's steps the sheet draws the clothes and shoulder outline under the end of the hair, a row lower than when standing; the cut gave those pixels to the head, so the body was empty there in the steps only and under any other head or hairstyle the gap fill painted hair colour on the shoulders, which seemed to grow at every step. They are drawn here, in the sheet's colours. In the back view the step frames rebuilt the clothes under the hair otherwise than the two standing frames, lined up one row lower as the sheet draws its steps, so under a shorter hairstyle they blinked at every step: both steps take the standing frames' rebuilt pixels there. In the left and right view's steps the sheet's own hair covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any shorter hairstyle the gap fill painted hair colour there and the hair seemed to grow down the shoulders at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps. 4 pixels (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the front view's two steps and the head in the others: moved to the head, the body drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [0, 1, 22, 20, "#aa7162", null],
+  [0, 3, 22, 12, "#aa7162", null],
+  [1, 0, 19, 19, "#6c9fba", null],
+  [1, 1, 20, 19, "#7c513f", null],
+  [1, 1, 21, 20, "#6c9fba", null],
+  [1, 2, 19, 19, "#6c9fba", null],
+  [1, 3, 20, 17, "#e8a08d", null],
+  [1, 3, 21, 16, "#e8a08d", null],
+  [1, 3, 22, 16, "#7c513f", null],
+  [2, 0, 19, 12, "#6c9fba", null],
+  [2, 1, 20, 12, "#7c513f", null],
+  [2, 1, 21, 11, "#6c9fba", null],
+  [2, 2, 19, 12, "#6c9fba", null],
+  [2, 3, 20, 14, "#e8a08d", null],
+  [2, 3, 21, 15, "#e8a08d", null],
+  [2, 3, 22, 15, "#7c513f", null],
+  [3, 1, 23, 12, "#aad3f1", "#66a6d8"],
+  [3, 1, 23, 13, "#66a6d8", "#c6e1ef"],
+  [3, 1, 23, 18, "#c6e1ef", "#66a6d8"],
+  [3, 1, 23, 20, "#aad3f1", "#abd1e5"],
+  [3, 3, 23, 12, "#aad3f1", "#abd1e5"],
+  [3, 3, 23, 14, "#c6e1ef", "#66a6d8"],
+  [3, 3, 23, 19, "#66a6d8", "#c6e1ef"],
+  [3, 3, 23, 20, "#aad3f1", "#66a6d8"],
+  [0, 3, 18, 10, null, "#5c4766"],
+  [0, 1, 18, 22, null, "#5c4766"],
+  [0, 3, 19, 10, null, "#5c4766"],
+  [0, 1, 19, 22, null, "#5c4766"]
+ ]
+}

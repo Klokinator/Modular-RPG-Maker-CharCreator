@@ -1,0 +1,11 @@
+{
+ "_note": "A grey collar point the sheet draws on the cheek in front frames 0 and 1 is cleared.",
+ "pixels": [
+  [0, 0, 35, 17, null, "#7b7b82"],
+  [0, 0, 36, 16, null, "#7b7b82"],
+  [0, 0, 36, 18, null, "#7b7b82"],
+  [0, 1, 35, 17, null, "#7b7b82"],
+  [0, 1, 36, 16, null, "#7b7b82"],
+  [0, 1, 36, 18, null, "#7b7b82"]
+ ]
+}

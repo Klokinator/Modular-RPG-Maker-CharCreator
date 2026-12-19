@@ -1,0 +1,9 @@
+{
+ "_note": "A gold pixel the sheet draws at the inner corner of one front eye only is the outline lid in all four walk frames, so both lids are two pixels long.",
+ "pixels": [
+  [0, 0, 31, 26, "#493357", "#9a821f"],
+  [0, 1, 31, 26, "#493357", "#9a821f"],
+  [0, 2, 31, 26, "#493357", "#9a821f"],
+  [0, 3, 31, 26, "#493357", "#9a821f"]
+ ]
+}

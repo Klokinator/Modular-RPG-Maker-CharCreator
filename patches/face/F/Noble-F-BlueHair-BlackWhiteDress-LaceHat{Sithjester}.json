@@ -1,0 +1,21 @@
+{
+ "_note": "The dark shadow line the sheet draws between each side lock and the cheek in front stand frames 0 and 2 was cut into the face, so on other heads a dark bar stood beside each eye in those frames and vanished on the step: it is cleared from the face and moved to the head, which already holds the same line in step frames 1 and 3. Hair outline strands the sheet draws down both cheeks in front frames 0 and 2 are cleared, as in frames 1 and 3.",
+ "pixels": [
+  [0, 0, 33, 18, null, "#5c4766"],
+  [0, 0, 34, 18, null, "#5c4766"],
+  [0, 0, 35, 18, null, "#5c4766"],
+  [0, 0, 36, 18, null, "#7b7b82"],
+  [0, 0, 33, 30, null, "#5c4766"],
+  [0, 0, 34, 30, null, "#5c4766"],
+  [0, 0, 35, 30, null, "#5c4766"],
+  [0, 0, 36, 30, null, "#7b7b82"],
+  [0, 2, 33, 18, null, "#5c4766"],
+  [0, 2, 34, 18, null, "#5c4766"],
+  [0, 2, 35, 18, null, "#5c4766"],
+  [0, 2, 36, 18, null, "#7b7b82"],
+  [0, 2, 33, 30, null, "#5c4766"],
+  [0, 2, 34, 30, null, "#5c4766"],
+  [0, 2, 35, 30, null, "#5c4766"],
+  [0, 2, 36, 30, null, "#7b7b82"]
+ ]
+}

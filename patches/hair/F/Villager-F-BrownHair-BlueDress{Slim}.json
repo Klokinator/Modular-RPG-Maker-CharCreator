@@ -1,0 +1,13 @@
+{
+ "_note": "The sheet draws the dark outline beside the neck in both standing front frames, but in frame 0 in #1e1e1e, the dress's outline colour, so the cut gave those four pixels to the body there, while frame 2 draws them in #161616 and the hair kept them. On another body frame 0 showed a gap fill where frame 2 shows the dark edge, and the two standing frames differed. Drawn in frame 0 in the hair's own #161616, as frame 2 has them; on its own body the dress outline still goes over them. The lock tip beside the eye in the front view is the hair's own, drawn as its sheet draws it; the face held it.",
+ "pixels": [
+  [0, 0, 36, 17, "#161616", null],
+  [0, 0, 37, 16, "#161616", null],
+  [0, 0, 36, 31, "#161616", null],
+  [0, 0, 37, 32, "#161616", null],
+  [0, 0, 31, 26, "#705130", null],
+  [0, 1, 31, 26, "#705130", null],
+  [0, 2, 31, 26, "#705130", null],
+  [0, 3, 31, 26, "#705130", null]
+ ]
+}

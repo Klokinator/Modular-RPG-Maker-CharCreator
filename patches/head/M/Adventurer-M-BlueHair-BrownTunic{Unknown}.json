@@ -1,0 +1,15 @@
+{
+ "_note": "The nose's shading and the outline pixel at the ear, which the sheet draws mirrored in the front step frame 3 (rows 31-33; the whole frame is drawn as the mirror of frame 1 there, the hair one pixel to the right), are the head's own frame 1, so the nose's lit side no longer flips every fourth frame; the neck below keeps its own step.",
+ "pixels": [
+  [0, 3, 31, 23, "#aa7162", "#e8a08d"],
+  [0, 3, 31, 25, "#e8a08d", "#aa7162"],
+  [0, 3, 32, 17, null, "#ffc89b"],
+  [0, 3, 32, 23, "#e8a08d", "#ffebce"],
+  [0, 3, 32, 25, "#ffebce", "#e8a08d"],
+  [0, 3, 32, 31, "#ffc89b", null],
+  [0, 3, 33, 18, null, "#aa7162"],
+  [0, 3, 33, 23, "#ffebce", "#e8a08d"],
+  [0, 3, 33, 25, "#e8a08d", "#ffebce"],
+  [0, 3, 33, 30, "#aa7162", null]
+ ]
+}

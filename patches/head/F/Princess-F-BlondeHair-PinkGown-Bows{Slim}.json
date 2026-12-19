@@ -1,0 +1,25 @@
+{
+ "_note": "4 pixels of the collar at the jaw and neck in the left view's first standing frame, first step and second standing frame and the right view's first step, which the cut gave the head: moved to the body that draws the rest of the collar, the head keeping the skin and outline its other frames draw there. In the front view's steps the shine on the nose and under and between the eyes, which the cut gave the face while the standing frames' shine is the head's, is drawn on the head as it is when standing, as on the Alternate head, so the face can leave it out and draws no white bar on other heads.",
+ "pixels": [
+  [1, 0, 37, 19, null, "#532e29"],
+  [1, 1, 37, 19, null, "#532e29"],
+  [1, 2, 37, 19, null, "#532e29"],
+  [2, 1, 37, 28, null, "#532e29"],
+  [0, 1, 34, 23, "#fffff3", "#ffebce"],
+  [0, 1, 34, 24, "#fffff3", "#ffc89b"],
+  [0, 1, 34, 25, "#fffff3", "#ffebce"],
+  [0, 1, 35, 22, "#fffff3", "#ffebce"],
+  [0, 1, 35, 23, "#fffff3", "#ffebce"],
+  [0, 1, 35, 24, "#fffff3", "#ffebce"],
+  [0, 1, 35, 25, "#fffff3", "#ffebce"],
+  [0, 1, 35, 26, "#fffff3", "#ffebce"],
+  [0, 3, 34, 23, "#fffff3", "#ffebce"],
+  [0, 3, 34, 24, "#fffff3", "#ffc89b"],
+  [0, 3, 34, 25, "#fffff3", "#ffebce"],
+  [0, 3, 35, 22, "#fffff3", "#ffebce"],
+  [0, 3, 35, 23, "#fffff3", "#ffebce"],
+  [0, 3, 35, 24, "#fffff3", "#ffebce"],
+  [0, 3, 35, 25, "#fffff3", "#ffebce"],
+  [0, 3, 35, 26, "#fffff3", "#ffebce"]
+ ]
+}

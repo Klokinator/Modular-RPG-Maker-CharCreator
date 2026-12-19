@@ -1,0 +1,7 @@
+{
+ "_note": "2 pixels of the dark side line beside the jaw (x30 y35, #5c4766) in the front view's steps, where the hair swings over it: drawn on the head as in its standing frames",
+ "pixels": [
+  [0, 1, 35, 30, "#5c4766", null],
+  [0, 3, 35, 30, "#5c4766", null]
+ ]
+}

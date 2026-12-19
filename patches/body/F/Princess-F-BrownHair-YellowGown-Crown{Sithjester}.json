@@ -1,0 +1,21 @@
+{
+ "_note": "In the back view the step frames rebuilt the clothes under the hair otherwise than the two standing frames, lined up one row lower as the sheet draws its steps, so under a shorter hairstyle they blinked at every step: both steps take the standing frames' rebuilt pixels there. In the steps of every view the sheet draws a few pixels of the yellow gown's edge and folds in a dark plum, a magenta and a dark brown that no standing frame draws there and that belong to no other piece of the clothes (left over from another colouring of the gown): on the sheet's own look they blink as dark specks at every step, and as a cloth slot of their own, or with the brown clothes, they took another colour than the gown round them under any dye. They are drawn in the gown's own shades as the standing frames draw the same edge: its darkest yellow on the outer edge, a darker yellow inside it, and the lace hem's grey where the hem meets the edge.",
+ "pixels": [
+  [3, 1, 23, 19, "#ffdd24", "#deb700"],
+  [3, 3, 23, 13, "#ffdd24", "#deb700"],
+  [0, 1, 35, 8, "#c09e00", "#801f3b"],
+  [0, 3, 35, 24, "#c09e00", "#801f3b"],
+  [0, 1, 36, 25, "#7b7b82", "#801f3b"],
+  [0, 3, 36, 7, "#7b7b82", "#801f3b"],
+  [3, 1, 37, 6, "#c09e00", "#801f3b"],
+  [3, 1, 38, 6, "#c09e00", "#801f3b"],
+  [3, 3, 37, 26, "#c09e00", "#801f3b"],
+  [3, 3, 38, 26, "#c09e00", "#801f3b"],
+  [1, 1, 37, 8, "#deb700", "#9a1371"],
+  [2, 1, 37, 23, "#deb700", "#9a1371"],
+  [1, 1, 24, 22, "#a48700", "#8f3c15"],
+  [1, 1, 25, 22, "#a48700", "#8f3c15"],
+  [2, 1, 24, 9, "#a48700", "#8f3c15"],
+  [2, 1, 25, 9, "#a48700", "#8f3c15"]
+ ]
+}

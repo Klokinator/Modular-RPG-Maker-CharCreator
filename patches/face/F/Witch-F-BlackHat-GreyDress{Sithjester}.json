@@ -1,0 +1,17 @@
+{
+ "_note": "The left eye's top lid in the front view, which the sheet draws under the hat's brim so the cut keeps three of the brim's blacks there: given the right eye's lid mirrored, a lash pixel and a grey tail with the inner pixel clear, in all four walk frames.",
+ "pixels": [
+  [0, 0, 31, 20, "#7b7b82", "#2b2b2b"],
+  [0, 0, 31, 21, "#393939", "#2b2b2b"],
+  [0, 0, 31, 22, null, "#1a1a1a"],
+  [0, 1, 31, 20, "#7b7b82", "#2b2b2b"],
+  [0, 1, 31, 21, "#393939", "#2b2b2b"],
+  [0, 1, 31, 22, null, "#1a1a1a"],
+  [0, 2, 31, 20, "#7b7b82", "#2b2b2b"],
+  [0, 2, 31, 21, "#393939", "#2b2b2b"],
+  [0, 2, 31, 22, null, "#1a1a1a"],
+  [0, 3, 31, 20, "#7b7b82", "#2b2b2b"],
+  [0, 3, 31, 21, "#393939", "#2b2b2b"],
+  [0, 3, 31, 22, null, "#1a1a1a"]
+ ]
+}

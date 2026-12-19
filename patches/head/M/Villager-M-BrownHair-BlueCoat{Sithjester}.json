@@ -1,0 +1,21 @@
+{
+ "_note": "A skin shade the walk frames of a facing rebuilt differently under the sheet's own hair or headwear (12 pixels no sheet that shares this head shows) takes the shade the sheet draws at that spot in its like frames, the standing frames from a standing frame and the steps from a step, or the first standing frame's where it shows none: on a bald head or under a shorter hair the face no longer flickers a shade once per walk cycle. No pixel a sheet shows is changed. 4 pixels (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the head in the left view's second step and the right view's second step and the body in the others: moved to the body, the head drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [1, 0, 33, 24, "#aa7162", "#ffebce"],
+  [1, 2, 33, 24, "#aa7162", "#ffebce"],
+  [1, 0, 34, 24, "#e8a08d", "#ffebce"],
+  [1, 2, 34, 24, "#e8a08d", "#ffebce"],
+  [1, 0, 35, 25, "#7c513f", "#e8a08d"],
+  [1, 2, 35, 25, "#7c513f", "#e8a08d"],
+  [2, 0, 33, 23, "#aa7162", "#ffebce"],
+  [2, 2, 33, 23, "#aa7162", "#ffebce"],
+  [2, 0, 34, 23, "#e8a08d", "#ffebce"],
+  [2, 2, 34, 23, "#e8a08d", "#ffebce"],
+  [2, 0, 35, 22, "#7c513f", "#e8a08d"],
+  [2, 2, 35, 22, "#7c513f", "#e8a08d"],
+  [1, 3, 38, 21, null, "#5c4766"],
+  [1, 3, 38, 22, null, "#5c4766"],
+  [2, 3, 38, 25, null, "#5c4766"],
+  [2, 3, 38, 26, null, "#5c4766"]
+ ]
+}

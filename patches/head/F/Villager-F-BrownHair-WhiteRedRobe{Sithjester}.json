@@ -1,0 +1,8 @@
+{
+ "_note": "3 pixels of the left view's front outline (y30 x17, #5c4766) in its first step, second standing frame and second step, which the cut gave the hair: drawn on the head as in its first standing frame",
+ "pixels": [
+  [1, 1, 30, 17, "#5c4766", null],
+  [1, 2, 30, 17, "#5c4766", null],
+  [1, 3, 30, 17, "#5c4766", null]
+ ]
+}

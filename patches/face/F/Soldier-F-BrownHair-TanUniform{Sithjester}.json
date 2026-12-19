@@ -1,0 +1,9 @@
+{
+ "_note": "The red flower the sheet draws over the right eye's outer corner in the front view left one of its pixels in the face: the top of the right eye's outline in every front frame was cut as a red accent, so on any other hair it showed as a red speck at the eye's corner. Drawn as the eye's outline, mirrored from the left eye's top outline, in all four front frames.",
+ "pixels": [
+  [0, 0, 31, 28, "#493357", "#940a11"],
+  [0, 1, 31, 28, "#493357", "#940a11"],
+  [0, 2, 31, 28, "#493357", "#940a11"],
+  [0, 3, 31, 28, "#493357", "#940a11"]
+ ]
+}

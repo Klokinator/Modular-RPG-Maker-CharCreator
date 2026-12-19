@@ -1,0 +1,17 @@
+{
+ "_note": "12 pixels of the dark side line beside the jaw (x18 and x30 y35, #5c4766) and the jaw corner under it (y36, #7c513f), which the cut gave the hair or the collar in most front frames: drawn on the head in every frame",
+ "pixels": [
+  [0, 0, 35, 18, "#5c4766", null],
+  [0, 0, 35, 30, "#5c4766", null],
+  [0, 0, 36, 18, "#7c513f", null],
+  [0, 0, 36, 30, "#7c513f", null],
+  [0, 1, 35, 18, "#5c4766", null],
+  [0, 1, 36, 18, "#7c513f", null],
+  [0, 2, 35, 18, "#5c4766", null],
+  [0, 2, 35, 30, "#5c4766", null],
+  [0, 2, 36, 18, "#7c513f", null],
+  [0, 2, 36, 30, "#7c513f", null],
+  [0, 3, 35, 30, "#5c4766", null],
+  [0, 3, 36, 30, "#7c513f", null]
+ ]
+}

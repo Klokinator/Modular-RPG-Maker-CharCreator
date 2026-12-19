@@ -1,0 +1,13 @@
+{
+ "_note": "The dark inner edge of the lock hanging behind the shoulder in the side step frame 1 (left and right), which the cut left in the body, is the hair's: drawn here in #563c14, the hair's own outline shade that edge has in the other frames, so the own look keeps it and a hair dye recolours it.",
+ "pixels": [
+  [1, 1, 38, 29, "#563c14", null],
+  [1, 1, 39, 29, "#563c14", null],
+  [1, 1, 40, 30, "#563c14", null],
+  [1, 1, 41, 30, "#563c14", null],
+  [2, 1, 38, 18, "#563c14", null],
+  [2, 1, 39, 18, "#563c14", null],
+  [2, 1, 40, 17, "#563c14", null],
+  [2, 1, 41, 17, "#563c14", null]
+ ]
+}

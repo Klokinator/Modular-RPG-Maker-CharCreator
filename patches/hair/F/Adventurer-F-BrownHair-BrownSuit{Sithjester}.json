@@ -1,0 +1,27 @@
+{
+ "_note": "The front lock's tip in front of the neck in the left and right views (the lit pixel in both standing frames and the mid pixel in the second step), which the cut had left in the body, is drawn here, so it dyes and leaves with the hair. The lock tip beside the eye in the left and right views is the hair's own, drawn as its sheet draws it; the face held it.",
+ "pixels": [
+  [1, 0, 37, 18, "#9a440a", null],
+  [1, 2, 37, 18, "#9a440a", null],
+  [1, 3, 37, 18, "#431f05", null],
+  [2, 0, 37, 29, "#9a440a", null],
+  [2, 2, 37, 29, "#9a440a", null],
+  [2, 3, 37, 29, "#431f05", null],
+  [1, 0, 31, 22, "#642e06", null],
+  [1, 1, 31, 22, "#642e06", null],
+  [1, 2, 31, 22, "#642e06", null],
+  [1, 3, 31, 22, "#642e06", null],
+  [2, 0, 31, 25, "#642e06", null],
+  [2, 1, 31, 25, "#642e06", null],
+  [2, 2, 31, 25, "#642e06", null],
+  [2, 3, 31, 25, "#642e06", null],
+  [1, 0, 32, 22, "#431f05", null],
+  [1, 1, 32, 22, "#431f05", null],
+  [1, 2, 32, 22, "#431f05", null],
+  [1, 3, 32, 22, "#431f05", null],
+  [2, 0, 32, 25, "#431f05", null],
+  [2, 1, 32, 25, "#431f05", null],
+  [2, 2, 32, 25, "#431f05", null],
+  [2, 3, 32, 25, "#431f05", null]
+ ]
+}

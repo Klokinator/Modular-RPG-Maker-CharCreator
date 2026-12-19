@@ -1,0 +1,13 @@
+{
+ "_note": "White hair-shine dots the sheet draws above the front eyes are cleared in all four front walk frames.",
+ "pixels": [
+  [0, 0, 30, 20, null, "#fffff3"],
+  [0, 0, 30, 28, null, "#fffff3"],
+  [0, 1, 30, 20, null, "#fffff3"],
+  [0, 1, 30, 28, null, "#fffff3"],
+  [0, 2, 30, 20, null, "#fffff3"],
+  [0, 2, 30, 28, null, "#fffff3"],
+  [0, 3, 30, 20, null, "#fffff3"],
+  [0, 3, 30, 28, null, "#fffff3"]
+ ]
+}

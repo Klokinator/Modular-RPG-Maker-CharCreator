@@ -1,0 +1,21 @@
+{
+ "_note": "The lock's black tip seen from the side in the steps, one row longer than when standing, lies over the collar and was cut into the body; it is the hair's and is drawn here. In every frame of the front view, the two pixels of the fringe under the circlet's side stones, which the rebuild left open and which showed as two specks of skin: the fringe's own shade beside them.",
+ "pixels": [
+  [1, 1, 38, 26, "#000000", null],
+  [1, 1, 38, 27, "#000000", null],
+  [1, 3, 38, 26, "#000000", null],
+  [1, 3, 38, 27, "#000000", null],
+  [2, 1, 38, 20, "#000000", null],
+  [2, 1, 38, 21, "#000000", null],
+  [2, 3, 38, 20, "#000000", null],
+  [2, 3, 38, 21, "#000000", null],
+  [0, 0, 27, 21, "#353535", null],
+  [0, 0, 27, 27, "#353535", null],
+  [0, 1, 27, 21, "#353535", null],
+  [0, 1, 27, 27, "#353535", null],
+  [0, 2, 27, 21, "#353535", null],
+  [0, 2, 27, 27, "#353535", null],
+  [0, 3, 27, 21, "#353535", null],
+  [0, 3, 27, 27, "#353535", null]
+ ]
+}

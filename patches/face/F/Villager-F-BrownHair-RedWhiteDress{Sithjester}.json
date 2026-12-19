@@ -1,0 +1,17 @@
+{
+ "_note": "The brown strand the sheet drew on the one lid, where the other eye has its dark outline, is the tip of the hair's fringe, not the face's: the face draws the lid's outline there, so no mark of the sheet's hair stays over the eye under another hair or a dyed one.",
+ "pixels": [
+  [0, 0, 31, 20, "#493357", "#705942"],
+  [0, 0, 31, 21, "#493357", "#705942"],
+  [0, 1, 31, 20, "#493357", "#705942"],
+  [0, 1, 31, 21, "#493357", "#705942"],
+  [0, 2, 31, 20, "#493357", "#705942"],
+  [0, 2, 31, 21, "#493357", "#705942"],
+  [0, 3, 31, 20, "#493357", "#705942"],
+  [0, 3, 31, 21, "#493357", "#705942"],
+  [2, 0, 31, 25, "#493357", "#705942"],
+  [2, 1, 31, 25, "#493357", "#705942"],
+  [2, 2, 31, 25, "#493357", "#705942"],
+  [2, 3, 31, 25, "#493357", "#705942"]
+ ]
+}

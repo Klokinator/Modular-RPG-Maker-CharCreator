@@ -1,0 +1,23 @@
+{
+ "_note": "2 pixels of the collar where it meets the jaw in the front view's steps, which the cut gave the head: drawn here, with the clothes. In the back view the step frames rebuilt the clothes under the hair otherwise than the two standing frames, lined up one row lower as the sheet draws its steps, so under a shorter hairstyle they blinked at every step: both steps take the standing frames' rebuilt pixels there. In the front and left and right view's steps the sheet's own hair covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any shorter hairstyle the gap fill painted hair colour there and the hair seemed to grow down the shoulders at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps. 4 pixels (#161616) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the front view's two steps and the hair in the others: moved to the hair, the body drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [0, 1, 21, 21, "#161616", null],
+  [0, 1, 22, 9, "#2b5a2a", null],
+  [0, 1, 22, 23, "#2b5a2a", null],
+  [0, 3, 21, 11, "#161616", null],
+  [0, 3, 22, 9, "#2b5a2a", null],
+  [0, 3, 22, 23, "#2b5a2a", null],
+  [1, 1, 23, 18, "#634b29", null],
+  [1, 1, 23, 19, "#161616", null],
+  [2, 1, 23, 12, "#161616", null],
+  [2, 1, 23, 13, "#634b29", null],
+  [3, 1, 23, 12, "#439141", "#3d803a"],
+  [3, 1, 23, 20, "#439141", "#3d803a"],
+  [3, 3, 23, 12, "#439141", "#3d803a"],
+  [3, 3, 23, 20, "#439141", "#3d803a"],
+  [0, 1, 21, 11, null, "#161616"],
+  [0, 3, 21, 11, null, "#161616"],
+  [0, 1, 21, 21, null, "#161616"],
+  [0, 3, 21, 21, null, "#161616"]
+ ]
+}

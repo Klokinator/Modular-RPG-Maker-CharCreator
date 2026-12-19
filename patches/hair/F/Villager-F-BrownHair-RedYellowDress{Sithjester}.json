@@ -1,0 +1,27 @@
+{
+ "_note": "each side view's step: the hair its own sheet hid behind the body (the near shoulder and arm, the rear leg or the skirt in front of the long hair or the tail, swung in toward the back as the source draws the step), redrawn from the other step's hair swung the same way and the standing frames' hair, in the hair's own colours, on a layer behind the body; without it a narrower body showed the hair cut off along its own sheet's outline. 2 pixels (#5a231a) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the left view's first step and the right view's first step and the body in the others: moved to the body, the hair drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "behind": [
+  [1, 3, 38, 27, "#3a1900"],
+  [1, 3, 38, 28, "#3a1900"],
+  [1, 3, 39, 28, "#3a1900"],
+  [1, 3, 39, 29, "#3a1900"],
+  [1, 3, 40, 28, "#3a1900"],
+  [1, 3, 40, 29, "#3a1900"],
+  [1, 3, 41, 28, "#5a231a"],
+  [1, 3, 41, 29, "#3a1900"],
+  [1, 3, 41, 30, "#3a1900"],
+  [2, 3, 38, 19, "#3a1900"],
+  [2, 3, 38, 20, "#3a1900"],
+  [2, 3, 39, 18, "#3a1900"],
+  [2, 3, 39, 19, "#3a1900"],
+  [2, 3, 40, 18, "#3a1900"],
+  [2, 3, 40, 19, "#3a1900"],
+  [2, 3, 41, 17, "#3a1900"],
+  [2, 3, 41, 18, "#3a1900"],
+  [2, 3, 41, 19, "#5a231a"]
+ ],
+ "pixels": [
+  [1, 1, 42, 29, null, "#5a231a"],
+  [2, 1, 42, 18, null, "#5a231a"]
+ ]
+}

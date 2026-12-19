@@ -1,0 +1,13 @@
+{
+ "_note": "The 2-px tick past the left jaw in the first front step (y34 x17, y35 x16) is the top outline of the sheet's own shoulder plate where it meets the jaw, not the head's: cleared, so it no longer blinks in the air beside another body's neck (the sheet's own look keeps it through own_px). A skin shade the walk frames of a facing rebuilt differently under the sheet's own hair or headwear (6 pixels no sheet that shares this head shows) takes the shade the sheet draws at that spot in its like frames, the standing frames from a standing frame and the steps from a step, or the first standing frame's where it shows none: on a bald head or under a shorter hair the face no longer flickers a shade once per walk cycle. No pixel a sheet shows is changed.",
+ "pixels": [
+  [0, 1, 34, 17, null, "#7c513f"],
+  [0, 1, 35, 16, null, "#7c513f"],
+  [0, 0, 31, 23, "#7c513f", "#e8a08d"],
+  [0, 2, 31, 23, "#7c513f", "#e8a08d"],
+  [0, 1, 31, 24, "#aa7162", "#e8a08d"],
+  [0, 3, 31, 24, "#aa7162", "#e8a08d"],
+  [1, 0, 31, 24, "#aa7162", "#ffc89b"],
+  [1, 2, 31, 24, "#aa7162", "#ffc89b"]
+ ]
+}

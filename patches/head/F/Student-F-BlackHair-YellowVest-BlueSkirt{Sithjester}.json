@@ -1,0 +1,10 @@
+{
+ "_note": "2 pixels of the collar at the jaw and neck in the left view's first step and the right view's first step, which the cut gave the head: moved to the body that draws the rest of the collar, the head keeping the skin and outline its other frames draw there. Also the forehead's shine the sheet draws in other pixels in the front standing frame 2, between the fringe's locks, is the head's own frame 0, matching the hair there.",
+ "pixels": [
+  [0, 2, 30, 20, "#ffebce", "#ffc89b"],
+  [0, 2, 30, 23, "#ffc89b", "#ffebce"],
+  [0, 2, 30, 25, "#ffebce", "#ffc89b"],
+  [1, 1, 37, 17, null, "#2f2019"],
+  [2, 1, 37, 30, null, "#2f2019"]
+ ]
+}

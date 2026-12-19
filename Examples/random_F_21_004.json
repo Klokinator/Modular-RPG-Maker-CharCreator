@@ -1,0 +1,15 @@
+{
+ "gender": "F",
+ "body": "Maid-F-BlondeHair-WhiteHeadscarf-BrownDress{Sithjester}",
+ "head": "Soldier-F-BlondeHair-BrownUniform-PeakedCap{Sithjester}",
+ "face": "Villager-F-BrownHair-WhiteRedRobe{Sithjester}",
+ "hat": null,
+ "hair": "Warrior-F-PinkHair-BlueRedUniform{Sithjester}",
+ "skin": "light",
+ "eye_color": "violet",
+ "cloth": [
+  "white",
+  "navy"
+ ],
+ "palette": "Cleric"
+}

@@ -1,0 +1,13 @@
+{
+ "_note": "A skin shade the walk frames of a facing rebuilt differently under the sheet's own hair or headwear (8 pixels no sheet that shares this head shows) takes the shade the sheet draws at that spot in its like frames, the standing frames from a standing frame and the steps from a step, or the first standing frame's where it shows none: on a bald head or under a shorter hair the face no longer flickers a shade once per walk cycle. No pixel a sheet shows is changed.",
+ "pixels": [
+  [1, 0, 34, 24, "#ffc89b", "#ffebce"],
+  [1, 2, 34, 24, "#ffc89b", "#ffebce"],
+  [1, 0, 35, 24, "#ffc89b", "#ffebce"],
+  [1, 2, 35, 24, "#ffc89b", "#ffebce"],
+  [2, 0, 34, 23, "#ffc89b", "#ffebce"],
+  [2, 2, 34, 23, "#ffc89b", "#ffebce"],
+  [2, 0, 35, 23, "#ffc89b", "#ffebce"],
+  [2, 2, 35, 23, "#ffc89b", "#ffebce"]
+ ]
+}

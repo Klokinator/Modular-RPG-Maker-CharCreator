@@ -1,0 +1,17 @@
+{
+ "_note": "The fur edge between the eyes in the front view (y30 x21, y31 x22 and x26, every walk frame), which the cut gave to the face, is the hat's: drawn here, so the sheet's own look is unchanged",
+ "pixels": [
+  [0, 0, 30, 21, "#8c8c8c", null],
+  [0, 0, 31, 22, "#aaaaaa", null],
+  [0, 0, 31, 26, "#aaaaaa", null],
+  [0, 1, 30, 21, "#8c8c8c", null],
+  [0, 1, 31, 22, "#aaaaaa", null],
+  [0, 1, 31, 26, "#aaaaaa", null],
+  [0, 2, 30, 21, "#8c8c8c", null],
+  [0, 2, 31, 22, "#aaaaaa", null],
+  [0, 2, 31, 26, "#aaaaaa", null],
+  [0, 3, 30, 21, "#8c8c8c", null],
+  [0, 3, 31, 22, "#aaaaaa", null],
+  [0, 3, 31, 26, "#aaaaaa", null]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "_note": "In the back view, where the hair covers the clothes in all four frames, the steps rebuilt the nape in another colour than the standing frames though the body below moves as one, so under a shorter hairstyle it blinked at every step: the steps take the standing frames' pixels there. The back view's steps now take the standing frames' rebuilt pixels lined up one row lower, as the sheet draws its steps, over every rebuilt pixel of the rows they patch, and on both steps: some had taken the row above, or only part of a row, or one step. The small exposed far toe under the hem takes the outline and interior material of the forward shoe. Source clothing and trim are preserved wherever they cover the far shoe.",
+ "pixels": [
+  [1, 1, 41, 11, "#997148", "#493357"],
+  [2, 1, 41, 20, "#997148", "#493357"],
+  [3, 1, 20, 9, "#b71d39", "#8f3c15"],
+  [3, 1, 20, 13, "#d13b4c", "#971111"],
+  [3, 1, 20, 14, "#971111", "#8f3c15"],
+  [3, 1, 20, 15, "#971111", "#8f3c15"],
+  [3, 1, 20, 16, "#971111", "#8f3c15"],
+  [3, 1, 20, 17, "#971111", "#8f3c15"],
+  [3, 1, 20, 18, "#971111", "#8f3c15"],
+  [3, 1, 20, 22, "#971111", "#8f3c15"],
+  [3, 1, 20, 23, "#971111", "#8f3c15"],
+  [3, 3, 20, 9, "#b71d39", "#8f3c15"],
+  [3, 3, 20, 10, "#971111", "#8f3c15"],
+  [3, 3, 20, 12, "#b71d39", "#971111"],
+  [3, 3, 20, 13, "#d13b4c", "#b71d39"],
+  [3, 3, 20, 14, "#971111", "#8f3c15"],
+  [3, 3, 20, 15, "#971111", "#8f3c15"],
+  [3, 3, 20, 16, "#971111", "#8f3c15"],
+  [3, 3, 20, 17, "#971111", "#8f3c15"],
+  [3, 3, 20, 18, "#971111", "#8f3c15"],
+  [3, 3, 20, 19, "#b71d39", "#971111"],
+  [3, 3, 20, 20, "#971111", "#b71d39"],
+  [3, 3, 20, 23, "#971111", "#8f3c15"]
+ ]
+}

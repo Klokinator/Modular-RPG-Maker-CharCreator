@@ -1,0 +1,11 @@
+{
+ "_note": "The light grey hair highlight the sheet draws below the outer edge of the left goggle lens in front step frame 1 and of the right one in frame 3 was cut into the face, so on other heads grey specks appeared on the cheek on every step: they are cleared from the face and moved to the hat, which holds this hair. The coat collar point the sheet draws on the cheek in front step frames 1 and 3 is cleared.",
+ "pixels": [
+  [0, 1, 35, 17, null, "#aaaaaa"],
+  [0, 1, 35, 18, null, "#aaaaaa"],
+  [0, 1, 36, 16, null, "#aaaaaa"],
+  [0, 3, 35, 30, null, "#aaaaaa"],
+  [0, 3, 35, 31, null, "#aaaaaa"],
+  [0, 3, 36, 32, null, "#aaaaaa"]
+ ]
+}

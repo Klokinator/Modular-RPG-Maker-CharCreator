@@ -1,0 +1,9 @@
+{
+ "_note": "The blonde strand the sheet draws over the inner end of the right eye's lashes in front frames 0 to 2 and over the left eye's in frame 3 was cut into the face, so on other heads a yellow lash pixel jumped from eye to eye on the step: the face gets the dark lash there in every frame.",
+ "pixels": [
+  [0, 0, 31, 26, "#493357", "#c2a90c"],
+  [0, 1, 31, 26, "#493357", "#c2a90c"],
+  [0, 2, 31, 26, "#493357", "#c2a90c"],
+  [0, 3, 31, 22, "#493357", "#c2a90c"]
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "_note": "In the front and back view's steps the sheet's own hair covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any shorter hairstyle the gap fill painted hair colour there and the hair seemed to grow down the shoulders at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps. In the side view's first step one dark green pixel of the fringe residue stayed at the collar under the chin, where the standing frames already draw the gown's pink; it blinked green once a walk cycle and is now that pink.",
+ "pixels": [
+  [0, 1, 21, 9, "#7c513f", null],
+  [0, 1, 22, 9, "#ffc3d2", null],
+  [0, 1, 22, 20, "#bf5a61", null],
+  [0, 3, 21, 23, "#7c513f", null],
+  [0, 3, 22, 12, "#bf5a61", null],
+  [0, 3, 22, 23, "#ffc3d2", null],
+  [3, 1, 22, 9, "#df828e", null],
+  [3, 1, 22, 23, "#df828e", null],
+  [3, 1, 22, 24, "#bf5a61", null],
+  [3, 3, 22, 8, "#bf5a61", null],
+  [3, 3, 22, 9, "#df828e", null],
+  [3, 3, 22, 23, "#df828e", null],
+  [1, 1, 23, 15, "#df828e", "#304615"],
+  [2, 1, 23, 16, "#df828e", "#304615"]
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "_note": "2 pixels (#192f51) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the back view's two steps: drawn on the hat as in the others. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [3, 1, 42, 27, "#192f51", null],
+  [3, 3, 42, 27, "#192f51", null]
+ ]
+}

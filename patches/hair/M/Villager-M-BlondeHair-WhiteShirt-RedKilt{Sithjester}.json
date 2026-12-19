@@ -1,0 +1,11 @@
+{
+ "_note": "6 pixels of the hair beside the jaw in the left view's first standing frame, first step and second standing frame and the right view's first standing frame, first step and second standing frame, which the cut gave the head: drawn here",
+ "pixels": [
+  [1, 0, 36, 27, "#362812", null],
+  [1, 1, 36, 27, "#362812", null],
+  [1, 2, 36, 27, "#362812", null],
+  [2, 0, 36, 20, "#362812", null],
+  [2, 1, 36, 20, "#362812", null],
+  [2, 2, 36, 20, "#362812", null]
+ ]
+}

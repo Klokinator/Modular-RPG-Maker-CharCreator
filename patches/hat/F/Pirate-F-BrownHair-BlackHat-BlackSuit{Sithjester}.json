@@ -1,0 +1,10 @@
+{
+ "_note": "the bandana's tail in the left view's first step, where it crosses the eye: given back the white the cut gave the face there. 1 pixel (#9f776f) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the front view's second step: drawn on the hat as in the others. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [1, 1, 31, 23, "#ffffff", null],
+  [1, 1, 32, 23, "#ffffff", null],
+  [1, 1, 33, 22, "#ffffff", null],
+  [1, 1, 34, 22, "#ffffff", null],
+  [0, 3, 29, 29, "#9f776f", null]
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "_note": "Side step frame 1: inside the hair's dark outline at y37 (x29 left, x18 right) the sheet shows its own collar; the hair is closed there, behind, in the outline's shade, so a body without that collar shows no hole.",
+ "behind": [
+  [1, 1, 37, 29, "#1e1e1e"],
+  [2, 1, 37, 18, "#1e1e1e"]
+ ]
+}

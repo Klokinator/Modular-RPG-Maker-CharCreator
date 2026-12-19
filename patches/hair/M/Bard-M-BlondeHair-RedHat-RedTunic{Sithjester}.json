@@ -1,0 +1,19 @@
+{
+ "_note": "A lock the sheet swings forward past the chin in the right view's step frame 3, seven dark #655431 pixels the cut had left in the body, is the hair's own and is drawn here at the body's step anchor. In the front view the tip of the lock over the left eye's lower outer corner, which the cut gave the face, is drawn here at the end of the lock it hangs from. The 2 pixel(s) of the hair that the body held in the walk steps, where the standing frames give the same pixels to the hair lined up on the head, are the hair's, drawn here in the sheet's colours so the own look is unchanged. 1 pixel (#ffe8a1) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the right view's second step and the body in the others: moved to the body, the hair drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [2, 3, 37, 29, "#655431", null],
+  [2, 3, 37, 30, "#655431", null],
+  [2, 3, 38, 29, "#655431", null],
+  [2, 3, 38, 30, "#655431", null],
+  [2, 3, 38, 31, "#655431", null],
+  [2, 3, 39, 30, "#655431", null],
+  [2, 3, 39, 31, "#655431", null],
+  [0, 0, 34, 20, "#887342", null],
+  [0, 1, 34, 20, "#887342", null],
+  [0, 2, 34, 20, "#887342", null],
+  [0, 3, 34, 20, "#887342", null],
+  [2, 3, 38, 20, "#dbb14b", null],
+  [2, 3, 38, 21, "#ffe8a1", null],
+  [2, 3, 41, 24, null, "#ffe8a1"]
+ ]
+}

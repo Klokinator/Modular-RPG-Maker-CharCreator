@@ -1,0 +1,16 @@
+{
+ "_note": "The orange-brown pixel at the nape in every side frame (head space row 35, x 29 facing left and x 18 facing right) is the top of the straw hat the sheet hangs on the back, the body's: it is drawn in the hair's dark #1d1d1d, the colour beside it in the same row, so it no longer shows as an orange speck in the black hair on other bodies, and the strand stays joined so the gap fill below it copies hair and leaves no slit at the nape. The sheet draws the purple outline at the back of the hair (head space row 34, x 29 facing left and x 18 facing right) in the first frames and the dark grey in the others, a 1-pixel sway inside its own head; the strand now joins the collar, so the gap fill under it copied that pixel down the nape and blinked purple and black: every side frame draws the purple outline the sheet draws in five of them.",
+ "pixels": [
+  [1, 0, 35, 29, "#1d1d1d", "#a0501e"],
+  [1, 1, 35, 29, "#1d1d1d", "#a0501e"],
+  [1, 2, 34, 29, "#5c4766", "#353535"],
+  [1, 2, 35, 29, "#1d1d1d", "#a0501e"],
+  [1, 3, 34, 29, "#5c4766", "#353535"],
+  [1, 3, 35, 29, "#1d1d1d", "#a0501e"],
+  [2, 0, 35, 18, "#1d1d1d", "#a0501e"],
+  [2, 1, 35, 18, "#1d1d1d", "#a0501e"],
+  [2, 2, 35, 18, "#1d1d1d", "#a0501e"],
+  [2, 3, 34, 18, "#5c4766", "#353535"],
+  [2, 3, 35, 18, "#1d1d1d", "#a0501e"]
+ ]
+}

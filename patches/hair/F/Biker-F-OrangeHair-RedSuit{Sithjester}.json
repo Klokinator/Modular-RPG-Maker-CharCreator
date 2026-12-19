@@ -1,0 +1,23 @@
+{
+ "_note": "The tip of the lock in front of the ear beside the chin (every side frame, both steps), which the cut left in the body, is the hair's, so a hair dye moves it. In the side view's first step (and its mirror) the lock's tip under the jaw, two pixels once it is the hair's, is drawn a pixel longer at its foot in the hair's darkest shade, the small hook the standing frames draw there, so it is no speck of hair floating under the jaw.",
+ "pixels": [
+  [1, 0, 37, 18, "#f07a3a", null],
+  [1, 0, 38, 18, "#73300b", null],
+  [1, 1, 37, 18, "#73300b", null],
+  [1, 1, 38, 18, "#73300b", null],
+  [1, 2, 37, 18, "#f07a3a", null],
+  [1, 2, 38, 18, "#73300b", null],
+  [1, 3, 37, 18, "#953e0f", null],
+  [1, 3, 38, 18, "#73300b", null],
+  [2, 0, 37, 29, "#f07a3a", null],
+  [2, 0, 38, 29, "#73300b", null],
+  [2, 1, 37, 29, "#73300b", null],
+  [2, 1, 38, 29, "#73300b", null],
+  [2, 2, 37, 29, "#f07a3a", null],
+  [2, 2, 38, 29, "#73300b", null],
+  [2, 3, 37, 29, "#953e0f", null],
+  [2, 3, 38, 29, "#73300b", null],
+  [1, 1, 38, 17, "#73300b", null],
+  [2, 1, 38, 30, "#73300b", null]
+ ]
+}

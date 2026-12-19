@@ -1,0 +1,25 @@
+{
+ "_note": "20 pixels (#bab070, #d1cba1) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the back view's two steps: drawn on the hair as in the others. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [3, 1, 38, 22, "#bab070", null],
+  [3, 3, 38, 22, "#bab070", null],
+  [3, 1, 38, 23, "#bab070", null],
+  [3, 3, 38, 23, "#bab070", null],
+  [3, 1, 38, 24, "#bab070", null],
+  [3, 3, 38, 24, "#bab070", null],
+  [3, 1, 38, 25, "#bab070", null],
+  [3, 3, 38, 25, "#bab070", null],
+  [3, 1, 38, 26, "#bab070", null],
+  [3, 3, 38, 26, "#bab070", null],
+  [3, 1, 39, 22, "#d1cba1", null],
+  [3, 3, 39, 22, "#d1cba1", null],
+  [3, 1, 39, 23, "#d1cba1", null],
+  [3, 3, 39, 23, "#d1cba1", null],
+  [3, 1, 39, 24, "#d1cba1", null],
+  [3, 3, 39, 24, "#d1cba1", null],
+  [3, 1, 39, 25, "#d1cba1", null],
+  [3, 3, 39, 25, "#d1cba1", null],
+  [3, 1, 39, 26, "#d1cba1", null],
+  [3, 3, 39, 26, "#d1cba1", null]
+ ]
+}

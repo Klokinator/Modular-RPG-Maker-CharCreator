@@ -1,0 +1,7 @@
+{
+ "_note": "Right step frame 3: the sheet draws the cheek's dark outline at y30-31 x30 between the side lock and the face; it is given to the hair, behind, in the skin ramp's shade, as a narrower head left a two-pixel hole there.",
+ "behind": [
+  [2, 3, 30, 30, "#7c513f"],
+  [2, 3, 31, 30, "#7c513f"]
+ ]
+}

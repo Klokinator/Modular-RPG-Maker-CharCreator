@@ -1,0 +1,17 @@
+{
+ "_note": "Brown hair the sheet draws beside the left eye in the front view's standing frames and over its outer column in the second step, and over the eye's top corner in the right view's second step, was cut into the face: removed, the eye drawn as in frame 1. The left view's second standing frame draws a red pixel in the eye: drawn grey as the other frames. Hair the sheet draws over the eyes (beside the left front eye in frames 0 to 2, across its outer column in step frame 3, over the right-view eye in step frame 3) is replaced by the plain eye, and a red hood pixel inside the left-view eye in frame 2 is the eye white again.",
+ "pixels": [
+  [0, 0, 32, 19, null, "#503d32"],
+  [0, 0, 33, 19, null, "#503d32"],
+  [0, 2, 32, 19, null, "#503d32"],
+  [0, 2, 33, 19, null, "#503d32"],
+  [0, 3, 31, 20, "#493357", "#60473a"],
+  [0, 3, 32, 20, "#7b7b82", "#503d32"],
+  [0, 3, 33, 20, "#ccd4db", "#503d32"],
+  [0, 3, 34, 20, "#ccd4db", "#60473a"],
+  [1, 2, 32, 21, "#c9c9c9", "#d21a1a"],
+  [2, 3, 31, 25, "#493357", "#503d32"],
+  [2, 3, 32, 24, null, "#503d32"],
+  [2, 3, 33, 24, null, "#503d32"]
+ ]
+}

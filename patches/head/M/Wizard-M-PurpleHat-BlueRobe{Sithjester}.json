@@ -1,0 +1,24 @@
+{
+ "_note": "8 pixels of the collar at the jaw and neck in the left view's standing frames and the right view's standing frames, which the cut gave the head: moved to the body that draws the rest of the collar, the head keeping the skin and outline its other frames draw there; and 3 pixels of the temple by the right eye in the front view's first step (y31 x30 #7c513f, x31 #aa7162, y32 x30 #4a3d20), which no part held there: drawn on the head as in its other frames. 8 pixels (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the left view's two steps and the right view's two steps: drawn on the head as in the others; 1 pixel (#4a3d20) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the front view's first step: drawn on the head as in the others. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [1, 0, 38, 20, null, "#262f52"],
+  [1, 0, 38, 21, null, "#374585"],
+  [1, 2, 38, 20, null, "#262f52"],
+  [1, 2, 38, 21, null, "#374585"],
+  [2, 0, 38, 26, null, "#374585"],
+  [2, 0, 38, 27, null, "#262f52"],
+  [2, 2, 38, 26, null, "#374585"],
+  [2, 2, 38, 27, null, "#262f52"],
+  [0, 1, 31, 30, "#7c513f", "#aa7162"],
+  [0, 1, 31, 31, "#aa7162", null],
+  [0, 1, 32, 30, "#4a3d20", null],
+  [1, 1, 37, 19, "#5c4766", null],
+  [1, 3, 37, 19, "#5c4766", null],
+  [1, 1, 37, 20, "#5c4766", null],
+  [1, 3, 37, 20, "#5c4766", null],
+  [2, 1, 37, 27, "#5c4766", null],
+  [2, 3, 37, 27, "#5c4766", null],
+  [2, 1, 37, 28, "#5c4766", null],
+  [2, 3, 37, 28, "#5c4766", null]
+ ]
+}

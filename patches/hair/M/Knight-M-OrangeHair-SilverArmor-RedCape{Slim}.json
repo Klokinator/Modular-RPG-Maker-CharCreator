@@ -1,0 +1,11 @@
+{
+ "_note": "In the front view's steps the shoulder plates' dark grey and black rim beside the locks' ends (3 pixels a step) are the body's, which holds them too; the hair held a copy, so on other bodies the locks ended in a scrap of armour and under a cloth dye the plates showed their undyed grey there.",
+ "pixels": [
+  [0, 1, 34, 31, null, "#1e1e1e"],
+  [0, 1, 35, 30, null, "#1e1e1e"],
+  [0, 1, 35, 31, null, "#424545"],
+  [0, 3, 34, 17, null, "#1e1e1e"],
+  [0, 3, 35, 17, null, "#424545"],
+  [0, 3, 35, 18, null, "#1e1e1e"]
+ ]
+}

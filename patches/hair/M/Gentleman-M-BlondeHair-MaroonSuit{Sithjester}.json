@@ -1,0 +1,13 @@
+{
+ "_note": "The lock edge at the eye's lower outer corner beside the eye in the front view is the hair's own, drawn as its sheet draws it; the face held it.",
+ "pixels": [
+  [0, 0, 34, 20, "#887342", null],
+  [0, 1, 34, 20, "#887342", null],
+  [0, 2, 34, 20, "#887342", null],
+  [0, 3, 34, 20, "#887342", null],
+  [0, 0, 34, 28, "#887342", null],
+  [0, 1, 34, 28, "#887342", null],
+  [0, 2, 34, 28, "#887342", null],
+  [0, 3, 34, 28, "#887342", null]
+ ]
+}

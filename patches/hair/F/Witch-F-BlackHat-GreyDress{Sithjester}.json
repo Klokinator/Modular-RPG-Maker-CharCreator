@@ -1,0 +1,33 @@
+{
+ "_note": "The grey #89817f pixels the cut gave to the hat are this hair's: the 5-px bar of the nape in the back view (row 37, seen in the cloak collar's notch under the brim) and the right edge of the lock in the front view (x32, rows 31-32): drawn here",
+ "pixels": [
+  [0, 0, 31, 32, "#89817f", null],
+  [0, 0, 32, 32, "#89817f", null],
+  [3, 0, 37, 22, "#89817f", null],
+  [3, 0, 37, 23, "#89817f", null],
+  [3, 0, 37, 24, "#89817f", null],
+  [3, 0, 37, 25, "#89817f", null],
+  [3, 0, 37, 26, "#89817f", null],
+  [0, 1, 31, 32, "#89817f", null],
+  [0, 1, 32, 32, "#89817f", null],
+  [3, 1, 37, 22, "#89817f", null],
+  [3, 1, 37, 23, "#89817f", null],
+  [3, 1, 37, 24, "#89817f", null],
+  [3, 1, 37, 25, "#89817f", null],
+  [3, 1, 37, 26, "#89817f", null],
+  [0, 2, 31, 32, "#89817f", null],
+  [0, 2, 32, 32, "#89817f", null],
+  [3, 2, 37, 22, "#89817f", null],
+  [3, 2, 37, 23, "#89817f", null],
+  [3, 2, 37, 24, "#89817f", null],
+  [3, 2, 37, 25, "#89817f", null],
+  [3, 2, 37, 26, "#89817f", null],
+  [0, 3, 31, 32, "#89817f", null],
+  [0, 3, 32, 32, "#89817f", null],
+  [3, 3, 37, 22, "#89817f", null],
+  [3, 3, 37, 23, "#89817f", null],
+  [3, 3, 37, 24, "#89817f", null],
+  [3, 3, 37, 25, "#89817f", null],
+  [3, 3, 37, 26, "#89817f", null]
+ ]
+}

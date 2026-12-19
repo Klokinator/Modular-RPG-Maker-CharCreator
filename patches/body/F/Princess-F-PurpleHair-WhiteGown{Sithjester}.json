@@ -1,0 +1,12 @@
+{
+ "_note": "In the right view's steps the sheet's own hair covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any shorter hairstyle the gap fill painted hair colour there and the hair seemed to grow down the shoulders at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps. In the side views' second step the body kept the dark foot of the sheet's own hair at the nape (#1e1e1e), which the hair holds in the other three frames, and a near-black pixel beside it on the neck's line: under another hairstyle a black dot came on at the nape at that step. The dot is the hair's; the body draws the neck's line under it and beside it in the skin's dark shade, as the first step draws that line. 2 pixels (#7c513f) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the left view's second step and the right view's second step and the head in the others: moved to the head, the body drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [2, 1, 33, 7, "#7b7b82", null],
+  [1, 3, 22, 19, "#7c513f", "#1e1e1e"],
+  [1, 3, 22, 17, "#7c513f", "#312f2f"],
+  [2, 3, 22, 12, "#7c513f", "#1e1e1e"],
+  [2, 3, 22, 14, "#7c513f", "#312f2f"],
+  [1, 3, 22, 18, null, "#7c513f"],
+  [2, 3, 22, 13, null, "#7c513f"]
+ ]
+}

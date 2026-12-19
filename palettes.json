@@ -1,0 +1,68 @@
+{
+ "skin": {
+  "light": ["#ffebce", "#ffc89b", "#e8a08d", "#aa7162", "#7c513f"],
+  "pale":  ["#fff4ea", "#fadac6", "#e6b8aa", "#b08078", "#7e5850"],
+  "tan":   ["#f6cea0", "#e2a674", "#c88060", "#965842", "#683c2c"],
+  "brown": ["#d6a070", "#b67850", "#965c40", "#6c3e2c", "#4a2a20"],
+  "dark":  ["#a87454", "#7e5238", "#643e2c", "#482c22", "#321e1a"]
+ },
+ "skin_weights": {"light": 5, "pale": 2, "tan": 2, "brown": 2, "dark": 1},
+ "hair": {
+  "black": "#2c2a38", "dark_brown": "#5a3a28", "brown": "#8a5a36", "light_brown": "#b08058",
+  "auburn": "#9c3a24", "red": "#c83c30", "ginger": "#d8783c", "strawberry": "#dd9a56",
+  "blonde": "#e8c878", "platinum": "#f0ead0", "white": "#e8e8ee", "silver": "#b8bcc8",
+  "grey": "#8c8c94", "blue": "#4864c8", "navy": "#283c78", "teal": "#3c9c9c",
+  "green": "#4c9c4c", "mint": "#8cc8a0", "purple": "#7c4ca8", "lavender": "#b8a0dc",
+  "pink": "#f08cb4", "rose": "#c85a7c"
+ },
+ "eyes": {
+  "brown": "#7a4a2a", "hazel": "#8a7a3a", "amber": "#c88a28", "green": "#3c9a4c",
+  "teal": "#2c9c9c", "blue": "#3c6cd0", "grey": "#7c8494", "violet": "#7c4cb8",
+  "red": "#c03c3c"
+ },
+ "cloth": {
+  "white": "#eeeeee", "ivory": "#e8dcb8", "grey": "#8c8c94", "charcoal": "#3c3c44",
+  "black": "#24242c", "red": "#c03c3c", "crimson": "#8c1c2c", "rose": "#d06a78",
+  "orange": "#d87838", "rust": "#a04a26", "yellow": "#e8d050", "gold": "#c89a34",
+  "green": "#4c9c4c", "forest": "#2c5c34", "olive": "#7c8040", "sky": "#78a8e0",
+  "blue": "#3c5cc0", "navy": "#24305c", "teal": "#2c8c8c", "lavender": "#a690d0",
+  "purple": "#6c3c98", "plum": "#6c2c5c", "pink": "#e088b0", "magenta": "#b8357e",
+  "tan": "#c8a478", "brown": "#7c5034", "umber": "#4a2e22"
+ },
+ "families": {
+  "hair": {"Black": ["black"], "Brown": ["dark_brown", "brown", "light_brown"], "Red": ["auburn", "red", "ginger"], "Blonde": ["strawberry", "blonde", "platinum"], "White and grey": ["white", "silver", "grey"], "Blue": ["blue", "navy", "teal"], "Green": ["green", "mint"], "Purple": ["purple", "lavender"], "Pink": ["pink", "rose"]},
+  "eyes": {"Brown": ["brown", "hazel", "amber"], "Green": ["green", "teal"], "Blue and grey": ["blue", "grey"], "Other": ["violet", "red"]},
+  "cloth": {"Whites": ["white", "ivory"], "Greys": ["grey", "charcoal", "black"], "Reds": ["red", "crimson", "rose"], "Oranges": ["orange", "rust"], "Yellows": ["yellow", "gold"], "Greens": ["green", "forest", "olive"], "Blues": ["sky", "blue", "navy", "teal"], "Purples": ["lavender", "purple", "plum"], "Pinks": ["pink", "magenta"], "Browns": ["tan", "brown", "umber"]}
+ },
+ "aliases": {"hair": {"chestnut": "auburn"}, "eyes": {}, "cloth": {"cream": "ivory", "mustard": "gold"}},
+ "schemes": {
+  "Snow": {"family": "Whites", "cloth": ["white", "sky", "gold"], "hat": "white"},
+  "Ivory lace": {"family": "Whites", "cloth": ["ivory", "brown", "rose"], "hat": "ivory"},
+  "Cleric": {"family": "Whites", "cloth": ["white", "navy", "gold"], "hat": "white"},
+  "Shadow": {"family": "Greys", "cloth": ["black", "charcoal", "crimson"], "hat": "black"},
+  "Steel": {"family": "Greys", "cloth": ["grey", "charcoal", "blue"], "hat": "grey"},
+  "Mourning": {"family": "Greys", "cloth": ["black", "grey", "white"], "hat": "black"},
+  "Crimson guard": {"family": "Reds", "cloth": ["crimson", "gold", "black"], "hat": "crimson"},
+  "Scarlet": {"family": "Reds", "cloth": ["red", "white", "black"], "hat": "red"},
+  "Rose garden": {"family": "Reds", "cloth": ["rose", "ivory", "forest"], "hat": "rose"},
+  "Autumn": {"family": "Oranges", "cloth": ["rust", "gold", "brown"], "hat": "rust"},
+  "Tangerine": {"family": "Oranges", "cloth": ["orange", "white", "navy"], "hat": "orange"},
+  "Sunflower": {"family": "Yellows", "cloth": ["yellow", "forest", "brown"], "hat": "yellow"},
+  "Royal gold": {"family": "Yellows", "cloth": ["gold", "purple", "white"], "hat": "gold"},
+  "Ranger": {"family": "Greens", "cloth": ["forest", "brown", "tan"], "hat": "forest"},
+  "Meadow": {"family": "Greens", "cloth": ["green", "ivory", "yellow"], "hat": "green"},
+  "Olive drab": {"family": "Greens", "cloth": ["olive", "brown", "black"], "hat": "olive"},
+  "Royal blue": {"family": "Blues", "cloth": ["blue", "gold", "white"], "hat": "blue"},
+  "Navy officer": {"family": "Blues", "cloth": ["navy", "white", "gold"], "hat": "navy"},
+  "Sky": {"family": "Blues", "cloth": ["sky", "white", "blue"], "hat": "sky"},
+  "Lagoon": {"family": "Blues", "cloth": ["teal", "ivory", "gold"], "hat": "teal"},
+  "Arcane": {"family": "Purples", "cloth": ["purple", "gold", "black"], "hat": "purple"},
+  "Lilac": {"family": "Purples", "cloth": ["lavender", "white", "plum"], "hat": "lavender"},
+  "Plum noble": {"family": "Purples", "cloth": ["plum", "gold", "black"], "hat": "plum"},
+  "Blossom": {"family": "Pinks", "cloth": ["pink", "white", "magenta"], "hat": "pink"},
+  "Berry": {"family": "Pinks", "cloth": ["magenta", "plum", "pink"], "hat": "magenta"},
+  "Traveller": {"family": "Browns", "cloth": ["brown", "tan", "forest"], "hat": "brown"},
+  "Leather": {"family": "Browns", "cloth": ["umber", "tan", "crimson"], "hat": "umber"},
+  "Peasant": {"family": "Browns", "cloth": ["tan", "brown", "ivory"], "hat": "tan"}
+ }
+}

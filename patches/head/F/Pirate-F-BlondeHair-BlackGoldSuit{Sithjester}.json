@@ -1,0 +1,13 @@
+{
+ "_note": "2 pixels of the collar at the jaw and neck in the left view's first step and the right view's first step, which the cut gave the head: moved to the body that draws the rest of the collar, the head keeping the skin and outline its other frames draw there; and 6 pixels of the dark side line beside the eyes in the front view's steps (x18 in the first step, x30 in the second, y33..35, #5c4766), which the cut gave the body's collar layer while the standing frames' line is the head's: drawn on the head",
+ "pixels": [
+  [1, 1, 36, 26, null, "#5c3626"],
+  [2, 1, 36, 21, null, "#5c3626"],
+  [0, 1, 33, 18, "#5c4766", null],
+  [0, 1, 34, 18, "#5c4766", null],
+  [0, 1, 35, 18, "#5c4766", null],
+  [0, 3, 33, 30, "#5c4766", null],
+  [0, 3, 34, 30, "#5c4766", null],
+  [0, 3, 35, 30, "#5c4766", null]
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "_note": "The strand tip beside the eye's inner corner in the front view, in the hair's #333333, is the hair's: the face held it, so under another sheet's hair it stood as a dark dot at the eye; moved to the hair. The eye's iris in the right view's second step was drawn in another colour than in the other three walk frames (2 pixels), held apart from the eye's own colours, so the eye changed colour once per walk cycle and an eye colour left that frame out: drawn in the colour the other three frames draw there.",
+ "pixels": [
+  [0, 0, 31, 22, null, "#333333"],
+  [0, 1, 31, 22, null, "#333333"],
+  [0, 2, 31, 22, null, "#333333"],
+  [0, 3, 31, 22, null, "#333333"],
+  [2, 3, 34, 26, "#5e6776", "#af2300"],
+  [2, 3, 34, 27, "#5e6776", "#af2300"]
+ ]
+}

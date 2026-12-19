@@ -1,0 +1,25 @@
+{
+ "_note": "the hair's lower edge in the rear view's second step, a row lower than the other frames draw it and outlined in purple there alone, which the cut left on the back: cleared over the shoulders, and the dress's top edge given back below it as the first step draws it, mirrored. In the back view the step frames rebuilt the clothes under the hair otherwise than the two standing frames, where the sheet draws the body round them the same in all four, so under a shorter hairstyle they blinked at every step: the steps take the standing frames' pixels there. The back view's steps now take the standing frames' rebuilt pixels lined up one row lower, as the sheet draws its steps, over every rebuilt pixel of the rows they patch, and on both steps: some had taken the row above, or only part of a row, or one step.",
+ "pixels": [
+  [3, 1, 23, 12, "#d5cebc", "#ffffff"],
+  [3, 1, 23, 14, "#ffffff", "#d5cebc"],
+  [3, 1, 23, 15, "#d5cebc", "#ffffff"],
+  [3, 1, 23, 16, "#d5cebc", "#ffffff"],
+  [3, 1, 23, 17, "#d5cebc", "#ffffff"],
+  [3, 1, 23, 19, "#ffffff", "#d5cebc"],
+  [3, 3, 21, 11, null, "#701061"],
+  [3, 3, 22, 10, null, "#701061"],
+  [3, 3, 22, 11, null, "#701061"],
+  [3, 3, 22, 15, null, "#701061"],
+  [3, 3, 22, 22, null, "#701061"],
+  [3, 3, 23, 12, "#d5cebc", "#701061"],
+  [3, 3, 23, 13, "#d5cebc", "#701061"],
+  [3, 3, 23, 14, "#ffffff", "#701061"],
+  [3, 3, 23, 15, "#ffffff", "#701061"],
+  [3, 3, 23, 16, "#ffffff", "#701061"],
+  [3, 3, 23, 17, "#ffffff", "#701061"],
+  [3, 3, 23, 18, "#d5cebc", "#701061"],
+  [3, 3, 23, 19, "#ffffff", "#701061"],
+  [3, 3, 23, 20, "#ffffff", "#701061"]
+ ]
+}

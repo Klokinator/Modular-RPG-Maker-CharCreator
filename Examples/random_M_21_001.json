@@ -1,0 +1,17 @@
+{
+ "gender": "M",
+ "body": "Noble-M-BlondeHair-BlueArmor{Sithjester}",
+ "head": "Warrior-M-OrangeHair-BrownArmor{Unknown}",
+ "face": "Guard-M-BlackHair-SilverArmor{Sithjester}",
+ "hat": null,
+ "hair": "Soldier-M-BrownHair-BlackSuit-FaceMask{Sithjester}",
+ "skin": "dark",
+ "hair_color": "auburn",
+ "cloth": [
+  "red",
+  "white",
+  "black",
+  null
+ ],
+ "palette": "Scarlet"
+}

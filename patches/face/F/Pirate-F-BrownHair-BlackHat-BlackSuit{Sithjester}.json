@@ -1,0 +1,21 @@
+{
+ "_note": "the eye in the left view's first step, which the bandana's tail crosses there and the cut took the tail's white for: given the eye the other three frames draw, the white going to the hat (the outline at the eye's lower corner, 33,20, is no longer redrawn here: the cut now gives it the face itself). The lock tip at the eye's outer corner beside the eye in the front view is the hair's: the face held it in the hair's colour, so under another sheet's hair or none it stood as a speck at the eye; moved to the hair; the face leaves the spot bare, as most faces do.",
+ "pixels": [
+  [1, 1, 31, 22, "#493357", null],
+  [1, 1, 31, 23, null, "#ffffff"],
+  [1, 1, 32, 22, "#7b7b82", null],
+  [1, 1, 32, 23, null, "#ffffff"],
+  [1, 1, 33, 21, "#493357", null],
+  [1, 1, 33, 22, "#ccd4db", "#ffffff"],
+  [1, 1, 34, 21, "#469c58", null],
+  [1, 1, 34, 22, "#ccd4db", "#ffffff"],
+  [0, 0, 31, 20, null, "#9f776f"],
+  [0, 1, 31, 20, null, "#9f776f"],
+  [0, 2, 31, 20, null, "#9f776f"],
+  [0, 3, 31, 20, null, "#9f776f"],
+  [0, 0, 31, 28, null, "#9f776f"],
+  [0, 1, 31, 28, null, "#9f776f"],
+  [0, 2, 31, 28, null, "#9f776f"],
+  [0, 3, 31, 28, null, "#9f776f"]
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "_note": "4 pixels (#333333) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the back view's two steps: drawn on the hat as in the others. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [3, 1, 38, 32, "#333333", null],
+  [3, 3, 38, 32, "#333333", null],
+  [3, 1, 40, 26, "#333333", null],
+  [3, 3, 40, 26, "#333333", null]
+ ]
+}

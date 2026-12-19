@@ -1,0 +1,17 @@
+{
+ "_note": "The fur hat's edge the sheet draws between the eyes in the front view (y30 x21 #8c8c8c, y31 x22 and x26 #aaaaaa, every walk frame) is the hat's: the cut gave it to the face, so under any other hair or on a bald head it showed as grey specks above the inner ends of the lids. Cleared here and drawn by the hat, so the sheet's own look is unchanged",
+ "pixels": [
+  [0, 0, 30, 21, null, "#8c8c8c"],
+  [0, 0, 31, 22, null, "#aaaaaa"],
+  [0, 0, 31, 26, null, "#aaaaaa"],
+  [0, 1, 30, 21, null, "#8c8c8c"],
+  [0, 1, 31, 22, null, "#aaaaaa"],
+  [0, 1, 31, 26, null, "#aaaaaa"],
+  [0, 2, 30, 21, null, "#8c8c8c"],
+  [0, 2, 31, 22, null, "#aaaaaa"],
+  [0, 2, 31, 26, null, "#aaaaaa"],
+  [0, 3, 30, 21, null, "#8c8c8c"],
+  [0, 3, 31, 22, null, "#aaaaaa"],
+  [0, 3, 31, 26, null, "#aaaaaa"]
+ ]
+}

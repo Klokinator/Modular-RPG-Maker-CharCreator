@@ -1,0 +1,20 @@
+{
+ "_note": "The sheet's hairpin hangs over the right side of the face in the front view and over the back of the neck in the left view, so the cut left the head without the jaw's corner there: under any other hairstyle or a bald look a notch of background showed in the jaw at every frame. The jaw is drawn here as the other side of the face draws it (in the first step, as the third step draws it mirrored, which also gives back the pixel of neck skin the sheet shows beside the pin), and the left view's jaw line runs on to the neck's back edge as the right view draws it.",
+ "pixels": [
+  [0, 0, 35, 30, "#5c4766", null],
+  [0, 0, 36, 30, "#7c513f", null],
+  [0, 0, 37, 30, "#e8a08d", null],
+  [0, 2, 35, 30, "#5c4766", null],
+  [0, 2, 36, 30, "#7c513f", null],
+  [0, 2, 37, 30, "#e8a08d", null],
+  [0, 1, 35, 30, "#5c4766", null],
+  [0, 1, 36, 30, "#7c513f", null],
+  [0, 1, 37, 28, "#aa7162", null],
+  [0, 1, 37, 29, "#e8a08d", null],
+  [0, 1, 37, 30, "#7c513f", null],
+  [1, 0, 37, 26, "#7c513f", null],
+  [1, 2, 37, 26, "#7c513f", null],
+  [1, 1, 37, 25, "#7c513f", null],
+  [1, 1, 37, 26, "#7c513f", null]
+ ]
+}

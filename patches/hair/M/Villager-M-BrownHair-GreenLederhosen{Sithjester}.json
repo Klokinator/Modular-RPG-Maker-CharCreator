@@ -1,0 +1,31 @@
+{
+ "_note": "The beard tip beside the eye in the front and left and right views is the hair's own, drawn as its sheet draws it; the face held it. 4 pixels (#2f1c19) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the left view's first step and the right view's first step: drawn on the hair as in the others; 2 pixels (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the head in the left view's first step and the right view's first step: drawn on the hair as in the others; the hair's under image there as in those frames. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [0, 0, 34, 22, "#b48b6f", null],
+  [0, 1, 34, 22, "#b48b6f", null],
+  [0, 2, 34, 22, "#b48b6f", null],
+  [0, 3, 34, 22, "#b48b6f", null],
+  [0, 0, 34, 26, "#b48b6f", null],
+  [0, 1, 34, 26, "#b48b6f", null],
+  [0, 2, 34, 26, "#b48b6f", null],
+  [0, 3, 34, 26, "#b48b6f", null],
+  [1, 0, 34, 20, "#b48b6f", null],
+  [1, 1, 34, 20, "#b48b6f", null],
+  [1, 2, 34, 20, "#b48b6f", null],
+  [1, 3, 34, 20, "#b48b6f", null],
+  [2, 0, 34, 27, "#b48b6f", null],
+  [2, 1, 34, 27, "#b48b6f", null],
+  [2, 2, 34, 27, "#b48b6f", null],
+  [2, 3, 34, 27, "#b48b6f", null],
+  [1, 1, 35, 27, "#5c4766", null],
+  [1, 1, 36, 27, "#2f1c19", null],
+  [1, 1, 36, 28, "#2f1c19", null],
+  [2, 1, 35, 20, "#5c4766", null],
+  [2, 1, 36, 19, "#2f1c19", null],
+  [2, 1, 36, 20, "#2f1c19", null]
+ ],
+ "under": [
+  [1, 1, 35, 27, null, "#5c4766"],
+  [2, 1, 35, 20, null, "#5c4766"]
+ ]
+}

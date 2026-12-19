@@ -1,0 +1,19 @@
+{
+ "_note": "A hair pixel the sheet draws on the left eye's outer top corner in every front frame was cut into the face: eye outline. The headband tails the sheet draws beside the jaw in the front view's steps were cut into the face: removed. The outer lid pixel of the left front eye is hair orange in the sheet and is the outline lid colour, a hair pixel past the right-view lid is cleared, and the armour collar points on the cheeks in front step frames 1 and 3 are cleared; all in every walk frame they appear in.",
+ "pixels": [
+  [0, 0, 31, 20, "#493357", "#975319"],
+  [0, 1, 31, 20, "#493357", "#975319"],
+  [0, 1, 35, 17, null, "#693a32"],
+  [0, 1, 35, 18, null, "#51201e"],
+  [0, 1, 36, 19, null, "#51201e"],
+  [0, 2, 31, 20, "#493357", "#975319"],
+  [0, 3, 31, 20, "#493357", "#975319"],
+  [0, 3, 35, 30, null, "#51201e"],
+  [0, 3, 35, 31, null, "#693a32"],
+  [0, 3, 36, 29, null, "#51201e"],
+  [2, 0, 31, 27, null, "#703d14"],
+  [2, 1, 31, 27, null, "#703d14"],
+  [2, 2, 31, 27, null, "#703d14"],
+  [2, 3, 31, 27, null, "#703d14"]
+ ]
+}

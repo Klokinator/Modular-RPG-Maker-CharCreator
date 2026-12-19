@@ -1,0 +1,40 @@
+{
+ "_note": "the side views' steps: the hair its own sheet hid behind the body (the near shoulder and arm, the rear leg or the skirt in front of the long hair or the tail, swung in toward the back as the source draws the step), redrawn from the other step's hair swung the same way and the standing frames' hair, in the hair's own colours, on a layer behind the body; without it a narrower body showed the hair cut off along its own sheet's outline. In the front view the tip of the lock over the left eye's lower outer corner, which the cut gave the face, is drawn here at the end of the lock it hangs from. The lock tip at the eye's outer corner beside the eye in the left view is the hair's own, drawn as its sheet draws it; the face held it. In the right view the same flick stands apart from every lock, so the face keeps it there.",
+ "pixels": [
+  [0, 0, 34, 20, "#2e762e", null],
+  [0, 1, 34, 20, "#2e762e", null],
+  [0, 2, 34, 20, "#2e762e", null],
+  [0, 3, 34, 20, "#2e762e", null],
+  [1, 0, 31, 20, "#265c26", null],
+  [1, 1, 31, 20, "#265c26", null],
+  [1, 2, 31, 20, "#265c26", null],
+  [1, 3, 31, 20, "#265c26", null]
+ ],
+ "behind": [
+  [1, 3, 37, 27, "#5c4766"],
+  [1, 3, 37, 28, "#161616"],
+  [1, 3, 38, 28, "#161616"],
+  [1, 3, 39, 28, "#5c4766"],
+  [1, 3, 39, 29, "#161616"],
+  [1, 3, 40, 29, "#1e481e"],
+  [1, 3, 41, 29, "#1e481e"],
+  [1, 3, 42, 30, "#1e481e"],
+  [2, 1, 37, 21, "#5c4766"],
+  [2, 1, 38, 26, "#2e762e"],
+  [2, 1, 39, 19, "#5c4766"],
+  [2, 1, 39, 24, "#399b39"],
+  [2, 1, 40, 15, "#2e762e"],
+  [2, 1, 40, 24, "#2e762e"],
+  [2, 1, 41, 15, "#1e481e"],
+  [2, 1, 41, 16, "#1e481e"],
+  [2, 1, 42, 17, "#1e481e"],
+  [2, 3, 38, 19, "#1e481e"],
+  [2, 3, 39, 18, "#1e481e"],
+  [2, 3, 39, 19, "#5c4766"],
+  [2, 3, 39, 25, "#2e762e"],
+  [2, 3, 40, 18, "#1e481e"],
+  [2, 3, 40, 24, "#2e762e"],
+  [2, 3, 41, 18, "#1e481e"],
+  [2, 3, 42, 17, "#1e481e"]
+ ]
+}

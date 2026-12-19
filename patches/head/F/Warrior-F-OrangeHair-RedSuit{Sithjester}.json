@@ -1,0 +1,11 @@
+{
+ "_note": "6 pixels of the collar at the jaw and neck in the left view's first step and the right view's first step, which the cut gave the head: moved to the body that draws the rest of the collar, the head keeping the skin and outline its other frames draw there",
+ "pixels": [
+  [1, 1, 37, 19, null, "#532e29"],
+  [1, 1, 37, 21, "#aa7162", "#532e29"],
+  [1, 1, 37, 22, "#aa7162", "#532e29"],
+  [2, 1, 37, 25, "#aa7162", "#532e29"],
+  [2, 1, 37, 26, "#aa7162", "#532e29"],
+  [2, 1, 37, 28, null, "#532e29"]
+ ]
+}

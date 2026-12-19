@@ -1,0 +1,21 @@
+{
+ "_note": "In the front view's steps the sheet draws the clothes and shoulder outline under the end of the hair, a row lower than when standing; the cut gave those pixels to the head, so the body was empty there in the steps only and under any other head or hairstyle the gap fill painted hair colour on the shoulders, which seemed to grow at every step. They are drawn here, in the sheet's colours. In the back view the step frames rebuilt the clothes under the hair otherwise than the two standing frames, lined up one row lower as the sheet draws its steps, so under a shorter hairstyle they blinked at every step: both steps take the standing frames' rebuilt pixels there. In the front and back view's steps the sheet's own hair covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any shorter hairstyle the gap fill painted hair colour there and the hair seemed to grow down the shoulders at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps.",
+ "pixels": [
+  [0, 1, 21, 9, "#7c513f", null],
+  [0, 1, 21, 10, "#7c513f", null],
+  [0, 3, 21, 22, "#7c513f", null],
+  [0, 3, 21, 23, "#7c513f", null],
+  [3, 1, 22, 9, "#cfcfcf", null],
+  [3, 1, 22, 23, "#cfcfcf", null],
+  [3, 1, 22, 24, "#b7b7b7", null],
+  [3, 1, 23, 12, "#cfcfcf", "#b7b7b7"],
+  [3, 1, 23, 19, "#b7b7b7", "#cfcfcf"],
+  [3, 1, 23, 20, "#cfcfcf", "#8e8e8e"],
+  [3, 3, 22, 8, "#b7b7b7", null],
+  [3, 3, 22, 9, "#cfcfcf", null],
+  [3, 3, 22, 23, "#cfcfcf", null],
+  [3, 3, 23, 12, "#cfcfcf", "#8e8e8e"],
+  [3, 3, 23, 13, "#b7b7b7", "#cfcfcf"],
+  [3, 3, 23, 20, "#cfcfcf", "#b7b7b7"]
+ ]
+}

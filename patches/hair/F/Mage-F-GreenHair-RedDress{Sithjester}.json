@@ -1,0 +1,27 @@
+{
+ "_note": "The hair's darkest lower outline (#173b25) across the nape in the back view, which the cut had left in the body, is drawn here in every walk frame where the hair did not already draw it, so it dyes and leaves with the hair.",
+ "pixels": [
+  [3, 0, 36, 20, "#173b25", null],
+  [3, 0, 36, 28, "#173b25", null],
+  [3, 0, 37, 22, "#173b25", null],
+  [3, 0, 37, 26, "#173b25", null],
+  [3, 1, 35, 18, "#173b25", null],
+  [3, 1, 37, 21, "#173b25", null],
+  [3, 1, 37, 24, "#173b25", null],
+  [3, 1, 37, 25, "#173b25", null],
+  [3, 1, 37, 28, "#173b25", null],
+  [3, 1, 37, 29, "#173b25", null],
+  [3, 1, 38, 27, "#173b25", null],
+  [3, 2, 36, 20, "#173b25", null],
+  [3, 2, 36, 28, "#173b25", null],
+  [3, 2, 37, 22, "#173b25", null],
+  [3, 2, 37, 26, "#173b25", null],
+  [3, 3, 35, 30, "#173b25", null],
+  [3, 3, 37, 19, "#173b25", null],
+  [3, 3, 37, 20, "#173b25", null],
+  [3, 3, 37, 23, "#173b25", null],
+  [3, 3, 37, 24, "#173b25", null],
+  [3, 3, 37, 27, "#173b25", null],
+  [3, 3, 38, 21, "#173b25", null]
+ ]
+}

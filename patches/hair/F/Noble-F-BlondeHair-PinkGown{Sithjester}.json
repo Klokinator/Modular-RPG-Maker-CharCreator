@@ -1,0 +1,11 @@
+{
+ "_note": "A pale tip of the blonde bangs at the inner end of the right eye's lashes in every front frame is moved here from the face in the same shade. (The other tip, beside the left eye's lower corner in front frames 0 and 1 only, is left out: apart from the hair it floated as a lone speck on other heads and blinked on the step.). 2 pixels (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the front view's second step and the body in the others: moved to the body, the hair drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [0, 0, 31, 26, "#d8bd96", null],
+  [0, 1, 31, 26, "#d8bd96", null],
+  [0, 2, 31, 26, "#d8bd96", null],
+  [0, 3, 31, 26, "#d8bd96", null],
+  [0, 3, 34, 30, null, "#5c4766"],
+  [0, 3, 35, 30, null, "#5c4766"]
+ ]
+}

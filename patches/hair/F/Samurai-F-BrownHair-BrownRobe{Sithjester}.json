@@ -1,0 +1,24 @@
+{
+ "_note": "The fringe's lowest row above the band in the front view's second step (row 26, x20-28), which the sheet hides there under the band it draws a row higher in that frame alone: the cut gave the hair nothing there, and with the band put back where the other walk frames have it on the head, a strip of bare forehead showed between the fringe and the band in that step. It is the hair's own first step's row, as the sheet draws it in frames 0 to 2. In the back view's steps the hair held the upper stroke of the robe's navy collar seen past the swung ponytail, 5 pixels a step, as a colour no dye moved: under a light dye it was a dark navy stroke in the ponytail that came on at every step. It is drawn in the hair's own dark outline shade, which runs beside it, so it dyes with the hair.",
+ "pixels": [
+  [0, 3, 26, 20, "#a9601b", null],
+  [0, 3, 26, 21, "#703d14", null],
+  [0, 3, 26, 22, "#fc8525", null],
+  [0, 3, 26, 23, "#844716", null],
+  [0, 3, 26, 24, "#fc8525", null],
+  [0, 3, 26, 25, "#844716", null],
+  [0, 3, 26, 26, "#fc8525", null],
+  [0, 3, 26, 27, "#703d14", null],
+  [0, 3, 26, 28, "#a9601b", null],
+  [3, 1, 33, 23, "#51201e", "#090f45"],
+  [3, 1, 34, 23, "#51201e", "#090f45"],
+  [3, 1, 35, 24, "#51201e", "#090f45"],
+  [3, 1, 36, 24, "#51201e", "#090f45"],
+  [3, 1, 37, 25, "#51201e", "#090f45"],
+  [3, 3, 33, 25, "#51201e", "#090f45"],
+  [3, 3, 34, 25, "#51201e", "#090f45"],
+  [3, 3, 35, 24, "#51201e", "#090f45"],
+  [3, 3, 36, 24, "#51201e", "#090f45"],
+  [3, 3, 37, 23, "#51201e", "#090f45"]
+ ]
+}

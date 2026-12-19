@@ -1,0 +1,14 @@
+{
+ "_note": "The lock tip at the eye's outer corner beside the eye in the front view is the hair's own, drawn as its sheet draws it; the face held it. 1 pixel (#9f776f) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the front view's second step and the hat in the others: moved to the hat, the hair drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [0, 0, 31, 20, "#9f776f", null],
+  [0, 1, 31, 20, "#9f776f", null],
+  [0, 2, 31, 20, "#9f776f", null],
+  [0, 3, 31, 20, "#9f776f", null],
+  [0, 0, 31, 28, "#9f776f", null],
+  [0, 1, 31, 28, "#9f776f", null],
+  [0, 2, 31, 28, "#9f776f", null],
+  [0, 3, 31, 28, "#9f776f", null],
+  [0, 3, 29, 29, "#6e4d48", "#9f776f"]
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "_note": "Two dark brown dots under the bun in the up view (head-space row 30, x 22 and 26, every walk frame) are the shadow of the sheet's own blonde hair: the cut gave them to the hat, so they hung as two brown specks under the bun on any other hair or none. Cleared here and drawn in the hair.",
+ "pixels": [
+  [3, 0, 30, 22, null, "#5e3211"],
+  [3, 0, 30, 26, null, "#5e3211"],
+  [3, 1, 30, 22, null, "#5e3211"],
+  [3, 1, 30, 26, null, "#5e3211"],
+  [3, 2, 30, 22, null, "#5e3211"],
+  [3, 2, 30, 26, null, "#5e3211"],
+  [3, 3, 30, 22, null, "#5e3211"],
+  [3, 3, 30, 26, null, "#5e3211"]
+ ]
+}

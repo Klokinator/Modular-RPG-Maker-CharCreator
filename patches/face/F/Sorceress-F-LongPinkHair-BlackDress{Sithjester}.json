@@ -1,0 +1,25 @@
+{
+ "_note": "A dark arch the sheet draws between the eyes (part of the hair's parting) is cleared in all four front walk frames.",
+ "pixels": [
+  [0, 0, 29, 23, null, "#3c3c3c"],
+  [0, 0, 29, 24, null, "#3c3c3c"],
+  [0, 0, 29, 25, null, "#3c3c3c"],
+  [0, 0, 30, 23, null, "#3c3c3c"],
+  [0, 0, 30, 25, null, "#3c3c3c"],
+  [0, 1, 29, 23, null, "#3c3c3c"],
+  [0, 1, 29, 24, null, "#3c3c3c"],
+  [0, 1, 29, 25, null, "#3c3c3c"],
+  [0, 1, 30, 23, null, "#3c3c3c"],
+  [0, 1, 30, 25, null, "#3c3c3c"],
+  [0, 2, 29, 23, null, "#3c3c3c"],
+  [0, 2, 29, 24, null, "#3c3c3c"],
+  [0, 2, 29, 25, null, "#3c3c3c"],
+  [0, 2, 30, 23, null, "#3c3c3c"],
+  [0, 2, 30, 25, null, "#3c3c3c"],
+  [0, 3, 29, 23, null, "#3c3c3c"],
+  [0, 3, 29, 24, null, "#3c3c3c"],
+  [0, 3, 29, 25, null, "#3c3c3c"],
+  [0, 3, 30, 23, null, "#3c3c3c"],
+  [0, 3, 30, 25, null, "#3c3c3c"]
+ ]
+}

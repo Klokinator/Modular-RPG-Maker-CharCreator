@@ -1,0 +1,13 @@
+{
+ "_note": "The lock tip beside the eye in the front and right views is the hair's: the face held it in the hair's colour, so under another sheet's hair or none it stood as a speck at the eye; moved to the hair, and the eye there drawn as the face's other eye draws it.",
+ "pixels": [
+  [0, 0, 31, 20, "#493357", "#37261f"],
+  [0, 1, 31, 20, "#493357", "#37261f"],
+  [0, 2, 31, 20, "#493357", "#37261f"],
+  [0, 3, 31, 20, "#493357", "#37261f"],
+  [2, 0, 31, 27, null, "#2a1f1a"],
+  [2, 1, 31, 27, null, "#2a1f1a"],
+  [2, 2, 31, 27, null, "#2a1f1a"],
+  [2, 3, 31, 27, null, "#2a1f1a"]
+ ]
+}

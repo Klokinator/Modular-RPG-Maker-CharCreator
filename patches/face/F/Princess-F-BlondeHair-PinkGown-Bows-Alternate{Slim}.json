@@ -1,0 +1,29 @@
+{
+ "_note": "A hair tip the sheet draws on the right eye's top inner corner (the left eye's in the second step, frame 3) was cut into the face in hair yellow: drawn as eye outline. The skin shine under and between the eyes in the front view's steps (rows 34-35) was cut into the face, a white bar under the eyes on other heads: removed from the face. The nose's shine and pale cheek line the sheet draws in the front view's steps (y34 x23..25 #fffff3, y35 x21..27 #fff1de) were cut into the face, while the standing frames' shine is the head's: on other heads a white bar flashes under the eyes in every step. Cleared from the face here; the head draws them. Also the tip of the fringe's strand that touches the right eye's top (y31 x26, x22 in the second step; the hair draws the strand's dark end beside it), cut into the face, where it floats as a yellow speck above the eye on other heads: cleared from the face here and added to the hair. A gold hair pixel the sheet draws on the lid of one front eye (the right in frames 0 to 2, the left in step frame 3) is the outline lid, and the white face shine the sheet draws under the eyes in front step frames 1 and 3, which the head already carries, is cleared.",
+ "pixels": [
+  [0, 0, 31, 26, "#493357", "#c2a90c"],
+  [0, 1, 31, 26, "#493357", "#c2a90c"],
+  [0, 1, 34, 23, null, "#fffff3"],
+  [0, 1, 34, 24, null, "#fffff3"],
+  [0, 1, 34, 25, null, "#fffff3"],
+  [0, 1, 35, 21, null, "#fff1de"],
+  [0, 1, 35, 22, null, "#fff1de"],
+  [0, 1, 35, 23, null, "#fff1de"],
+  [0, 1, 35, 24, null, "#fff1de"],
+  [0, 1, 35, 25, null, "#fff1de"],
+  [0, 1, 35, 26, null, "#fff1de"],
+  [0, 1, 35, 27, null, "#fff1de"],
+  [0, 2, 31, 26, "#493357", "#c2a90c"],
+  [0, 3, 31, 22, "#493357", "#c2a90c"],
+  [0, 3, 34, 23, null, "#fffff3"],
+  [0, 3, 34, 24, null, "#fffff3"],
+  [0, 3, 34, 25, null, "#fffff3"],
+  [0, 3, 35, 21, null, "#fff1de"],
+  [0, 3, 35, 22, null, "#fff1de"],
+  [0, 3, 35, 23, null, "#fff1de"],
+  [0, 3, 35, 24, null, "#fff1de"],
+  [0, 3, 35, 25, null, "#fff1de"],
+  [0, 3, 35, 26, null, "#fff1de"],
+  [0, 3, 35, 27, null, "#fff1de"]
+ ]
+}

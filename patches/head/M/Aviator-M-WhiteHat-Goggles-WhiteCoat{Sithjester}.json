@@ -1,0 +1,13 @@
+{
+ "_note": "Seen from the side the sheet draws the forehead's top tip a pixel forward under the cap's brim. Without that cap it is a loose outline pixel standing off the brow, bare or beside another hair: cleared in the left and right views, every walk frame",
+ "pixels": [
+  [1, 0, 27, 16, null, "#aa7162"],
+  [1, 1, 27, 16, null, "#aa7162"],
+  [1, 2, 27, 16, null, "#aa7162"],
+  [1, 3, 27, 16, null, "#aa7162"],
+  [2, 0, 27, 31, null, "#aa7162"],
+  [2, 1, 27, 31, null, "#aa7162"],
+  [2, 2, 27, 31, null, "#aa7162"],
+  [2, 3, 27, 31, null, "#aa7162"]
+ ]
+}

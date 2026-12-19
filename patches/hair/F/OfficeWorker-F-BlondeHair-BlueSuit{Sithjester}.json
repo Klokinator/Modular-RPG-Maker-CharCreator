@@ -1,0 +1,17 @@
+{
+ "_note": "Seen from behind, the three dark pixels under the tip of the hair, which the cut left in the body, are the hair's, so a hair dye moves them.",
+ "pixels": [
+  [3, 0, 39, 23, "#370a0a", null],
+  [3, 0, 39, 24, "#370a0a", null],
+  [3, 0, 39, 25, "#370a0a", null],
+  [3, 2, 39, 23, "#370a0a", null],
+  [3, 2, 39, 24, "#370a0a", null],
+  [3, 2, 39, 25, "#370a0a", null],
+  [3, 1, 39, 23, "#370a0a", null],
+  [3, 1, 39, 24, "#370a0a", null],
+  [3, 1, 39, 25, "#370a0a", null],
+  [3, 3, 39, 23, "#370a0a", null],
+  [3, 3, 39, 24, "#370a0a", null],
+  [3, 3, 39, 25, "#370a0a", null]
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "_note": "In the back view's step frames the ponytail swings a pixel aside, and its dark edge there (step 1: y38..40 x19 and y41..43 x18; step 3 mirrored: y38..40 x29 and y41..43 x30) was cut into the body: it is drawn here, so the sheet's own look is unchanged and no other hair carries a strand of it. 6 pixels (#4d3431, #7e5450) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the back view's two steps: drawn on the hair as in the others; 7 pixels (#4d3431, #7e5450) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the front view's two steps, the left view's first step, the right view's first step and the back view's two steps and the body in the others: moved to the body, the hair drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [3, 1, 38, 19, "#4d3431", null],
+  [3, 1, 39, 19, "#4d3431", null],
+  [3, 1, 40, 19, "#7e5450", null],
+  [3, 1, 41, 18, "#4d3431", null],
+  [3, 1, 42, 18, "#4d3431", null],
+  [3, 1, 43, 18, "#4d3431", null],
+  [3, 3, 38, 29, "#4d3431", null],
+  [3, 3, 39, 29, "#4d3431", null],
+  [3, 3, 40, 29, "#7e5450", null],
+  [3, 3, 41, 30, "#4d3431", null],
+  [3, 3, 42, 30, "#4d3431", null],
+  [3, 3, 43, 30, "#4d3431", null],
+  [0, 1, 37, 19, null, "#4d3431"],
+  [0, 3, 37, 29, null, "#4d3431"],
+  [1, 1, 40, 29, null, "#4d3431"],
+  [2, 1, 40, 18, null, "#4d3431"],
+  [3, 1, 45, 19, null, "#7e5450"],
+  [3, 3, 45, 21, "#7e5450", null],
+  [3, 1, 45, 27, "#7e5450", null],
+  [3, 3, 45, 29, null, "#7e5450"],
+  [3, 3, 46, 20, "#4d3431", null],
+  [3, 1, 46, 28, "#4d3431", null],
+  [3, 3, 46, 29, null, "#4d3431"],
+  [3, 3, 47, 21, "#4d3431", null],
+  [3, 1, 47, 27, "#4d3431", null]
+ ]
+}

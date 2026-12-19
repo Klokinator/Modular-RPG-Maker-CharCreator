@@ -1,0 +1,13 @@
+{
+ "_note": "In the left and right view the hair's outline pixel at the nape, which the sheet draws with the hair on three or four sides of it, was cut into the body: the hair had a hole there that showed the clothes through it under any other body, and in its own look the pixel kept its colour under a dye. It is the hair's now. 2 pixels (#393939) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the left view's second step and the right view's second step: drawn on the hair as in the others; 2 pixels (#493357) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hat in the left view's first step and the right view's first step: drawn on the hair as in the others. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [1, 0, 37, 28, "#393939", null],
+  [1, 2, 37, 28, "#393939", null],
+  [2, 0, 37, 19, "#393939", null],
+  [2, 2, 37, 19, "#393939", null],
+  [1, 1, 23, 22, "#493357", "#836d26"],
+  [1, 3, 38, 28, "#393939", null],
+  [2, 1, 23, 25, "#493357", "#836d26"],
+  [2, 3, 38, 19, "#393939", null]
+ ]
+}

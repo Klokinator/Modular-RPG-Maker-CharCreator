@@ -1,0 +1,11 @@
+{
+ "_note": "In the back view's steps the sheet's hat covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any other hat or hairstyle the gap fill painted there and the shoulders changed at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps.",
+ "pixels": [
+  [3, 1, 20, 10, "#971111", null],
+  [3, 1, 21, 11, "#971111", null],
+  [3, 1, 22, 12, "#6a0e0e", null],
+  [3, 3, 20, 22, "#971111", null],
+  [3, 3, 21, 21, "#971111", null],
+  [3, 3, 22, 20, "#6a0e0e", null]
+ ]
+}

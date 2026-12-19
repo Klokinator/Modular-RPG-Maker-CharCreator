@@ -1,0 +1,19 @@
+{
+ "_note": "in the front view's steps: the three-pixel dark brown column under each side of the bob, which the cut gave the head, is the end of the hair's outer outline and is the hair's (drawn in the skin's outline brown as the sheet draws it, so it keeps moving with the skin tone). The lock tip at the eye's outer corner beside the eye in the front view is the hair's own, drawn as its sheet draws it; the face held it.",
+ "pixels": [
+  [0, 1, 33, 33, "#7c513f", null],
+  [0, 1, 34, 33, "#7c513f", null],
+  [0, 1, 35, 33, "#7c513f", null],
+  [0, 3, 33, 15, "#7c513f", null],
+  [0, 3, 34, 15, "#7c513f", null],
+  [0, 3, 35, 15, "#7c513f", null],
+  [0, 0, 31, 20, "#9a821f", null],
+  [0, 1, 31, 20, "#9a821f", null],
+  [0, 2, 31, 20, "#9a821f", null],
+  [0, 3, 31, 20, "#9a821f", null],
+  [0, 0, 31, 28, "#9a821f", null],
+  [0, 1, 31, 28, "#9a821f", null],
+  [0, 2, 31, 28, "#9a821f", null],
+  [0, 3, 31, 28, "#9a821f", null]
+ ]
+}

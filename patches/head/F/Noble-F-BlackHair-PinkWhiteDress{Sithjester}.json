@@ -1,0 +1,11 @@
+{
+ "_note": "6 pixels of the hair beside the jaw in every frame of the front view, which the cut gave the head: moved to the hair, the head keeping the skin and outline its other frames draw there",
+ "pixels": [
+  [0, 0, 36, 19, "#7c513f", "#1e1e1e"],
+  [0, 0, 36, 29, "#7c513f", "#1e1e1e"],
+  [0, 1, 36, 29, "#7c513f", "#1e1e1e"],
+  [0, 2, 36, 19, "#7c513f", "#1e1e1e"],
+  [0, 2, 36, 29, "#7c513f", "#1e1e1e"],
+  [0, 3, 36, 19, "#7c513f", "#1e1e1e"]
+ ]
+}

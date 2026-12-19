@@ -1,0 +1,13 @@
+{
+ "_note": "4 pixels of the collar at the jaw and neck in the left view's standing frames and the right view's standing frames, which the cut gave the head: moved to the body that draws the rest of the collar, the head keeping the skin and outline its other frames draw there; the dark purple at the cheek's side in the front view's steps (the right side in step 1, the left in step 3), which the sheet draws in every frame and the cut gave the body there: the head draws it in all four frames",
+ "pixels": [
+  [1, 0, 35, 27, "#7c513f", "#6c9fba"],
+  [1, 2, 35, 27, "#7c513f", "#6c9fba"],
+  [2, 0, 35, 20, "#7c513f", "#6c9fba"],
+  [2, 2, 35, 20, "#7c513f", "#6c9fba"],
+  [0, 1, 33, 30, "#5c4766", null],
+  [0, 1, 34, 30, "#5c4766", null],
+  [0, 3, 33, 18, "#5c4766", null],
+  [0, 3, 34, 18, "#5c4766", null]
+ ]
+}

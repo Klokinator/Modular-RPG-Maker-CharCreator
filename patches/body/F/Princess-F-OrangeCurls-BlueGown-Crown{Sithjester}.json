@@ -1,0 +1,11 @@
+{
+ "_note": "The light blue pixel beside the shoulder's dark tip in the back view's steps, which the standing frames draw on both sides but the source hides on one side of each step under the curls, so the cut left a 1-px notch there, is drawn here in the standing frames' colour, so the shoulders do not blink between walk frames under a shorter hairstyle. In the front and back view's steps the sheet's own hair covers the clothes and shoulders a row lower than when standing, and the body was cut empty under it in the steps only, so under any shorter hairstyle the gap fill painted hair colour there and the hair seemed to grow down the shoulders at every step. The body draws there the clothes its standing frames draw at the same place, lined up one row lower as the sheet draws its steps.",
+ "pixels": [
+  [0, 1, 22, 8, "#42b4de", null],
+  [3, 1, 22, 9, "#42b4de", null],
+  [3, 1, 22, 23, "#42b4de", null],
+  [3, 1, 22, 24, "#1e83a8", null],
+  [3, 3, 22, 9, "#42b4de", null],
+  [3, 3, 22, 23, "#42b4de", null]
+ ]
+}

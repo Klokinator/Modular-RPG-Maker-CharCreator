@@ -1,0 +1,15 @@
+{
+ "_note": "Seen from behind, the black pixels at the right shoulder below the hair (frames 0, 2 and 3) are the top end of the uniform's shoulder strap: they are the body's, so on another body no black tick blinks on the shoulder and the hair dye no longer takes them.",
+ "pixels": [
+  [3, 0, 37, 29, null, "#000000"],
+  [3, 0, 38, 28, null, "#000000"],
+  [3, 0, 38, 29, null, "#000000"],
+  [3, 2, 37, 29, null, "#000000"],
+  [3, 2, 38, 28, null, "#000000"],
+  [3, 2, 38, 29, null, "#000000"],
+  [3, 3, 37, 29, null, "#000000"],
+  [3, 3, 38, 28, null, "#000000"],
+  [3, 3, 39, 26, null, "#000000"],
+  [3, 3, 39, 27, null, "#000000"]
+ ]
+}

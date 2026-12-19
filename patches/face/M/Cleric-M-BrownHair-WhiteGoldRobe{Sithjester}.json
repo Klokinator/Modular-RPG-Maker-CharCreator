@@ -1,0 +1,13 @@
+{
+ "_note": "The robe collar point the sheet draws on the cheek in front step frames 1 and 3 is cleared.",
+ "pixels": [
+  [0, 1, 35, 17, null, "#7b7b82"],
+  [0, 1, 36, 16, null, "#7b7b82"],
+  [0, 1, 36, 17, null, "#7b7b82"],
+  [0, 1, 36, 18, null, "#7b7b82"],
+  [0, 3, 35, 31, null, "#7b7b82"],
+  [0, 3, 36, 30, null, "#7b7b82"],
+  [0, 3, 36, 31, null, "#7b7b82"],
+  [0, 3, 36, 32, null, "#7b7b82"]
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "_note": "In left-facing step frame 3 the sheet draws the dark outline of the eye in the brow's red-brown instead of the purple-black of the other frames, so the eye changed colour on that step: the face's frame 3 gets the outline of frame 0.",
+ "pixels": [
+  [1, 3, 32, 20, "#493357", "#5c301c"],
+  [1, 3, 33, 20, "#493357", "#5c301c"],
+  [1, 3, 33, 21, "#493357", "#5c301c"]
+ ]
+}

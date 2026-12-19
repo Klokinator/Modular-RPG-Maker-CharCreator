@@ -1,0 +1,25 @@
+{
+ "_note": "In the side views' standing frames the sheet draws the top of the headpiece above the frame's top edge (it shows in the bottom row of the frame above), so the cut lost it, and on a body that stands lower than this one the tip blinked off when standing and on again at each step, which draws it. The standing frames take those pixels as the steps draw them, one row higher.",
+ "pixels": [
+  [1, 0, 16, 22, "#ce4610", null],
+  [1, 0, 16, 23, "#ce4610", null],
+  [1, 0, 16, 24, "#ce4610", null],
+  [1, 0, 16, 25, "#ce4610", null],
+  [1, 0, 16, 26, "#ce4610", null],
+  [1, 2, 16, 22, "#ce4610", null],
+  [1, 2, 16, 23, "#ce4610", null],
+  [1, 2, 16, 24, "#ce4610", null],
+  [1, 2, 16, 25, "#ce4610", null],
+  [1, 2, 16, 26, "#ce4610", null],
+  [2, 0, 16, 21, "#ce4610", null],
+  [2, 0, 16, 22, "#ce4610", null],
+  [2, 0, 16, 23, "#ce4610", null],
+  [2, 0, 16, 24, "#ce4610", null],
+  [2, 0, 16, 25, "#ce4610", null],
+  [2, 2, 16, 21, "#ce4610", null],
+  [2, 2, 16, 22, "#ce4610", null],
+  [2, 2, 16, 23, "#ce4610", null],
+  [2, 2, 16, 24, "#ce4610", null],
+  [2, 2, 16, 25, "#ce4610", null]
+ ]
+}

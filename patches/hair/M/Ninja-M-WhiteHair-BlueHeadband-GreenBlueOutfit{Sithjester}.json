@@ -1,0 +1,21 @@
+{
+ "_note": "Seen from the side, the forehead window between the fringe locks ended in a two-pixel peak one row above where a headband sits, so under a band two pixels of bright forehead showed as a dot in the hair above it. The peak's two pixels are the hair's darkest shade in every side walk frame; the window is one row lower and flat on top. The own_px override keeps the sheet's own look.",
+ "pixels": [
+  [2, 0, 26, 25, "#44423e", null],
+  [2, 0, 26, 26, "#44423e", null],
+  [2, 1, 26, 25, "#44423e", null],
+  [2, 1, 26, 26, "#44423e", null],
+  [2, 2, 26, 25, "#44423e", null],
+  [2, 2, 26, 26, "#44423e", null],
+  [2, 3, 26, 25, "#44423e", null],
+  [2, 3, 26, 26, "#44423e", null],
+  [1, 0, 26, 21, "#44423e", null],
+  [1, 0, 26, 22, "#44423e", null],
+  [1, 1, 26, 21, "#44423e", null],
+  [1, 1, 26, 22, "#44423e", null],
+  [1, 2, 26, 21, "#44423e", null],
+  [1, 2, 26, 22, "#44423e", null],
+  [1, 3, 26, 21, "#44423e", null],
+  [1, 3, 26, 22, "#44423e", null]
+ ]
+}

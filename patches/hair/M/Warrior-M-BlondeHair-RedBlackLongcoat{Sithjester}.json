@@ -1,0 +1,29 @@
+{
+ "_note": "The skin's pale shine the sheet draws through a gap in the hair (between the locks of the fringe in the front and left views) was cut into the hair in its near-white, which stays white whatever the skin tone or the hair's colour: cleared, so the worn head shows through the gap. The lock tip and lock tip at the eye's outer corner beside the eye in the left and right views is the hair's own, drawn as its sheet draws it; the face held it.",
+ "pixels": [
+  [0, 0, 29, 27, null, "#fffff3"],
+  [0, 1, 29, 27, null, "#fffff3"],
+  [0, 2, 29, 27, null, "#fffff3"],
+  [0, 3, 29, 27, null, "#fffff3"],
+  [0, 0, 30, 25, null, "#fffff3"],
+  [0, 1, 30, 25, null, "#fffff3"],
+  [0, 2, 30, 25, null, "#fffff3"],
+  [0, 3, 30, 25, null, "#fffff3"],
+  [1, 0, 29, 22, null, "#fffff3"],
+  [1, 1, 29, 22, null, "#fffff3"],
+  [1, 2, 29, 22, null, "#fffff3"],
+  [1, 3, 29, 22, null, "#fffff3"],
+  [2, 0, 31, 25, "#300e0a", null],
+  [2, 1, 31, 25, "#300e0a", null],
+  [2, 2, 31, 25, "#300e0a", null],
+  [2, 3, 31, 25, "#300e0a", null],
+  [1, 0, 31, 20, "#822218", null],
+  [1, 1, 31, 20, "#822218", null],
+  [1, 2, 31, 20, "#822218", null],
+  [1, 3, 31, 20, "#822218", null],
+  [2, 0, 31, 27, "#822218", null],
+  [2, 1, 31, 27, "#822218", null],
+  [2, 2, 31, 27, "#822218", null],
+  [2, 3, 31, 27, "#822218", null]
+ ]
+}

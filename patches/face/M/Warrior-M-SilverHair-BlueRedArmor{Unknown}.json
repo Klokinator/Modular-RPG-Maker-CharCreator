@@ -1,0 +1,33 @@
+{
+ "_note": "The moustache's top row (#aaaaaa, #f0f0f0), which lies on the eye rows, was cut into this face, while the rest of the moustache and the beard are in the hair in every facing; it goes to the hair (see its hair patch), so another hair no longer leaves a grey bar under the nose, and the moustache takes the dye whole.",
+ "pixels": [
+  [0, 0, 34, 22, null, "#aaaaaa"],
+  [0, 0, 34, 23, null, "#f0f0f0"],
+  [0, 0, 34, 24, null, "#f0f0f0"],
+  [0, 0, 34, 25, null, "#f0f0f0"],
+  [0, 0, 34, 26, null, "#aaaaaa"],
+  [0, 1, 34, 22, null, "#aaaaaa"],
+  [0, 1, 34, 23, null, "#f0f0f0"],
+  [0, 1, 34, 24, null, "#f0f0f0"],
+  [0, 1, 34, 25, null, "#f0f0f0"],
+  [0, 1, 34, 26, null, "#aaaaaa"],
+  [0, 2, 34, 22, null, "#aaaaaa"],
+  [0, 2, 34, 23, null, "#f0f0f0"],
+  [0, 2, 34, 24, null, "#f0f0f0"],
+  [0, 2, 34, 25, null, "#f0f0f0"],
+  [0, 2, 34, 26, null, "#aaaaaa"],
+  [0, 3, 34, 22, null, "#aaaaaa"],
+  [0, 3, 34, 23, null, "#f0f0f0"],
+  [0, 3, 34, 24, null, "#f0f0f0"],
+  [0, 3, 34, 25, null, "#f0f0f0"],
+  [0, 3, 34, 26, null, "#aaaaaa"],
+  [1, 0, 34, 20, null, "#aaaaaa"],
+  [1, 1, 34, 20, null, "#aaaaaa"],
+  [1, 2, 34, 20, null, "#aaaaaa"],
+  [1, 3, 34, 20, null, "#aaaaaa"],
+  [2, 0, 34, 27, null, "#aaaaaa"],
+  [2, 1, 34, 27, null, "#aaaaaa"],
+  [2, 2, 34, 27, null, "#aaaaaa"],
+  [2, 3, 34, 27, null, "#aaaaaa"]
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "_note": "6 pixels of the dark side line beside the jaw (x18 and x30 y35, #5c4766), which the cut gave the hair in the front view's first three frames while the second step's is the head's: drawn on the head in every frame. 2 pixels (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the head in the front view's second step and the hair in the others: moved to the hair, the head drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [0, 0, 35, 18, "#5c4766", null],
+  [0, 0, 35, 30, "#5c4766", null],
+  [0, 1, 35, 18, "#5c4766", null],
+  [0, 1, 35, 30, "#5c4766", null],
+  [0, 2, 35, 18, "#5c4766", null],
+  [0, 2, 35, 30, "#5c4766", null],
+  [0, 3, 35, 18, "#5c4766", "#5c4766"],
+  [0, 3, 35, 30, "#5c4766", "#5c4766"]
+ ]
+}

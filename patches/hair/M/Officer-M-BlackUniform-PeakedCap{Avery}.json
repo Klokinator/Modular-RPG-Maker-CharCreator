@@ -1,0 +1,29 @@
+{
+ "_note": "The fringe's side locks the source draws coming out below the cap's band, inside the sideburns, are joined to the sideburns by the pixels the band hides, so they are no longer loose specks; what shows is unchanged. In the back view's steps the dark notches of the nape hairline, which the sheet draws a shade darker there, in the uniform's black, went to the body, and the hair was rebuilt in its blue under the middle one and left empty at the two outer ones: the middle of the hairline turned from near-black to blue at every step. The steps take the standing frames' notch pixels (#1e1e1e) at the same place on the head.",
+ "pixels": [
+  [0, 0, 30, 18, "#28286b", null],
+  [0, 0, 29, 17, "#28286b", null],
+  [0, 0, 30, 30, "#28286b", null],
+  [0, 0, 29, 31, "#28286b", null],
+  [0, 1, 30, 18, "#28286b", null],
+  [0, 1, 29, 17, "#28286b", null],
+  [0, 1, 30, 30, "#28286b", null],
+  [0, 1, 29, 31, "#28286b", null],
+  [0, 2, 30, 18, "#28286b", null],
+  [0, 2, 29, 17, "#28286b", null],
+  [0, 2, 30, 30, "#28286b", null],
+  [0, 2, 29, 31, "#28286b", null],
+  [0, 3, 30, 18, "#28286b", null],
+  [0, 3, 29, 17, "#28286b", null],
+  [0, 3, 30, 30, "#28286b", null],
+  [0, 3, 29, 31, "#28286b", null],
+  [3, 1, 36, 24, "#1e1e1e", "#224f93"],
+  [3, 1, 37, 24, "#1e1e1e", "#224f93"],
+  [3, 1, 36, 20, "#1e1e1e", null],
+  [3, 1, 36, 28, "#1e1e1e", null],
+  [3, 3, 36, 24, "#1e1e1e", "#224f93"],
+  [3, 3, 37, 24, "#1e1e1e", "#224f93"],
+  [3, 3, 36, 20, "#1e1e1e", null],
+  [3, 3, 36, 28, "#1e1e1e", null]
+ ]
+}

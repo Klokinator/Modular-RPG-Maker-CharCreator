@@ -1,0 +1,11 @@
+{
+ "_note": "Seen in the step frames, the collar's top pixels where the collar rises against the hair's lower edge are the collar's, not the hair's: they go to the body, so on another body they no longer show as the collar's colour under the hair.",
+ "pixels": [
+  [3, 1, 36, 16, null, "#493a25"],
+  [3, 1, 37, 16, null, "#493a25"],
+  [3, 1, 37, 17, null, "#9e4203"],
+  [3, 3, 36, 32, null, "#493a25"],
+  [3, 3, 37, 31, null, "#9e4203"],
+  [3, 3, 37, 32, null, "#493a25"]
+ ]
+}

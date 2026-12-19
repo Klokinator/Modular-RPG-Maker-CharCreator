@@ -1,0 +1,7 @@
+{
+ "_note": "The front view's first step draws the right eye's top lashes in dark skin, the eye losing its top row for one frame: drawn as eye outline as the other frames. The right front eye loses its lid in step frame 1 (hair the sheet draws over it); the lid of the other frames is put back.",
+ "pixels": [
+  [0, 1, 31, 27, "#493357", null],
+  [0, 1, 31, 28, "#493357", null]
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "_note": "5 pixels of the hair beside the jaw in every frame of the front view, which the cut gave the head: drawn here. Also hair the sheet draws in the front step frame 3 with a dark strand over the right tip of the forehead V (rows 28-30) and one crown pixel in a lighter shade is the hair's own frame 1 above row 31, so the V no longer loses its right tip every other step; the side locks below keep their own sway.",
+ "pixels": [
+  [0, 0, 34, 30, "#1e1e1e", null],
+  [0, 0, 35, 30, "#1e1e1e", null],
+  [0, 1, 34, 30, "#1e1e1e", null],
+  [0, 2, 34, 30, "#1e1e1e", null],
+  [0, 3, 28, 16, "#204a30", "#1a3825"],
+  [0, 3, 28, 27, "#aa7162", "#1a3825"],
+  [0, 3, 29, 27, "#ffe672", "#142a1c"],
+  [0, 3, 30, 28, "#aa7162", "#142a1c"],
+  [0, 3, 34, 18, "#1e1e1e", null]
+ ]
+}

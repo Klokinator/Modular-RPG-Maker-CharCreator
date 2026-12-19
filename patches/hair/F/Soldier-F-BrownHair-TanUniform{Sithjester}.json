@@ -1,0 +1,9 @@
+{
+ "_note": "In the front view the flower's lowest pixel over the right eye's corner, which the cut gave the face, is drawn here with the rest of the flower, so the own look keeps it.",
+ "pixels": [
+  [0, 0, 31, 28, "#940a11", null],
+  [0, 1, 31, 28, "#940a11", null],
+  [0, 2, 31, 28, "#940a11", null],
+  [0, 3, 31, 28, "#940a11", null]
+ ]
+}

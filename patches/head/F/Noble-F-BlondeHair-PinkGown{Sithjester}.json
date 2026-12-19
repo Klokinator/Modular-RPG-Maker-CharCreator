@@ -1,0 +1,18 @@
+{
+ "_note": "the dark purple at the cheek's sides in the front view, which the sheet draws on both sides in every frame and the cut gave the body or the hat in some: the head draws both sides in all four frames; the cheek's outline beside the right eye in step 3 given the shade the sheet and the other frames draw there",
+ "pixels": [
+  [0, 0, 34, 18, "#5c4766", null],
+  [0, 0, 35, 18, "#5c4766", null],
+  [0, 0, 34, 30, "#5c4766", null],
+  [0, 0, 35, 30, "#5c4766", null],
+  [0, 2, 34, 18, "#5c4766", null],
+  [0, 2, 35, 18, "#5c4766", null],
+  [0, 2, 34, 30, "#5c4766", null],
+  [0, 2, 35, 30, "#5c4766", null],
+  [0, 1, 34, 18, "#5c4766", null],
+  [0, 1, 35, 18, "#5c4766", null],
+  [0, 3, 34, 30, "#5c4766", null],
+  [0, 3, 35, 30, "#5c4766", null],
+  [0, 3, 33, 29, "#aa7162", "#7c513f"]
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "_note": "The grey of the veil's hem past the shoulders in the back view, which the body held, is the hair's now, drawn at the body's anchor where the sheet shows it. 2 pixels (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the left view's second step and the right view's second step and the head in the others: moved to the head, the hair drawing there what its other frames draw; the hair's under image there as in those frames. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [3, 0, 38, 34, "#888888", null],
+  [3, 0, 39, 15, "#888888", null],
+  [3, 0, 39, 16, "#aaaaaa", null],
+  [3, 0, 39, 32, "#aaaaaa", null],
+  [3, 0, 39, 33, "#888888", null],
+  [3, 2, 38, 34, "#888888", null],
+  [3, 2, 39, 15, "#888888", null],
+  [3, 2, 39, 16, "#aaaaaa", null],
+  [3, 2, 39, 32, "#aaaaaa", null],
+  [3, 2, 39, 33, "#888888", null],
+  [1, 3, 36, 26, null, "#5c4766"],
+  [2, 3, 36, 21, null, "#5c4766"]
+ ],
+ "under": [
+  [1, 3, 36, 26, "#5c4766", null],
+  [2, 3, 36, 21, "#5c4766", null]
+ ]
+}

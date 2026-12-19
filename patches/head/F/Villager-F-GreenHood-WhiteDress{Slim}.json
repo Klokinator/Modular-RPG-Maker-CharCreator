@@ -1,0 +1,33 @@
+{
+ "_note": "2 pixels of the collar at the jaw and neck in the front view's standing frames, which the cut gave the head: moved to the body that draws the rest of the collar, the head keeping the skin and outline its other frames draw there; 2 stray pixels outside the jaw in the left view's second step, which no other frame and no part draws: cleared. A skin shade the walk frames of a facing rebuilt differently under the sheet's own hair or headwear (24 pixels no sheet that shares this head shows) takes the shade the sheet draws at that spot in its like frames, the standing frames from a standing frame and the steps from a step, or the first standing frame's where it shows none: on a bald head or under a shorter hair the face no longer flickers a shade once per walk cycle. No pixel a sheet shows is changed.",
+ "pixels": [
+  [0, 0, 37, 28, "#7c513f", "#36422b"],
+  [0, 2, 37, 28, "#7c513f", "#36422b"],
+  [1, 3, 34, 16, null, "#535353"],
+  [1, 3, 36, 17, null, "#535353"],
+  [0, 0, 32, 19, "#e8a08d", "#7c513f"],
+  [0, 2, 32, 19, "#e8a08d", "#7c513f"],
+  [0, 3, 32, 19, "#e8a08d", "#7c513f"],
+  [0, 0, 33, 19, "#e8a08d", "#7c513f"],
+  [0, 2, 33, 19, "#e8a08d", "#7c513f"],
+  [0, 3, 33, 19, "#e8a08d", "#7c513f"],
+  [0, 0, 34, 19, "#e8a08d", "#ffc89b"],
+  [0, 2, 34, 19, "#e8a08d", "#ffc89b"],
+  [0, 3, 34, 19, "#e8a08d", "#ffc89b"],
+  [0, 0, 35, 20, "#e8a08d", "#ffc89b"],
+  [0, 2, 35, 20, "#e8a08d", "#ffc89b"],
+  [0, 3, 35, 20, "#e8a08d", "#ffc89b"],
+  [0, 3, 35, 21, "#ffc89b", "#ffebce"],
+  [2, 0, 33, 23, "#e8a08d", "#ffebce"],
+  [2, 2, 33, 23, "#e8a08d", "#ffebce"],
+  [2, 3, 33, 23, "#e8a08d", "#ffebce"],
+  [2, 0, 34, 23, "#e8a08d", "#ffebce"],
+  [2, 2, 34, 23, "#e8a08d", "#ffebce"],
+  [2, 3, 34, 23, "#e8a08d", "#ffebce"],
+  [2, 3, 34, 24, "#aa7162", "#ffc89b"],
+  [2, 0, 35, 23, "#e8a08d", "#ffebce"],
+  [2, 2, 35, 23, "#e8a08d", "#ffebce"],
+  [2, 3, 35, 23, "#e8a08d", "#ffebce"],
+  [2, 3, 35, 24, "#aa7162", "#ffebce"]
+ ]
+}

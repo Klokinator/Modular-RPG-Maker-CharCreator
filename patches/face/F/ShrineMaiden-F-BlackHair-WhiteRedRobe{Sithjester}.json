@@ -1,0 +1,15 @@
+{
+ "_note": "The left view's second step draws the eye white lighter for one frame: drawn as the other frames. The lock edge at the eye's lower outer corner beside the eye in the front view is the hair's: the face held it in the hair's colour, so under another sheet's hair or none it stood as a speck at the eye; moved to the hair, and the eye there drawn as the face's other eye draws it.",
+ "pixels": [
+  [1, 3, 33, 22, "#a4b5c4", "#ccd4db"],
+  [1, 3, 34, 22, "#a4b5c4", "#ccd4db"],
+  [0, 0, 34, 20, "#ccd4db", "#1f1f1f"],
+  [0, 1, 34, 20, "#ccd4db", "#1f1f1f"],
+  [0, 2, 34, 20, "#ccd4db", "#1f1f1f"],
+  [0, 3, 34, 20, "#ccd4db", "#1f1f1f"],
+  [0, 0, 34, 28, "#ccd4db", "#1f1f1f"],
+  [0, 1, 34, 28, "#ccd4db", "#1f1f1f"],
+  [0, 2, 34, 28, "#ccd4db", "#1f1f1f"],
+  [0, 3, 34, 28, "#ccd4db", "#1f1f1f"]
+ ]
+}

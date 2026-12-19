@@ -1,0 +1,17 @@
+{
+ "_note": "In the left and right views the sheet draws the top of the pale green veil behind the nape, two pixels a frame, and the cut gave them to the hair, so on any other body they stuck out behind the neck as a loose stub dyed with the hair. They are cleared here and drawn by the body. 2 pixels (#5c4766) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the body in the left view's second step and the right view's second step: drawn on the hair as in the others. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [1, 0, 36, 33, null, "#92a892"],
+  [1, 0, 36, 34, null, "#92a892"],
+  [1, 2, 36, 33, null, "#92a892"],
+  [1, 2, 36, 34, null, "#92a892"],
+  [1, 3, 36, 34, null, "#92a892"],
+  [2, 0, 36, 13, null, "#92a892"],
+  [2, 0, 36, 14, null, "#92a892"],
+  [2, 2, 36, 13, null, "#92a892"],
+  [2, 2, 36, 14, null, "#92a892"],
+  [2, 3, 36, 13, null, "#92a892"],
+  [1, 3, 37, 27, "#5c4766", null],
+  [2, 3, 37, 20, "#5c4766", null]
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "_note": "The right view's second step draws the iris blue instead of brown for one frame: drawn brown as the other frames. The blue iris the sheet flicks into right-view step frame 3 is the iris brown of the other frames.",
+ "pixels": [
+  [2, 3, 34, 26, "#534333", "#4e67c1"],
+  [2, 3, 34, 27, "#534333", "#4e67c1"]
+ ]
+}

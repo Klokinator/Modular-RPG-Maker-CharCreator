@@ -1,0 +1,5 @@
+# Keep the extractor's hand-edited JSON in LF; Python sources stay CRLF (project convention).
+overrides.json text eol=lf
+patches/** text eol=lf
+*.py text eol=crlf
+*.bat text eol=crlf

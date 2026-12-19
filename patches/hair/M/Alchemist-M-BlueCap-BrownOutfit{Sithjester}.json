@@ -1,0 +1,14 @@
+{
+ "_note": "A diagonal run of the backpack's dark outline that the sheet draws behind the head in the right view's first step frame, which the cut took as hair: on its own body the backpack covers it, on any other body it hung off the nape as a stray line and shut a pinhole against the neck. Cleared; the two of its pixels the body did not already hold are drawn in the body. Seen from the right in that step frame the backpack hides two pixels of the nape's dark outline (head-space (34,15) and (37,18)) that the other three walk frames draw; they are the hair's and are drawn behind, so they show only where the worn body leaves them clear.",
+ "pixels": [
+  [2, 1, 33, 15, null, "#51201e"],
+  [2, 1, 36, 16, null, "#51201e"],
+  [2, 1, 37, 15, null, "#51201e"],
+  [2, 1, 37, 17, null, "#51201e"],
+  [2, 1, 38, 14, null, "#51201e"]
+ ],
+ "behind": [
+  [2, 1, 34, 15, "#51201e"],
+  [2, 1, 37, 18, "#51201e"]
+ ]
+}

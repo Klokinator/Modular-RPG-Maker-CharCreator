@@ -1,0 +1,11 @@
+{
+ "_note": "The right view's second step draws the iris red for one frame: drawn in the iris colour of the other frames. The strand tip beside the eye's inner corner in the front view, in the hair's #332f49, is the hair's: the face held it, so under another sheet's hair it stood as a dark dot at the eye; moved to the hair.",
+ "pixels": [
+  [2, 3, 34, 26, "#6f6d8a", "#af2300"],
+  [2, 3, 34, 27, "#6f6d8a", "#af2300"],
+  [0, 0, 31, 22, null, "#332f49"],
+  [0, 1, 31, 22, null, "#332f49"],
+  [0, 2, 31, 22, null, "#332f49"],
+  [0, 3, 31, 22, null, "#332f49"]
+ ]
+}

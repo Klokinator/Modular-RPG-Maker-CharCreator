@@ -1,0 +1,23 @@
+{
+ "_note": "The lock edge at the eye's lower outer corner beside the eye in the front view is the hair's own, drawn as its sheet draws it; the face held it. 10 pixels (#69889f, #a4b5c4, #ccd4db) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the back view's two steps and the body in the others: moved to the body, the hair drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [0, 0, 34, 20, "#1f1f1f", null],
+  [0, 1, 34, 20, "#1f1f1f", null],
+  [0, 2, 34, 20, "#1f1f1f", null],
+  [0, 3, 34, 20, "#1f1f1f", null],
+  [0, 0, 34, 28, "#1f1f1f", null],
+  [0, 1, 34, 28, "#1f1f1f", null],
+  [0, 2, 34, 28, "#1f1f1f", null],
+  [0, 3, 34, 28, "#1f1f1f", null],
+  [3, 3, 45, 21, null, "#a4b5c4"],
+  [3, 1, 45, 27, null, "#a4b5c4"],
+  [3, 3, 46, 21, null, "#69889f"],
+  [3, 1, 46, 27, null, "#69889f"],
+  [3, 3, 47, 21, null, "#ccd4db"],
+  [3, 1, 47, 27, null, "#ccd4db"],
+  [3, 3, 48, 21, null, "#69889f"],
+  [3, 1, 48, 27, null, "#69889f"],
+  [3, 3, 49, 21, null, "#69889f"],
+  [3, 1, 49, 27, null, "#69889f"]
+ ]
+}

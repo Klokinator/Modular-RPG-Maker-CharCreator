@@ -1,0 +1,21 @@
+{
+ "_note": "In the left and right views the dark red (#51201e) at the end of the hair's nape tip, 2 pixels in every walk frame (row 36, x30-31 left, x16-17 right), is the top outline of the backpack the sheet draws rising behind the shoulder; cut into the hair, it hung in the air past the tip as a dark red stub on every other body. It is cleared from the hair here; the body draws it.",
+ "pixels": [
+  [1, 0, 36, 30, null, "#51201e"],
+  [1, 0, 36, 31, null, "#51201e"],
+  [1, 1, 36, 30, null, "#51201e"],
+  [1, 1, 36, 31, null, "#51201e"],
+  [1, 2, 36, 30, null, "#51201e"],
+  [1, 2, 36, 31, null, "#51201e"],
+  [1, 3, 36, 30, null, "#51201e"],
+  [1, 3, 36, 31, null, "#51201e"],
+  [2, 0, 36, 16, null, "#51201e"],
+  [2, 0, 36, 17, null, "#51201e"],
+  [2, 1, 36, 16, null, "#51201e"],
+  [2, 1, 36, 17, null, "#51201e"],
+  [2, 2, 36, 16, null, "#51201e"],
+  [2, 2, 36, 17, null, "#51201e"],
+  [2, 3, 36, 16, null, "#51201e"],
+  [2, 3, 36, 17, null, "#51201e"]
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "_note": "2 pixels of the dark side line beside the jaw (y35, #5c4766) at x18 in the second step and x30 in the first, which the cut gave the hair: drawn on the head as in its other frames",
+ "pixels": [
+  [0, 1, 35, 30, "#5c4766", null],
+  [0, 3, 35, 18, "#5c4766", null]
+ ]
+}

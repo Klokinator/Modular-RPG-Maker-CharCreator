@@ -1,0 +1,23 @@
+{
+ "_note": "The side views' standing frame 0, which the sheet draws with the white hood's front edge one pixel further forward over the back of the hair (the other three frames draw it one pixel back), is the hat's own frame 2, so the hood's edge no longer jumps forward every fourth frame.",
+ "pixels": [
+  [1, 0, 25, 29, null, "#e1e1e1"],
+  [1, 0, 26, 28, null, "#e1e1e1"],
+  [1, 0, 26, 29, null, "#e1e1e1"],
+  [1, 0, 27, 28, null, "#e1e1e1"],
+  [1, 0, 28, 28, null, "#d9d9d9"],
+  [1, 0, 29, 28, null, "#d9d9d9"],
+  [1, 0, 30, 28, null, "#d2d2d2"],
+  [1, 0, 31, 28, null, "#cdcdcd"],
+  [1, 0, 32, 28, null, "#cdcdcd"],
+  [2, 0, 25, 18, null, "#e1e1e1"],
+  [2, 0, 26, 18, null, "#e1e1e1"],
+  [2, 0, 26, 19, null, "#e1e1e1"],
+  [2, 0, 27, 19, null, "#e1e1e1"],
+  [2, 0, 28, 19, null, "#d9d9d9"],
+  [2, 0, 29, 19, null, "#d9d9d9"],
+  [2, 0, 30, 19, null, "#d2d2d2"],
+  [2, 0, 31, 19, null, "#cdcdcd"],
+  [2, 0, 32, 19, null, "#cdcdcd"]
+ ]
+}

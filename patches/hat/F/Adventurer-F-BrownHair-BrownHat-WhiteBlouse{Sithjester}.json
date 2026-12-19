@@ -1,0 +1,20 @@
+{
+ "_note": "Front: the fringe parting tip #2b1c0f/#392413 at head-space (29,23), (29,24), (30,24) is cleared from the hat in all four frames and its allow mask opened, so it no longer hangs as a brown tick on other hairs or a bare forehead; the hair part draws it instead. 1 pixel (#895429) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hair in the back view's second step: drawn on the hat as in the others; 2 pixels (#5c391c, #724724) the sheet draws in the same place and colour in most frames of the facing, which the cut gave the hat in the back view's first step and the hair in the others: moved to the hair, the hat drawing there what its other frames draw. Under another part each blinked once per walk cycle (pass 49's scan of every sheet's walk frames).",
+ "pixels": [
+  [0, 0, 29, 23, null, "#2b1c0f"],
+  [0, 0, 29, 24, null, "#392413"],
+  [0, 0, 30, 24, null, "#2b1c0f"],
+  [0, 1, 29, 23, null, "#2b1c0f"],
+  [0, 1, 29, 24, null, "#392413"],
+  [0, 1, 30, 24, null, "#2b1c0f"],
+  [0, 2, 29, 23, null, "#2b1c0f"],
+  [0, 2, 29, 24, null, "#392413"],
+  [0, 2, 30, 24, null, "#2b1c0f"],
+  [0, 3, 29, 23, null, "#2b1c0f"],
+  [0, 3, 29, 24, null, "#392413"],
+  [0, 3, 30, 24, null, "#2b1c0f"],
+  [3, 3, 26, 31, "#895429", null],
+  [3, 1, 27, 17, null, "#724724"],
+  [3, 1, 27, 18, null, "#5c391c"]
+ ]
+}

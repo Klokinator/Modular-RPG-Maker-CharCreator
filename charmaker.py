@@ -62,7 +62,7 @@ class Library:
         self.labels = {s: dict(named.get(s, {})) for s in self.parts}
         self.by_label = {s: {v: k for k, v in d.items()} for s, d in self.labels.items()}
         # ("duplicates": {slot: {part: the part it repeats}}, a part drawn in the same shape as another in other
-        # colours only, which the editor does not list)
+        # colours only; names() leaves it out, but a spec or the command line can still name it)
         self.dupes = {s: dict(named.get("duplicates", {}).get(s, {})) for s in self.parts}
 
     def label(self, slot, name):
@@ -74,9 +74,12 @@ class Library:
         return self.by_label.get(slot, {}).get(name, name) if name else name
 
     def names(self, slot, gender=None, hat=None, merged=False):
-        # (a hair cut around its sheet's hat is listed only with that hat; merged: and after them the sheets merged
-        # into those parts that keep colours of their own, see tint)
-        out = sorted(n for n, m in self.parts[slot].items() if gender in (None, "any", m["gender"])
+        # (a hair cut around its sheet's hat is listed only with that hat; a part that repeats another in other
+        # colours only (duplicates) is not listed at all; merged: and after them the sheets merged into those
+        # parts that keep colours of their own, see tint)
+        dupes = self.dupes.get(slot, {})
+        out = sorted(n for n, m in self.parts[slot].items() if n not in dupes
+                     and gender in (None, "any", m["gender"])
                      and (not m.get("hat_only") or self.hat_fits(n, hat)))
         if merged:
             out = sorted(out + [k for n in out for k, t in self.parts[slot][n].get("tints", {}).items() if t])

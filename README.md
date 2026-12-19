@@ -16,7 +16,7 @@ python charmaker.py list                            # part counts, colour names 
 python charmaker.py list hair --gender F            # every female hair worn without a hat
 python charmaker.py sheet hair --gender F           # each of those on one model
 python review.py specks                             # check the cut parts (see Reviewing the parts)
-python -B -m unittest discover -s tests             # the regression tests (9 files, 70 tests)
+python -B -m unittest discover -s tests             # the regression tests (10 files, 73 tests)
 ```
 
 The tests (`tests/`) compose characters from the built library and check rules that are easy to break unseen:
@@ -98,10 +98,14 @@ by default the background is transparent.
 holds 2,346 names: body 602, head 443 (and 1 merged recolour), face 208 (and 306), hair 560 (and 9), hat 207
 (and 10). The body names count the dropped tartan body (see *Current library*).
 
-`duplicates` lists, per slot, parts that have the same pixels in every frame as another part and differ only
-in colour (body 5, head 18, face 84, hair 5, hat 3; most are faces drawn with another eye colour). Each maps
-to the part kept (the one with the most merged recolours, then the lowest name); the editor's lists leave them
-out, and a spec or the command line can still name them.
+`duplicates` lists, per slot, parts that repeat another part in other colours only (body 11, head 18, face 100,
+hair 31, hat 13; most are faces drawn with another eye colour). Each maps to the part kept (the one with the most
+merged recolours, then the lowest name); `Library.names()` leaves them out of the editor, the command-line lists,
+sheets and the randomiser, and a spec or the command line can still name them (the editor lists one while it is
+worn). The Ember Handoff pass added the strict exact-recolour clusters in every slot and the visually reviewed
+near-duplicate clusters for bodies, hair and hats (at most 10 pixels unexplained by a recolour over all 16
+frames); the braid `LongBraid004` and the long veil `LongVeilWhite003` stay listed, as their back-view shape
+really differs.
 
 The editor lists and sorts each part row by display name: the dropdown and **Browse** show it, the tooltip and
 Browse's long label add the source key in brackets (`[key]`), and the filter matches either. In code,
@@ -4023,3 +4027,11 @@ the head of `Villager-F-BrownHair-GreenDress` is a part of its own, in its own s
 `Samurai-M-BlackHair-PurpleArmor`'s in the same colours (it drew `Villager-M-BrownHair-GreenLederhosen`'s
 shading). The planner also leaves out a move that would clear a pixel the part draws in the same colour in the
 other frames, where the hair draws it behind the body: it changes nothing.
+
+Ember Handoff (duplicate cleanup) hides 58 more parts that repeat another in other colours only, on top of the
+115 already hidden: the strict exact-recolour clusters in every slot (face 16 new, hair 4, hat 3, body 1 beyond
+those already listed) and the visually reviewed near-duplicate clusters for bodies, hair and hats (at most 10
+pixels unexplained by a recolour over all 16 frames), keeping `LongBraid004` apart from the low ponytails and
+`LongVeilWhite003` apart from the coloured hoods. `Library.names()` now leaves duplicates out everywhere (editor,
+CLI lists, sheets, randomiser); a saved spec that names one still draws it, and the editor lists it while worn.
+Five older face entries are retargeted to the ultimate kept part so no duplicate points at another duplicate.
